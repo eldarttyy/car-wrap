@@ -1,0 +1,1224 @@
+[
+  {
+    "id": "tesla-model-3",
+    "slug": "tesla-model-3",
+    "title": "Tesla Model 3 Precut Full Wrap Kit",
+    "category": "car",
+    "vehicleType": "car",
+    "shortDescription": "Premium precut gloss vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 1899,
+    "rating": 4.4,
+    "reviewCount": 38,
+    "tags": [
+      "tesla",
+      "model 3",
+      "sedan",
+      "ev wrap"
+    ],
+    "fitment": [
+      {
+        "make": "Tesla",
+        "models": [
+          "Model 3"
+        ],
+        "yearStart": 2018,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/car.jpg",
+    "variants": [
+      {
+        "id": "tesla-model-3-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Black",
+        "colorHex": "#0b0b0d"
+      },
+      {
+        "id": "tesla-model-3-matte",
+        "finish": "matte",
+        "colorName": "Matte Gunmetal",
+        "colorHex": "#3a3d42"
+      },
+      {
+        "id": "tesla-model-3-satin",
+        "finish": "satin",
+        "colorName": "Satin Ember Orange",
+        "colorHex": "#c8501f"
+      },
+      {
+        "id": "tesla-model-3-chrome",
+        "finish": "chrome",
+        "colorName": "Chrome Silver",
+        "colorHex": "#c9ccd1",
+        "fitment": [
+          {
+            "make": "Tesla",
+            "models": [
+              "Model 3"
+            ],
+            "yearStart": 2023,
+            "yearEnd": 2026
+          }
+        ]
+      }
+    ],
+    "featured": true,
+    "beforeAfter": {
+      "before": "/images/vehicles/car.jpg",
+      "after": "/images/vehicles/car.jpg",
+      "label": "Tesla Model 3 — Satin Black"
+    },
+    "description": "Every panel in this kit is laser-cut to Tesla Model 3's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is chrome-finish film that resists fading and cracking under direct sun. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "Chrome-finish film that resists fading and cracking under direct sun",
+      "Typical install time: 1–2 days with a two-person install crew",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "tesla-model-y",
+    "slug": "tesla-model-y",
+    "title": "Tesla Model Y Precut Full Wrap Kit",
+    "category": "suv-van",
+    "vehicleType": "suv-van",
+    "shortDescription": "Premium precut color-shift vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 2099,
+    "rating": 4.5,
+    "reviewCount": 91,
+    "tags": [
+      "tesla",
+      "model y",
+      "crossover",
+      "ev wrap"
+    ],
+    "fitment": [
+      {
+        "make": "Tesla",
+        "models": [
+          "Model Y"
+        ],
+        "yearStart": 2020,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/suv.jpg",
+    "variants": [
+      {
+        "id": "tesla-model-y-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Black",
+        "colorHex": "#0b0b0d"
+      },
+      {
+        "id": "tesla-model-y-satin",
+        "finish": "satin",
+        "colorName": "Satin Steel Blue",
+        "colorHex": "#1f3a5f"
+      },
+      {
+        "id": "tesla-model-y-colorShift",
+        "finish": "colorShift",
+        "colorName": "Color-Shift Nebula",
+        "colorHex": "#5b3df5"
+      }
+    ],
+    "featured": true,
+    "description": "Every panel in this kit is laser-cut to Tesla Model Y's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is color-shift topcoat that shifts hue depending on the angle of light. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "Color-shift topcoat that shifts hue depending on the angle of light",
+      "Typical install time: 2–3 days given the extra panel length",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "ford-f150",
+    "slug": "ford-f150",
+    "title": "Ford F-150 Precut Full Wrap Kit",
+    "category": "truck",
+    "vehicleType": "truck",
+    "shortDescription": "Premium precut matte vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 2399,
+    "rating": 4.6,
+    "reviewCount": 144,
+    "tags": [
+      "ford",
+      "f-150",
+      "pickup truck"
+    ],
+    "fitment": [
+      {
+        "make": "Ford",
+        "models": [
+          "F-150"
+        ],
+        "yearStart": 2015,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/truck.jpg",
+    "variants": [
+      {
+        "id": "ford-f150-matte",
+        "finish": "matte",
+        "colorName": "Matte Black",
+        "colorHex": "#1c1b1f"
+      },
+      {
+        "id": "ford-f150-satin",
+        "finish": "satin",
+        "colorName": "Satin Steel Blue",
+        "colorHex": "#1f3a5f",
+        "fitment": [
+          {
+            "make": "Ford",
+            "models": [
+              "F-150"
+            ],
+            "yearStart": 2021,
+            "yearEnd": 2026
+          }
+        ]
+      },
+      {
+        "id": "ford-f150-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss White",
+        "colorHex": "#f2f2f0"
+      },
+      {
+        "id": "ford-f150-chrome",
+        "finish": "chrome",
+        "colorName": "Chrome Silver",
+        "colorHex": "#c9ccd1"
+      }
+    ],
+    "featured": true,
+    "beforeAfter": {
+      "before": "/images/vehicles/truck.jpg",
+      "after": "/images/vehicles/truck.jpg",
+      "label": "Ford F-150 — Matte Gunmetal"
+    },
+    "description": "Every panel in this kit is laser-cut to Ford F-150's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is chrome-finish film that resists fading and cracking under direct sun. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "Chrome-finish film that resists fading and cracking under direct sun",
+      "Typical install time: 1–2 days, slightly longer around bed rails and tonneau trim",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "ford-mustang",
+    "slug": "ford-mustang",
+    "title": "Ford Mustang Precut Full Wrap Kit",
+    "category": "car",
+    "vehicleType": "car",
+    "shortDescription": "Premium precut gloss vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 1799,
+    "rating": 4.7,
+    "reviewCount": 197,
+    "tags": [
+      "ford",
+      "mustang",
+      "muscle car"
+    ],
+    "fitment": [
+      {
+        "make": "Ford",
+        "models": [
+          "Mustang"
+        ],
+        "yearStart": 2015,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/car.jpg",
+    "variants": [
+      {
+        "id": "ford-mustang-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Black",
+        "colorHex": "#0b0b0d"
+      },
+      {
+        "id": "ford-mustang-satin",
+        "finish": "satin",
+        "colorName": "Satin Steel Blue",
+        "colorHex": "#1f3a5f"
+      },
+      {
+        "id": "ford-mustang-carbon",
+        "finish": "carbon",
+        "colorName": "Carbon Fiber Black",
+        "colorHex": "#15151a"
+      }
+    ],
+    "description": "Every panel in this kit is laser-cut to Ford Mustang's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is high-gloss cast vinyl with a mirror-like topcoat that holds its shine for years. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "High-gloss cast vinyl with a mirror-like topcoat that holds its shine for years",
+      "Typical install time: 1–2 days with a two-person install crew",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "ford-bronco",
+    "slug": "ford-bronco",
+    "title": "Ford Bronco Precut Full Wrap Kit",
+    "category": "suv-van",
+    "vehicleType": "suv-van",
+    "shortDescription": "Premium precut matte vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 2199,
+    "rating": 4.8,
+    "reviewCount": 250,
+    "tags": [
+      "ford",
+      "bronco",
+      "off-road",
+      "suv"
+    ],
+    "fitment": [
+      {
+        "make": "Ford",
+        "models": [
+          "Bronco"
+        ],
+        "yearStart": 2021,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/suv.jpg",
+    "variants": [
+      {
+        "id": "ford-bronco-matte",
+        "finish": "matte",
+        "colorName": "Matte Black",
+        "colorHex": "#1c1b1f"
+      },
+      {
+        "id": "ford-bronco-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Red",
+        "colorHex": "#c81d25"
+      },
+      {
+        "id": "ford-bronco-satin",
+        "finish": "satin",
+        "colorName": "Satin Ember Orange",
+        "colorHex": "#c8501f"
+      }
+    ],
+    "description": "Every panel in this kit is laser-cut to Ford Bronco's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is low-glare cast vinyl with a self-healing matte topcoat that resists swirl marks. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "Low-glare cast vinyl with a self-healing matte topcoat that resists swirl marks",
+      "Typical install time: 2–3 days given the extra panel length",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "chevrolet-silverado",
+    "slug": "chevrolet-silverado",
+    "title": "Chevrolet Silverado Precut Full Wrap Kit",
+    "category": "truck",
+    "vehicleType": "truck",
+    "shortDescription": "Premium precut gloss vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 2349,
+    "rating": 4.9,
+    "reviewCount": 43,
+    "tags": [
+      "chevrolet",
+      "silverado",
+      "pickup truck"
+    ],
+    "fitment": [
+      {
+        "make": "Chevrolet",
+        "models": [
+          "Silverado"
+        ],
+        "yearStart": 2019,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/truck.jpg",
+    "variants": [
+      {
+        "id": "chevrolet-silverado-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Black",
+        "colorHex": "#0b0b0d"
+      },
+      {
+        "id": "chevrolet-silverado-matte",
+        "finish": "matte",
+        "colorName": "Matte Gunmetal",
+        "colorHex": "#3a3d42"
+      },
+      {
+        "id": "chevrolet-silverado-chrome",
+        "finish": "chrome",
+        "colorName": "Chrome Silver",
+        "colorHex": "#c9ccd1"
+      }
+    ],
+    "description": "Every panel in this kit is laser-cut to Chevrolet Silverado's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is chrome-finish film that resists fading and cracking under direct sun. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "Chrome-finish film that resists fading and cracking under direct sun",
+      "Typical install time: 1–2 days, slightly longer around bed rails and tonneau trim",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "chevrolet-camaro",
+    "slug": "chevrolet-camaro",
+    "title": "Chevrolet Camaro Precut Full Wrap Kit",
+    "category": "car",
+    "vehicleType": "car",
+    "shortDescription": "Premium precut color-shift vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 1749,
+    "rating": 4.4,
+    "reviewCount": 96,
+    "tags": [
+      "chevrolet",
+      "camaro",
+      "muscle car"
+    ],
+    "fitment": [
+      {
+        "make": "Chevrolet",
+        "models": [
+          "Camaro"
+        ],
+        "yearStart": 2016,
+        "yearEnd": 2024
+      }
+    ],
+    "baseImage": "/images/vehicles/car.jpg",
+    "variants": [
+      {
+        "id": "chevrolet-camaro-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Black",
+        "colorHex": "#0b0b0d"
+      },
+      {
+        "id": "chevrolet-camaro-colorShift",
+        "finish": "colorShift",
+        "colorName": "Color-Shift Solaris",
+        "colorHex": "#d9376e"
+      },
+      {
+        "id": "chevrolet-camaro-satin",
+        "finish": "satin",
+        "colorName": "Satin Ember Orange",
+        "colorHex": "#c8501f"
+      }
+    ],
+    "featured": true,
+    "beforeAfter": {
+      "before": "/images/vehicles/car.jpg",
+      "after": "/images/vehicles/car.jpg",
+      "label": "Chevrolet Camaro — Color-Shift Nebula"
+    },
+    "description": "Every panel in this kit is laser-cut to Chevrolet Camaro's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is color-shift topcoat that shifts hue depending on the angle of light. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "Color-shift topcoat that shifts hue depending on the angle of light",
+      "Typical install time: 1–2 days with a two-person install crew",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "jeep-wrangler",
+    "slug": "jeep-wrangler",
+    "title": "Jeep Wrangler Precut Full Wrap Kit",
+    "category": "suv-van",
+    "vehicleType": "suv-van",
+    "shortDescription": "Premium precut matte vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 1999,
+    "rating": 4.5,
+    "reviewCount": 149,
+    "tags": [
+      "jeep",
+      "wrangler",
+      "off-road",
+      "suv"
+    ],
+    "fitment": [
+      {
+        "make": "Jeep",
+        "models": [
+          "Wrangler"
+        ],
+        "yearStart": 2018,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/suv.jpg",
+    "variants": [
+      {
+        "id": "jeep-wrangler-matte",
+        "finish": "matte",
+        "colorName": "Matte Black",
+        "colorHex": "#1c1b1f"
+      },
+      {
+        "id": "jeep-wrangler-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Red",
+        "colorHex": "#c81d25"
+      },
+      {
+        "id": "jeep-wrangler-satin",
+        "finish": "satin",
+        "colorName": "Satin Ember Orange",
+        "colorHex": "#c8501f"
+      }
+    ],
+    "description": "Every panel in this kit is laser-cut to Jeep Wrangler's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is low-glare cast vinyl with a self-healing matte topcoat that resists swirl marks. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "Low-glare cast vinyl with a self-healing matte topcoat that resists swirl marks",
+      "Typical install time: 2–3 days given the extra panel length",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "toyota-tacoma",
+    "slug": "toyota-tacoma",
+    "title": "Toyota Tacoma Precut Full Wrap Kit",
+    "category": "truck",
+    "vehicleType": "truck",
+    "shortDescription": "Premium precut matte vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 2149,
+    "rating": 4.6,
+    "reviewCount": 202,
+    "tags": [
+      "toyota",
+      "tacoma",
+      "pickup truck"
+    ],
+    "fitment": [
+      {
+        "make": "Toyota",
+        "models": [
+          "Tacoma"
+        ],
+        "yearStart": 2016,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/truck.jpg",
+    "variants": [
+      {
+        "id": "toyota-tacoma-matte",
+        "finish": "matte",
+        "colorName": "Matte Black",
+        "colorHex": "#1c1b1f"
+      },
+      {
+        "id": "toyota-tacoma-satin",
+        "finish": "satin",
+        "colorName": "Satin Steel Blue",
+        "colorHex": "#1f3a5f"
+      },
+      {
+        "id": "toyota-tacoma-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss White",
+        "colorHex": "#f2f2f0"
+      }
+    ],
+    "description": "Every panel in this kit is laser-cut to Toyota Tacoma's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is low-glare cast vinyl with a self-healing matte topcoat that resists swirl marks. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "Low-glare cast vinyl with a self-healing matte topcoat that resists swirl marks",
+      "Typical install time: 1–2 days, slightly longer around bed rails and tonneau trim",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "toyota-4runner",
+    "slug": "toyota-4runner",
+    "title": "Toyota 4Runner Precut Full Wrap Kit",
+    "category": "suv-van",
+    "vehicleType": "suv-van",
+    "shortDescription": "Premium precut gloss vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 2249,
+    "rating": 4.7,
+    "reviewCount": 255,
+    "tags": [
+      "toyota",
+      "4runner",
+      "suv"
+    ],
+    "fitment": [
+      {
+        "make": "Toyota",
+        "models": [
+          "4Runner"
+        ],
+        "yearStart": 2010,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/suv.jpg",
+    "variants": [
+      {
+        "id": "toyota-4runner-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Black",
+        "colorHex": "#0b0b0d"
+      },
+      {
+        "id": "toyota-4runner-matte",
+        "finish": "matte",
+        "colorName": "Matte Gunmetal",
+        "colorHex": "#3a3d42"
+      },
+      {
+        "id": "toyota-4runner-chrome",
+        "finish": "chrome",
+        "colorName": "Chrome Silver",
+        "colorHex": "#c9ccd1"
+      }
+    ],
+    "description": "Every panel in this kit is laser-cut to Toyota 4Runner's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is chrome-finish film that resists fading and cracking under direct sun. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "Chrome-finish film that resists fading and cracking under direct sun",
+      "Typical install time: 2–3 days given the extra panel length",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "honda-civic",
+    "slug": "honda-civic",
+    "title": "Honda Civic Precut Full Wrap Kit",
+    "category": "car",
+    "vehicleType": "car",
+    "shortDescription": "Premium precut gloss vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 1599,
+    "rating": 4.8,
+    "reviewCount": 48,
+    "tags": [
+      "honda",
+      "civic",
+      "sedan"
+    ],
+    "fitment": [
+      {
+        "make": "Honda",
+        "models": [
+          "Civic"
+        ],
+        "yearStart": 2016,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/car.jpg",
+    "variants": [
+      {
+        "id": "honda-civic-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Black",
+        "colorHex": "#0b0b0d"
+      },
+      {
+        "id": "honda-civic-satin",
+        "finish": "satin",
+        "colorName": "Satin Steel Blue",
+        "colorHex": "#1f3a5f"
+      },
+      {
+        "id": "honda-civic-matte",
+        "finish": "matte",
+        "colorName": "Matte Olive",
+        "colorHex": "#4b5320"
+      }
+    ],
+    "description": "Every panel in this kit is laser-cut to Honda Civic's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is high-gloss cast vinyl with a mirror-like topcoat that holds its shine for years. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "High-gloss cast vinyl with a mirror-like topcoat that holds its shine for years",
+      "Typical install time: 1–2 days with a two-person install crew",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "honda-ridgeline",
+    "slug": "honda-ridgeline",
+    "title": "Honda Ridgeline Precut Full Wrap Kit",
+    "category": "truck",
+    "vehicleType": "truck",
+    "shortDescription": "Premium precut satin vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 2099,
+    "rating": 4.9,
+    "reviewCount": 101,
+    "tags": [
+      "honda",
+      "ridgeline",
+      "pickup truck"
+    ],
+    "fitment": [
+      {
+        "make": "Honda",
+        "models": [
+          "Ridgeline"
+        ],
+        "yearStart": 2017,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/truck.jpg",
+    "variants": [
+      {
+        "id": "honda-ridgeline-satin",
+        "finish": "satin",
+        "colorName": "Satin Black",
+        "colorHex": "#232227"
+      },
+      {
+        "id": "honda-ridgeline-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Red",
+        "colorHex": "#c81d25"
+      },
+      {
+        "id": "honda-ridgeline-matte",
+        "finish": "matte",
+        "colorName": "Matte Olive",
+        "colorHex": "#4b5320"
+      }
+    ],
+    "description": "Every panel in this kit is laser-cut to Honda Ridgeline's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is satin cast vinyl that splits the difference — soft sheen, no fingerprint glare. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "Satin cast vinyl that splits the difference — soft sheen, no fingerprint glare",
+      "Typical install time: 1–2 days, slightly longer around bed rails and tonneau trim",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "bmw-3-series",
+    "slug": "bmw-3-series",
+    "title": "BMW 3 Series Precut Full Wrap Kit",
+    "category": "car",
+    "vehicleType": "car",
+    "shortDescription": "Premium precut gloss vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 1949,
+    "rating": 4.4,
+    "reviewCount": 154,
+    "tags": [
+      "bmw",
+      "3 series",
+      "sedan",
+      "luxury"
+    ],
+    "fitment": [
+      {
+        "make": "BMW",
+        "models": [
+          "3 Series"
+        ],
+        "yearStart": 2019,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/car.jpg",
+    "variants": [
+      {
+        "id": "bmw-3-series-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Black",
+        "colorHex": "#0b0b0d"
+      },
+      {
+        "id": "bmw-3-series-carbon",
+        "finish": "carbon",
+        "colorName": "Carbon Fiber Black",
+        "colorHex": "#15151a"
+      },
+      {
+        "id": "bmw-3-series-chrome",
+        "finish": "chrome",
+        "colorName": "Chrome Silver",
+        "colorHex": "#c9ccd1"
+      }
+    ],
+    "featured": true,
+    "beforeAfter": {
+      "before": "/images/vehicles/car.jpg",
+      "after": "/images/vehicles/car.jpg",
+      "label": "BMW 3 Series — Gloss Carbon"
+    },
+    "description": "Every panel in this kit is laser-cut to BMW 3 Series's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is chrome-finish film that resists fading and cracking under direct sun. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "Chrome-finish film that resists fading and cracking under direct sun",
+      "Typical install time: 1–2 days with a two-person install crew",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "mercedes-sprinter",
+    "slug": "mercedes-sprinter",
+    "title": "Mercedes-Benz Sprinter Precut Full Wrap Kit",
+    "category": "suv-van",
+    "vehicleType": "suv-van",
+    "shortDescription": "Premium precut gloss vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 2899,
+    "rating": 4.5,
+    "reviewCount": 207,
+    "tags": [
+      "mercedes-benz",
+      "sprinter",
+      "van",
+      "cargo van"
+    ],
+    "fitment": [
+      {
+        "make": "Mercedes-Benz",
+        "models": [
+          "Sprinter"
+        ],
+        "yearStart": 2019,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/van.jpg",
+    "variants": [
+      {
+        "id": "mercedes-sprinter-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Black",
+        "colorHex": "#0b0b0d"
+      },
+      {
+        "id": "mercedes-sprinter-matte",
+        "finish": "matte",
+        "colorName": "Matte Gunmetal",
+        "colorHex": "#3a3d42"
+      },
+      {
+        "id": "mercedes-sprinter-satin",
+        "finish": "satin",
+        "colorName": "Satin Ember Orange",
+        "colorHex": "#c8501f"
+      }
+    ],
+    "description": "Every panel in this kit is laser-cut to Mercedes-Benz Sprinter's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is high-gloss cast vinyl with a mirror-like topcoat that holds its shine for years. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "High-gloss cast vinyl with a mirror-like topcoat that holds its shine for years",
+      "Typical install time: 2–3 days given the extra panel length",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "dodge-challenger",
+    "slug": "dodge-challenger",
+    "title": "Dodge Challenger Precut Full Wrap Kit",
+    "category": "car",
+    "vehicleType": "car",
+    "shortDescription": "Premium precut color-shift vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 1849,
+    "rating": 4.6,
+    "reviewCount": 260,
+    "tags": [
+      "dodge",
+      "challenger",
+      "muscle car"
+    ],
+    "fitment": [
+      {
+        "make": "Dodge",
+        "models": [
+          "Challenger"
+        ],
+        "yearStart": 2015,
+        "yearEnd": 2023
+      }
+    ],
+    "baseImage": "/images/vehicles/car.jpg",
+    "variants": [
+      {
+        "id": "dodge-challenger-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Black",
+        "colorHex": "#0b0b0d"
+      },
+      {
+        "id": "dodge-challenger-satin",
+        "finish": "satin",
+        "colorName": "Satin Steel Blue",
+        "colorHex": "#1f3a5f"
+      },
+      {
+        "id": "dodge-challenger-colorShift",
+        "finish": "colorShift",
+        "colorName": "Color-Shift Nebula",
+        "colorHex": "#5b3df5"
+      }
+    ],
+    "description": "Every panel in this kit is laser-cut to Dodge Challenger's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is color-shift topcoat that shifts hue depending on the angle of light. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "Color-shift topcoat that shifts hue depending on the angle of light",
+      "Typical install time: 1–2 days with a two-person install crew",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "ram-1500",
+    "slug": "ram-1500",
+    "title": "RAM 1500 Precut Full Wrap Kit",
+    "category": "truck",
+    "vehicleType": "truck",
+    "shortDescription": "Premium precut matte vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 2299,
+    "rating": 4.7,
+    "reviewCount": 53,
+    "tags": [
+      "ram",
+      "1500",
+      "pickup truck"
+    ],
+    "fitment": [
+      {
+        "make": "RAM",
+        "models": [
+          "1500"
+        ],
+        "yearStart": 2019,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/truck.jpg",
+    "variants": [
+      {
+        "id": "ram-1500-matte",
+        "finish": "matte",
+        "colorName": "Matte Black",
+        "colorHex": "#1c1b1f"
+      },
+      {
+        "id": "ram-1500-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Red",
+        "colorHex": "#c81d25"
+      },
+      {
+        "id": "ram-1500-chrome",
+        "finish": "chrome",
+        "colorName": "Chrome Silver",
+        "colorHex": "#c9ccd1"
+      }
+    ],
+    "description": "Every panel in this kit is laser-cut to RAM 1500's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is chrome-finish film that resists fading and cracking under direct sun. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "Chrome-finish film that resists fading and cracking under direct sun",
+      "Typical install time: 1–2 days, slightly longer around bed rails and tonneau trim",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "subaru-wrx",
+    "slug": "subaru-wrx",
+    "title": "Subaru WRX Precut Full Wrap Kit",
+    "category": "car",
+    "vehicleType": "car",
+    "shortDescription": "Premium precut gloss vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 1699,
+    "rating": 4.8,
+    "reviewCount": 106,
+    "tags": [
+      "subaru",
+      "wrx",
+      "rally",
+      "sedan"
+    ],
+    "fitment": [
+      {
+        "make": "Subaru",
+        "models": [
+          "WRX"
+        ],
+        "yearStart": 2015,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/car.jpg",
+    "variants": [
+      {
+        "id": "subaru-wrx-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Black",
+        "colorHex": "#0b0b0d"
+      },
+      {
+        "id": "subaru-wrx-satin",
+        "finish": "satin",
+        "colorName": "Satin Steel Blue",
+        "colorHex": "#1f3a5f"
+      },
+      {
+        "id": "subaru-wrx-matte",
+        "finish": "matte",
+        "colorName": "Matte Olive",
+        "colorHex": "#4b5320"
+      }
+    ],
+    "description": "Every panel in this kit is laser-cut to Subaru WRX's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is high-gloss cast vinyl with a mirror-like topcoat that holds its shine for years. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "High-gloss cast vinyl with a mirror-like topcoat that holds its shine for years",
+      "Typical install time: 1–2 days with a two-person install crew",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "harley-davidson-street-glide",
+    "slug": "harley-davidson-street-glide",
+    "title": "Harley-Davidson Street Glide Precut Wrap Kit",
+    "category": "motorcycle",
+    "vehicleType": "motorcycle",
+    "shortDescription": "Premium precut gloss vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 899,
+    "rating": 4.9,
+    "reviewCount": 159,
+    "tags": [
+      "harley-davidson",
+      "street glide",
+      "motorcycle"
+    ],
+    "fitment": [
+      {
+        "make": "Harley-Davidson",
+        "models": [
+          "Street Glide"
+        ],
+        "yearStart": 2014,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/motorcycle.jpg",
+    "variants": [
+      {
+        "id": "harley-davidson-street-glide-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Black",
+        "colorHex": "#0b0b0d"
+      },
+      {
+        "id": "harley-davidson-street-glide-matte",
+        "finish": "matte",
+        "colorName": "Matte Gunmetal",
+        "colorHex": "#3a3d42"
+      },
+      {
+        "id": "harley-davidson-street-glide-chrome",
+        "finish": "chrome",
+        "colorName": "Chrome Silver",
+        "colorHex": "#c9ccd1"
+      }
+    ],
+    "description": "Every panel in this kit is laser-cut to Harley-Davidson Street Glide's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is chrome-finish film that resists fading and cracking under direct sun. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "Chrome-finish film that resists fading and cracking under direct sun",
+      "Typical install time: a single afternoon, tank and fairings only",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "yamaha-yzf-r1",
+    "slug": "yamaha-yzf-r1",
+    "title": "Yamaha YZF-R1 Precut Wrap Kit",
+    "category": "motorcycle",
+    "vehicleType": "motorcycle",
+    "shortDescription": "Premium precut color-shift vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 799,
+    "rating": 4.4,
+    "reviewCount": 212,
+    "tags": [
+      "yamaha",
+      "yzf-r1",
+      "motorcycle",
+      "sportbike"
+    ],
+    "fitment": [
+      {
+        "make": "Yamaha",
+        "models": [
+          "YZF-R1"
+        ],
+        "yearStart": 2015,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/motorcycle.jpg",
+    "variants": [
+      {
+        "id": "yamaha-yzf-r1-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Black",
+        "colorHex": "#0b0b0d"
+      },
+      {
+        "id": "yamaha-yzf-r1-colorShift",
+        "finish": "colorShift",
+        "colorName": "Color-Shift Solaris",
+        "colorHex": "#d9376e"
+      },
+      {
+        "id": "yamaha-yzf-r1-carbon",
+        "finish": "carbon",
+        "colorName": "Carbon Fiber Black",
+        "colorHex": "#15151a"
+      }
+    ],
+    "description": "Every panel in this kit is laser-cut to Yamaha YZF-R1's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is color-shift topcoat that shifts hue depending on the angle of light. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "Color-shift topcoat that shifts hue depending on the angle of light",
+      "Typical install time: a single afternoon, tank and fairings only",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "boston-whaler-outrage-230",
+    "slug": "boston-whaler-outrage-230",
+    "title": "Boston Whaler Outrage 230 Hull Wrap Kit",
+    "category": "boat",
+    "vehicleType": "boat",
+    "shortDescription": "Premium precut gloss vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 3199,
+    "rating": 4.5,
+    "reviewCount": 265,
+    "tags": [
+      "boston whaler",
+      "boat",
+      "marine wrap"
+    ],
+    "fitment": [
+      {
+        "make": "Boston Whaler",
+        "models": [
+          "Outrage 230"
+        ],
+        "yearStart": 2016,
+        "yearEnd": 2026
+      }
+    ],
+    "baseImage": "/images/vehicles/boat.jpg",
+    "variants": [
+      {
+        "id": "boston-whaler-outrage-230-gloss",
+        "finish": "gloss",
+        "colorName": "Gloss Black",
+        "colorHex": "#0b0b0d"
+      },
+      {
+        "id": "boston-whaler-outrage-230-matte",
+        "finish": "matte",
+        "colorName": "Matte Gunmetal",
+        "colorHex": "#3a3d42"
+      },
+      {
+        "id": "boston-whaler-outrage-230-satin",
+        "finish": "satin",
+        "colorName": "Satin Ember Orange",
+        "colorHex": "#c8501f"
+      }
+    ],
+    "featured": true,
+    "beforeAfter": {
+      "before": "/images/vehicles/boat.jpg",
+      "after": "/images/vehicles/boat.jpg",
+      "label": "Boston Whaler Outrage 230 — Gloss White"
+    },
+    "description": "Every panel in this kit is laser-cut to Boston Whaler Outrage 230 Hull Wrap Kit's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is high-gloss cast vinyl with a mirror-like topcoat that holds its shine for years. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
+    "highlights": [
+      "Laser-cut, model-specific panels — no trimming or guesswork",
+      "High-gloss cast vinyl with a mirror-like topcoat that holds its shine for years",
+      "Typical install time: 2–3 days accounting for hull curvature",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "window-tint-film-roll",
+    "slug": "window-tint-film-roll",
+    "title": "Precision Ceramic Window Tint Film — 36in Roll",
+    "category": "tint",
+    "vehicleType": null,
+    "shortDescription": "Premium precut matte vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 129,
+    "rating": 4.6,
+    "reviewCount": 58,
+    "tags": [
+      "tint",
+      "ceramic film",
+      "window film"
+    ],
+    "fitment": null,
+    "baseImage": "/images/vehicles/tint.jpg",
+    "variants": [
+      {
+        "id": "window-tint-film-roll-matte",
+        "finish": "matte",
+        "colorName": "Matte Black",
+        "colorHex": "#1c1b1f"
+      },
+      {
+        "id": "window-tint-film-roll-satin",
+        "finish": "satin",
+        "colorName": "Satin Steel Blue",
+        "colorHex": "#1f3a5f"
+      }
+    ],
+    "description": "Precision Ceramic Window Tint Film — 36in Roll is built for daily use on the shop floor or in the driveway. Ceramic construction blocks heat without the purple fade of dyed film. Backed by our standard workmanship guarantee when paired with any Wrapline kit.",
+    "highlights": [
+      "Shop-grade construction built for repeated professional use",
+      "Typical install time: under an hour, no install crew needed",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  },
+  {
+    "id": "pro-heat-gun-kit",
+    "slug": "pro-heat-gun-kit",
+    "title": "Pro Installer Heat Gun & Squeegee Kit",
+    "category": "tools",
+    "vehicleType": null,
+    "shortDescription": "Premium precut matte vinyl wrap kit, laser-cut for a factory-tight fit.",
+    "basePrice": 89,
+    "rating": 4.7,
+    "reviewCount": 111,
+    "tags": [
+      "tools",
+      "heat gun",
+      "squeegee",
+      "install kit"
+    ],
+    "fitment": null,
+    "baseImage": "/images/vehicles/tools.jpg",
+    "variants": [
+      {
+        "id": "pro-heat-gun-kit-matte",
+        "finish": "matte",
+        "colorName": "Matte Black",
+        "colorHex": "#1c1b1f"
+      }
+    ],
+    "description": "Pro Installer Heat Gun & Squeegee Kit is built for daily use on the shop floor or in the driveway. Professional-grade tools that hold up to repeated installs, not just one job. Backed by our standard workmanship guarantee when paired with any Wrapline kit.",
+    "highlights": [
+      "Shop-grade construction built for repeated professional use",
+      "Typical install time: under an hour, no install crew needed",
+      "3-year manufacturer warranty against cracking, fading, and lifting"
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="tintBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b5b64"/>
+      <stop offset="1" stop-color="#25252b"/>
+    </linearGradient>
+  </defs>
+  <rect x="220" y="60" width="360" height="280" rx="18" fill="url(#tintBody)"/>
+  <rect x="252" y="92" width="296" height="216" rx="10" fill="#0d0d10" opacity="0.5"/>
+  <circle cx="400" cy="330" r="46" fill="#141417"/>
+</svg>

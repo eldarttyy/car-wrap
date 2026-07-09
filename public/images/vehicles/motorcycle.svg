@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="motoBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b5b64"/>
+      <stop offset="1" stop-color="#25252b"/>
+    </linearGradient>
+    <radialGradient id="motoShadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#000" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="400" cy="335" rx="260" ry="24" fill="url(#motoShadow)"/>
+  <path d="M260 190 C 300 170 350 168 380 190 L 430 175 L 520 175 C 545 175 565 190 572 212
+           L 585 250 L 545 250 C 545 225 524 205 499 205 C 474 205 453 225 453 250
+           L 340 250 C 340 225 319 205 294 205 C 269 205 248 225 248 250 L 215 250 Z"
+        fill="url(#motoBody)"/>
+  <path d="M380 190 L 350 240 L 260 250" stroke="#0d0d10" stroke-width="10" fill="none" opacity="0.6"/>
+  <rect x="235" y="150" width="70" height="14" rx="6" fill="#141417" transform="rotate(-18 235 150)"/>
+  <circle cx="271" cy="292" r="52" fill="none" stroke="#0c0c0e" stroke-width="14"/>
+  <circle cx="271" cy="292" r="20" fill="#8b8b93"/>
+  <circle cx="521" cy="292" r="52" fill="none" stroke="#0c0c0e" stroke-width="14"/>
+  <circle cx="521" cy="292" r="20" fill="#8b8b93"/>
+</svg>

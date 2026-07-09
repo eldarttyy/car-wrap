@@ -1,0 +1,74 @@
+"use client";
+
+import Image from "next/image";
+import { CompareSlider } from "@/components/ui/compare-slider";
+import { ColorTintedImage } from "@/components/ui/color-tinted-image";
+import { Swatch } from "@/components/ui/swatch";
+import { useLanguage } from "@/lib/i18n/language-context";
+import type { Product, ProductVariant } from "@/lib/commerce/types";
+
+export function ProductGallery({
+  product,
+  variant,
+  onSelectVariant,
+}: {
+  product: Product;
+  variant: ProductVariant;
+  onSelectVariant: (variant: ProductVariant) => void;
+}) {
+  const { t } = useLanguage();
+  return (
+    <div>
+      {product.beforeAfter ? (
+        <CompareSlider
+          label={product.title}
+          className="lg:h-[28rem] lg:aspect-auto"
+          before={
+            <div className="relative h-full w-full">
+              <Image src={product.baseImage} alt={`Stock ${product.title}`} fill priority className="object-contain" />
+            </div>
+          }
+          after={
+            <ColorTintedImage
+              src={product.baseImage}
+              alt={`${product.title} in ${variant.colorName}`}
+              colorHex={variant.colorHex}
+              finish={variant.finish}
+              priority
+              className="h-full w-full"
+            />
+          }
+        />
+      ) : (
+        <div className="relative aspect-square w-full overflow-hidden rounded-xl bg-surface lg:aspect-auto lg:h-[28rem]">
+          <ColorTintedImage
+            src={product.baseImage}
+            alt={`${product.title} in ${variant.colorName}`}
+            colorHex={variant.colorHex}
+            finish={variant.finish}
+            priority
+            className="h-full w-full"
+          />
+        </div>
+      )}
+
+      <div
+        role="radiogroup"
+        aria-label={t("productDetail.finishAndColor")}
+        className="mt-5 flex flex-wrap gap-3"
+      >
+        {product.variants.map((v) => (
+          <Swatch
+            key={v.id}
+            colorHex={v.colorHex}
+            finish={v.finish}
+            label={`${v.colorName}, ${t(`finishes.${v.finish}`)}`}
+            selected={v.id === variant.id}
+            size="lg"
+            onSelect={() => onSelectVariant(v)}
+          />
+        ))}
+      </div>
+    </div>
+  );
+}

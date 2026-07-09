@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="suvBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b5b64"/>
+      <stop offset="1" stop-color="#25252b"/>
+    </linearGradient>
+    <radialGradient id="suvShadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#000" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="400" cy="335" rx="330" ry="27" fill="url(#suvShadow)"/>
+  <path d="M100 260 L 100 175 C 100 155 116 140 136 140 L 220 140 L 250 95
+           C 262 78 284 68 306 68 L 494 68 C 516 68 538 78 550 95 L 580 140 L 664 140
+           C 684 140 700 155 700 175 L 700 260 L 690 292 L 640 292
+           C 640 260 610 235 578 235 C 546 235 520 260 520 292 L 290 292
+           C 290 260 260 235 228 235 C 196 235 170 260 170 292 L 110 292 Z"
+        fill="url(#suvBody)"/>
+  <path d="M264 144 L 288 104 C 296 92 312 84 328 84 L 472 84 C 488 84 504 92 512 104 L 536 144 Z" fill="#0d0d10" opacity="0.55"/>
+  <line x1="400" y1="84" x2="400" y2="144" stroke="#0d0d10" stroke-width="6" opacity="0.5"/>
+  <circle cx="228" cy="292" r="48" fill="#0c0c0e"/>
+  <circle cx="228" cy="292" r="23" fill="#8b8b93"/>
+  <circle cx="578" cy="292" r="48" fill="#0c0c0e"/>
+  <circle cx="578" cy="292" r="23" fill="#8b8b93"/>
+  <rect x="110" y="222" width="580" height="6" rx="3" fill="#ffffff" opacity="0.16"/>
+</svg>

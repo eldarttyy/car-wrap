@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="truckBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b5b64"/>
+      <stop offset="1" stop-color="#25252b"/>
+    </linearGradient>
+    <radialGradient id="truckShadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#000" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="400" cy="335" rx="340" ry="26" fill="url(#truckShadow)"/>
+  <path d="M90 260
+           L 90 190
+           C 90 165 108 148 133 148
+           L 250 148
+           L 300 95
+           C 315 80 340 72 365 72
+           L 430 72
+           C 450 72 468 82 478 100
+           L 505 148
+           L 690 148
+           C 700 148 706 156 706 166
+           L 706 260
+           L 690 292 L 640 292
+           C 640 260 610 235 578 235
+           C 546 235 520 260 520 292
+           L 290 292
+           C 290 260 260 235 228 235
+           C 196 235 170 260 170 292
+           L 120 292 Z"
+        fill="url(#truckBody)"/>
+  <path d="M262 152 L 305 108 C 316 96 334 88 352 88 L 415 88 C 430 88 444 96 452 110 L 480 152 Z" fill="#0d0d10" opacity="0.55"/>
+  <rect x="505" y="150" width="185" height="70" rx="6" fill="#141417"/>
+  <circle cx="228" cy="292" r="46" fill="#0c0c0e"/>
+  <circle cx="228" cy="292" r="22" fill="#8b8b93"/>
+  <circle cx="578" cy="292" r="46" fill="#0c0c0e"/>
+  <circle cx="578" cy="292" r="22" fill="#8b8b93"/>
+  <rect x="100" y="222" width="600" height="6" rx="3" fill="#ffffff" opacity="0.16"/>
+</svg>

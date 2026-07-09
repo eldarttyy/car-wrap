@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="carBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b5b64"/>
+      <stop offset="1" stop-color="#25252b"/>
+    </linearGradient>
+    <radialGradient id="carShadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#000" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="400" cy="330" rx="320" ry="28" fill="url(#carShadow)"/>
+  <path d="M110 250
+           C 130 190 190 150 260 140
+           L 320 100
+           C 360 78 460 78 500 100
+           L 560 140
+           C 630 148 690 190 700 250
+           L 700 270
+           C 700 285 685 292 665 292
+           L 640 292
+           C 640 260 610 235 578 235
+           C 546 235 520 260 520 292
+           L 290 292
+           C 290 260 260 235 228 235
+           C 196 235 170 260 170 292
+           L 140 292
+           C 122 292 108 285 108 270 Z"
+        fill="url(#carBody)"/>
+  <path d="M330 108 C 362 92 448 92 480 108 L 470 145 L 340 145 Z" fill="#0d0d10" opacity="0.55"/>
+  <circle cx="228" cy="292" r="46" fill="#0c0c0e"/>
+  <circle cx="228" cy="292" r="22" fill="#8b8b93"/>
+  <circle cx="578" cy="292" r="46" fill="#0c0c0e"/>
+  <circle cx="578" cy="292" r="22" fill="#8b8b93"/>
+  <rect x="120" y="222" width="560" height="6" rx="3" fill="#ffffff" opacity="0.18"/>
+</svg>

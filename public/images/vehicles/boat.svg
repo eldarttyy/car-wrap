@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="boatBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b5b64"/>
+      <stop offset="1" stop-color="#25252b"/>
+    </linearGradient>
+    <radialGradient id="boatShadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#000" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="400" cy="300" rx="330" ry="20" fill="url(#boatShadow)"/>
+  <path d="M120 220 L 680 220 L 620 275 C 610 283 596 288 582 288 L 218 288
+           C 204 288 190 283 180 275 Z" fill="url(#boatBody)"/>
+  <rect x="330" y="150" width="30" height="72" rx="4" fill="#141417"/>
+  <rect x="290" y="140" width="120" height="16" rx="6" fill="#0d0d10" opacity="0.6"/>
+  <path d="M120 220 C 100 210 96 188 110 172" stroke="#25252b" stroke-width="10" fill="none"/>
+</svg>

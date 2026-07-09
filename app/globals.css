@@ -1,0 +1,208 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---- Raw palette (mirrors lib/theme/tokens.ts) ---- */
+:root {
+  --neutral-0: #ffffff;
+  --neutral-50: #f6f6f7;
+  --neutral-100: #e9e9ec;
+  --neutral-200: #d3d3d9;
+  --neutral-300: #adadb8;
+  --neutral-400: #82828f;
+  --neutral-500: #5f5f6b;
+  --neutral-600: #454550;
+  --neutral-700: #302f38;
+  --neutral-800: #1e1d24;
+  --neutral-900: #131218;
+  --neutral-950: #0a090d;
+
+  --accent-50: #fff2ec;
+  --accent-100: #ffe0d1;
+  --accent-200: #ffbfa3;
+  --accent-300: #ff9770;
+  --accent-400: #ff6a3d;
+  --accent-500: #ff4415;
+  --accent-600: #e62f04;
+  --accent-700: #bd2404;
+  --accent-800: #94200a;
+  --accent-900: #791e0d;
+  --accent-950: #420b03;
+
+  --signal-info: #3b82f6;
+  --signal-success: #22c55e;
+  --signal-warning: #f59e0b;
+  --signal-danger: #ef4444;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.06);
+  --shadow-md: 0 4px 12px -2px rgb(0 0 0 / 0.12);
+  --shadow-lg: 0 16px 40px -8px rgb(0 0 0 / 0.25);
+  --shadow-glow: 0 0 0 1px rgb(255 68 21 / 0.4), 0 8px 30px -4px rgb(255 68 21 / 0.35);
+
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-emphasized: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ---- Semantic tokens (theme-aware) ---- */
+:root {
+  --color-scheme: light;
+  --background: var(--neutral-0);
+  --surface: var(--neutral-50);
+  --surface-raised: var(--neutral-0);
+  --foreground: var(--neutral-900);
+  --foreground-muted: var(--neutral-500);
+  --border: var(--neutral-200);
+}
+
+.dark {
+  --color-scheme: dark;
+  --background: var(--neutral-950);
+  --surface: var(--neutral-900);
+  --surface-raised: var(--neutral-800);
+  --foreground: var(--neutral-50);
+  --foreground-muted: var(--neutral-300);
+  --border: var(--neutral-700);
+}
+
+html {
+  color-scheme: var(--color-scheme);
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-border: var(--border);
+
+  --color-neutral-0: var(--neutral-0);
+  --color-neutral-50: var(--neutral-50);
+  --color-neutral-100: var(--neutral-100);
+  --color-neutral-200: var(--neutral-200);
+  --color-neutral-300: var(--neutral-300);
+  --color-neutral-400: var(--neutral-400);
+  --color-neutral-500: var(--neutral-500);
+  --color-neutral-600: var(--neutral-600);
+  --color-neutral-700: var(--neutral-700);
+  --color-neutral-800: var(--neutral-800);
+  --color-neutral-900: var(--neutral-900);
+  --color-neutral-950: var(--neutral-950);
+
+  --color-accent-50: var(--accent-50);
+  --color-accent-100: var(--accent-100);
+  --color-accent-200: var(--accent-200);
+  --color-accent-300: var(--accent-300);
+  --color-accent-400: var(--accent-400);
+  --color-accent-500: var(--accent-500);
+  --color-accent-600: var(--accent-600);
+  --color-accent-700: var(--accent-700);
+  --color-accent-800: var(--accent-800);
+  --color-accent-900: var(--accent-900);
+  --color-accent-950: var(--accent-950);
+
+  --color-info: var(--signal-info);
+  --color-success: var(--signal-success);
+  --color-warning: var(--signal-warning);
+  --color-danger: var(--signal-danger);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-full: var(--radius-full);
+
+  --shadow-glow: var(--shadow-glow);
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee 36s linear infinite;
+}
+
+.marquee-track:hover,
+.marquee-track:focus-within {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  transition:
+    background-color 0.3s var(--ease-standard),
+    color 0.3s var(--ease-standard);
+}
+
+/* Consistent, visible focus state for every interactive element. */
+:focus-visible {
+  outline: 2px solid var(--accent-500);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Smooth crossfade for the language toggle (see lib/i18n/language-context.tsx). */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.32s;
+  animation-timing-function: var(--ease-emphasized);
+}
+
+::view-transition-old(root) {
+  animation-name: language-fade-out;
+}
+
+::view-transition-new(root) {
+  animation-name: language-fade-in;
+}
+
+@keyframes language-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes language-fade-in {
+  from {
+    opacity: 0;
+  }
+}

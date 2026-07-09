@@ -1,0 +1,758 @@
+[
+  {
+    "id": "tesla-model-3-review-1",
+    "productId": "tesla-model-3",
+    "author": "Priya K.",
+    "rating": 5,
+    "title": "Fit was dead-on",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2025-05-12"
+  },
+  {
+    "id": "tesla-model-3-review-2",
+    "productId": "tesla-model-3",
+    "author": "Dana W.",
+    "rating": 5,
+    "title": "Better than factory paint",
+    "body": "Panels lined up perfectly around the mirrors and handles — zero trimming needed. Took a full weekend with a friend but the result looks OEM.",
+    "date": "2025-12-20"
+  },
+  {
+    "id": "tesla-model-3-review-3",
+    "productId": "tesla-model-3",
+    "author": "Elena V.",
+    "rating": 5,
+    "title": "Fit was dead-on",
+    "body": "Color match to the photos was spot on and the finish has held up through a full season of daily driving.",
+    "date": "2026-04-15"
+  },
+  {
+    "id": "tesla-model-y-review-1",
+    "productId": "tesla-model-y",
+    "author": "Elena V.",
+    "rating": 5,
+    "title": "Worth every penny",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2026-04-13"
+  },
+  {
+    "id": "tesla-model-y-review-2",
+    "productId": "tesla-model-y",
+    "author": "Ines F.",
+    "rating": 5,
+    "title": "Exactly as described",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2026-05-15"
+  },
+  {
+    "id": "tesla-model-y-review-3",
+    "productId": "tesla-model-y",
+    "author": "Owen L.",
+    "rating": 5,
+    "title": "Install day went smooth",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2025-08-05"
+  },
+  {
+    "id": "ford-f150-review-1",
+    "productId": "ford-f150",
+    "author": "Sam T.",
+    "rating": 5,
+    "title": "Worth every penny",
+    "body": "Panels lined up perfectly around the mirrors and handles — zero trimming needed. Took a full weekend with a friend but the result looks OEM.",
+    "date": "2025-06-13"
+  },
+  {
+    "id": "ford-f150-review-2",
+    "productId": "ford-f150",
+    "author": "Devon S.",
+    "rating": 5,
+    "title": "Exactly as described",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2025-08-05"
+  },
+  {
+    "id": "ford-f150-review-3",
+    "productId": "ford-f150",
+    "author": "Rosa H.",
+    "rating": 5,
+    "title": "Exactly as described",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2025-03-03"
+  },
+  {
+    "id": "ford-f150-review-4",
+    "productId": "ford-f150",
+    "author": "Dana W.",
+    "rating": 5,
+    "title": "Fit was dead-on",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2026-05-13"
+  },
+  {
+    "id": "ford-f150-review-5",
+    "productId": "ford-f150",
+    "author": "Alicia M.",
+    "rating": 5,
+    "title": "Worth every penny",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2026-05-27"
+  },
+  {
+    "id": "ford-mustang-review-1",
+    "productId": "ford-mustang",
+    "author": "Elena V.",
+    "rating": 5,
+    "title": "Exactly as described",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2025-05-28"
+  },
+  {
+    "id": "ford-mustang-review-2",
+    "productId": "ford-mustang",
+    "author": "Devon S.",
+    "rating": 4,
+    "title": "Happy overall",
+    "body": "Mostly precut correctly, needed a little trimming around one trim piece but nothing major.",
+    "date": "2026-04-25"
+  },
+  {
+    "id": "ford-mustang-review-3",
+    "productId": "ford-mustang",
+    "author": "Maddie C.",
+    "rating": 5,
+    "title": "Fit was dead-on",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2025-07-18"
+  },
+  {
+    "id": "ford-mustang-review-4",
+    "productId": "ford-mustang",
+    "author": "Sam T.",
+    "rating": 5,
+    "title": "Better than factory paint",
+    "body": "Panels lined up perfectly around the mirrors and handles — zero trimming needed. Took a full weekend with a friend but the result looks OEM.",
+    "date": "2026-02-26"
+  },
+  {
+    "id": "ford-mustang-review-5",
+    "productId": "ford-mustang",
+    "author": "Alicia M.",
+    "rating": 3,
+    "title": "Happy overall",
+    "body": "Mostly precut correctly, needed a little trimming around one trim piece but nothing major.",
+    "date": "2026-05-08"
+  },
+  {
+    "id": "ford-bronco-review-1",
+    "productId": "ford-bronco",
+    "author": "Owen L.",
+    "rating": 5,
+    "title": "Fit was dead-on",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2025-06-29"
+  },
+  {
+    "id": "ford-bronco-review-2",
+    "productId": "ford-bronco",
+    "author": "Dana W.",
+    "rating": 5,
+    "title": "Worth every penny",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2026-01-17"
+  },
+  {
+    "id": "ford-bronco-review-3",
+    "productId": "ford-bronco",
+    "author": "Sam T.",
+    "rating": 5,
+    "title": "Exactly as described",
+    "body": "Second kit I've bought from Wrapline, same great precut fitment. Ordering another for my second vehicle.",
+    "date": "2025-11-16"
+  },
+  {
+    "id": "chevrolet-silverado-review-1",
+    "productId": "chevrolet-silverado",
+    "author": "Grant P.",
+    "rating": 4,
+    "title": "Solid but not perfect",
+    "body": "Color is great, took a bit longer to install than expected but the end result was worth it.",
+    "date": "2025-11-10"
+  },
+  {
+    "id": "chevrolet-silverado-review-2",
+    "productId": "chevrolet-silverado",
+    "author": "Christine Y.",
+    "rating": 4,
+    "title": "Good kit, minor trimming",
+    "body": "Would buy again — just wish the instructions were a little more detailed for first-timers.",
+    "date": "2025-07-31"
+  },
+  {
+    "id": "chevrolet-silverado-review-3",
+    "productId": "chevrolet-silverado",
+    "author": "Marcus D.",
+    "rating": 5,
+    "title": "Fit was dead-on",
+    "body": "Panels lined up perfectly around the mirrors and handles — zero trimming needed. Took a full weekend with a friend but the result looks OEM.",
+    "date": "2026-04-28"
+  },
+  {
+    "id": "chevrolet-camaro-review-1",
+    "productId": "chevrolet-camaro",
+    "author": "Kenji O.",
+    "rating": 3,
+    "title": "Happy overall",
+    "body": "Mostly precut correctly, needed a little trimming around one trim piece but nothing major.",
+    "date": "2025-02-21"
+  },
+  {
+    "id": "chevrolet-camaro-review-2",
+    "productId": "chevrolet-camaro",
+    "author": "Devon S.",
+    "rating": 5,
+    "title": "Exactly as described",
+    "body": "Second kit I've bought from Wrapline, same great precut fitment. Ordering another for my second vehicle.",
+    "date": "2025-09-18"
+  },
+  {
+    "id": "chevrolet-camaro-review-3",
+    "productId": "chevrolet-camaro",
+    "author": "Devon S.",
+    "rating": 5,
+    "title": "Better than factory paint",
+    "body": "Second kit I've bought from Wrapline, same great precut fitment. Ordering another for my second vehicle.",
+    "date": "2025-06-26"
+  },
+  {
+    "id": "chevrolet-camaro-review-4",
+    "productId": "chevrolet-camaro",
+    "author": "Dana W.",
+    "rating": 5,
+    "title": "Worth every penny",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2025-09-23"
+  },
+  {
+    "id": "chevrolet-camaro-review-5",
+    "productId": "chevrolet-camaro",
+    "author": "Sam T.",
+    "rating": 5,
+    "title": "Install day went smooth",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2025-09-08"
+  },
+  {
+    "id": "jeep-wrangler-review-1",
+    "productId": "jeep-wrangler",
+    "author": "Rosa H.",
+    "rating": 5,
+    "title": "Install day went smooth",
+    "body": "Panels lined up perfectly around the mirrors and handles — zero trimming needed. Took a full weekend with a friend but the result looks OEM.",
+    "date": "2025-04-13"
+  },
+  {
+    "id": "jeep-wrangler-review-2",
+    "productId": "jeep-wrangler",
+    "author": "Maddie C.",
+    "rating": 5,
+    "title": "Install day went smooth",
+    "body": "Color match to the photos was spot on and the finish has held up through a full season of daily driving.",
+    "date": "2025-09-10"
+  },
+  {
+    "id": "jeep-wrangler-review-3",
+    "productId": "jeep-wrangler",
+    "author": "Grant P.",
+    "rating": 5,
+    "title": "Fit was dead-on",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2025-09-24"
+  },
+  {
+    "id": "jeep-wrangler-review-4",
+    "productId": "jeep-wrangler",
+    "author": "Kenji O.",
+    "rating": 5,
+    "title": "Worth every penny",
+    "body": "Second kit I've bought from Wrapline, same great precut fitment. Ordering another for my second vehicle.",
+    "date": "2026-05-19"
+  },
+  {
+    "id": "toyota-tacoma-review-1",
+    "productId": "toyota-tacoma",
+    "author": "Kenji O.",
+    "rating": 5,
+    "title": "Exactly as described",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2025-12-09"
+  },
+  {
+    "id": "toyota-tacoma-review-2",
+    "productId": "toyota-tacoma",
+    "author": "Dana W.",
+    "rating": 5,
+    "title": "Worth every penny",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2025-07-05"
+  },
+  {
+    "id": "toyota-tacoma-review-3",
+    "productId": "toyota-tacoma",
+    "author": "Grant P.",
+    "rating": 5,
+    "title": "Fit was dead-on",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2026-05-25"
+  },
+  {
+    "id": "toyota-tacoma-review-4",
+    "productId": "toyota-tacoma",
+    "author": "Kenji O.",
+    "rating": 5,
+    "title": "Install day went smooth",
+    "body": "Panels lined up perfectly around the mirrors and handles — zero trimming needed. Took a full weekend with a friend but the result looks OEM.",
+    "date": "2026-04-06"
+  },
+  {
+    "id": "toyota-4runner-review-1",
+    "productId": "toyota-4runner",
+    "author": "Devon S.",
+    "rating": 5,
+    "title": "Install day went smooth",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2025-09-01"
+  },
+  {
+    "id": "toyota-4runner-review-2",
+    "productId": "toyota-4runner",
+    "author": "Grant P.",
+    "rating": 5,
+    "title": "Worth every penny",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2025-06-13"
+  },
+  {
+    "id": "toyota-4runner-review-3",
+    "productId": "toyota-4runner",
+    "author": "Alicia M.",
+    "rating": 5,
+    "title": "Better than factory paint",
+    "body": "Panels lined up perfectly around the mirrors and handles — zero trimming needed. Took a full weekend with a friend but the result looks OEM.",
+    "date": "2026-02-27"
+  },
+  {
+    "id": "honda-civic-review-1",
+    "productId": "honda-civic",
+    "author": "Devon S.",
+    "rating": 5,
+    "title": "Install day went smooth",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2025-10-16"
+  },
+  {
+    "id": "honda-civic-review-2",
+    "productId": "honda-civic",
+    "author": "Dana W.",
+    "rating": 4,
+    "title": "Happy overall",
+    "body": "Would buy again — just wish the instructions were a little more detailed for first-timers.",
+    "date": "2025-10-10"
+  },
+  {
+    "id": "honda-civic-review-3",
+    "productId": "honda-civic",
+    "author": "Jonah R.",
+    "rating": 4,
+    "title": "Solid but not perfect",
+    "body": "Would buy again — just wish the instructions were a little more detailed for first-timers.",
+    "date": "2025-11-27"
+  },
+  {
+    "id": "honda-civic-review-4",
+    "productId": "honda-civic",
+    "author": "Owen L.",
+    "rating": 5,
+    "title": "Install day went smooth",
+    "body": "Color match to the photos was spot on and the finish has held up through a full season of daily driving.",
+    "date": "2025-03-11"
+  },
+  {
+    "id": "honda-ridgeline-review-1",
+    "productId": "honda-ridgeline",
+    "author": "Kenji O.",
+    "rating": 4,
+    "title": "Good kit, minor trimming",
+    "body": "Color is great, took a bit longer to install than expected but the end result was worth it.",
+    "date": "2025-10-18"
+  },
+  {
+    "id": "honda-ridgeline-review-2",
+    "productId": "honda-ridgeline",
+    "author": "Jonah R.",
+    "rating": 5,
+    "title": "Exactly as described",
+    "body": "Color match to the photos was spot on and the finish has held up through a full season of daily driving.",
+    "date": "2025-07-30"
+  },
+  {
+    "id": "honda-ridgeline-review-3",
+    "productId": "honda-ridgeline",
+    "author": "Jonah R.",
+    "rating": 5,
+    "title": "Fit was dead-on",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2025-08-03"
+  },
+  {
+    "id": "bmw-3-series-review-1",
+    "productId": "bmw-3-series",
+    "author": "Peter N.",
+    "rating": 5,
+    "title": "Fit was dead-on",
+    "body": "Second kit I've bought from Wrapline, same great precut fitment. Ordering another for my second vehicle.",
+    "date": "2025-12-27"
+  },
+  {
+    "id": "bmw-3-series-review-2",
+    "productId": "bmw-3-series",
+    "author": "Maddie C.",
+    "rating": 5,
+    "title": "Exactly as described",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2025-08-19"
+  },
+  {
+    "id": "bmw-3-series-review-3",
+    "productId": "bmw-3-series",
+    "author": "Marcus D.",
+    "rating": 5,
+    "title": "Worth every penny",
+    "body": "Panels lined up perfectly around the mirrors and handles — zero trimming needed. Took a full weekend with a friend but the result looks OEM.",
+    "date": "2025-11-16"
+  },
+  {
+    "id": "bmw-3-series-review-4",
+    "productId": "bmw-3-series",
+    "author": "Maddie C.",
+    "rating": 5,
+    "title": "Install day went smooth",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2026-03-10"
+  },
+  {
+    "id": "bmw-3-series-review-5",
+    "productId": "bmw-3-series",
+    "author": "Jonah R.",
+    "rating": 5,
+    "title": "Fit was dead-on",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2025-10-31"
+  },
+  {
+    "id": "mercedes-sprinter-review-1",
+    "productId": "mercedes-sprinter",
+    "author": "Christine Y.",
+    "rating": 4,
+    "title": "Solid but not perfect",
+    "body": "Mostly precut correctly, needed a little trimming around one trim piece but nothing major.",
+    "date": "2025-12-23"
+  },
+  {
+    "id": "mercedes-sprinter-review-2",
+    "productId": "mercedes-sprinter",
+    "author": "Tyrell B.",
+    "rating": 5,
+    "title": "Install day went smooth",
+    "body": "Color match to the photos was spot on and the finish has held up through a full season of daily driving.",
+    "date": "2025-09-21"
+  },
+  {
+    "id": "mercedes-sprinter-review-3",
+    "productId": "mercedes-sprinter",
+    "author": "Owen L.",
+    "rating": 5,
+    "title": "Better than factory paint",
+    "body": "Panels lined up perfectly around the mirrors and handles — zero trimming needed. Took a full weekend with a friend but the result looks OEM.",
+    "date": "2025-10-10"
+  },
+  {
+    "id": "mercedes-sprinter-review-4",
+    "productId": "mercedes-sprinter",
+    "author": "Alicia M.",
+    "rating": 4,
+    "title": "Solid but not perfect",
+    "body": "Color is great, took a bit longer to install than expected but the end result was worth it.",
+    "date": "2026-05-17"
+  },
+  {
+    "id": "mercedes-sprinter-review-5",
+    "productId": "mercedes-sprinter",
+    "author": "Tyrell B.",
+    "rating": 5,
+    "title": "Install day went smooth",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2025-12-15"
+  },
+  {
+    "id": "dodge-challenger-review-1",
+    "productId": "dodge-challenger",
+    "author": "Elena V.",
+    "rating": 3,
+    "title": "Good kit, minor trimming",
+    "body": "Mostly precut correctly, needed a little trimming around one trim piece but nothing major.",
+    "date": "2025-04-03"
+  },
+  {
+    "id": "dodge-challenger-review-2",
+    "productId": "dodge-challenger",
+    "author": "Devon S.",
+    "rating": 5,
+    "title": "Exactly as described",
+    "body": "Panels lined up perfectly around the mirrors and handles — zero trimming needed. Took a full weekend with a friend but the result looks OEM.",
+    "date": "2025-12-08"
+  },
+  {
+    "id": "dodge-challenger-review-3",
+    "productId": "dodge-challenger",
+    "author": "Rosa H.",
+    "rating": 5,
+    "title": "Better than factory paint",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2025-11-03"
+  },
+  {
+    "id": "dodge-challenger-review-4",
+    "productId": "dodge-challenger",
+    "author": "Dana W.",
+    "rating": 4,
+    "title": "Happy overall",
+    "body": "Color is great, took a bit longer to install than expected but the end result was worth it.",
+    "date": "2026-06-06"
+  },
+  {
+    "id": "ram-1500-review-1",
+    "productId": "ram-1500",
+    "author": "Peter N.",
+    "rating": 5,
+    "title": "Exactly as described",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2025-11-21"
+  },
+  {
+    "id": "ram-1500-review-2",
+    "productId": "ram-1500",
+    "author": "Devon S.",
+    "rating": 5,
+    "title": "Fit was dead-on",
+    "body": "Color match to the photos was spot on and the finish has held up through a full season of daily driving.",
+    "date": "2026-04-06"
+  },
+  {
+    "id": "ram-1500-review-3",
+    "productId": "ram-1500",
+    "author": "Devon S.",
+    "rating": 5,
+    "title": "Better than factory paint",
+    "body": "Color match to the photos was spot on and the finish has held up through a full season of daily driving.",
+    "date": "2025-07-15"
+  },
+  {
+    "id": "subaru-wrx-review-1",
+    "productId": "subaru-wrx",
+    "author": "Peter N.",
+    "rating": 3,
+    "title": "Solid but not perfect",
+    "body": "Would buy again — just wish the instructions were a little more detailed for first-timers.",
+    "date": "2025-08-15"
+  },
+  {
+    "id": "subaru-wrx-review-2",
+    "productId": "subaru-wrx",
+    "author": "Marcus D.",
+    "rating": 5,
+    "title": "Exactly as described",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2025-11-12"
+  },
+  {
+    "id": "subaru-wrx-review-3",
+    "productId": "subaru-wrx",
+    "author": "Peter N.",
+    "rating": 5,
+    "title": "Fit was dead-on",
+    "body": "Color match to the photos was spot on and the finish has held up through a full season of daily driving.",
+    "date": "2026-04-28"
+  },
+  {
+    "id": "subaru-wrx-review-4",
+    "productId": "subaru-wrx",
+    "author": "Grant P.",
+    "rating": 5,
+    "title": "Better than factory paint",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2025-07-06"
+  },
+  {
+    "id": "harley-davidson-street-glide-review-1",
+    "productId": "harley-davidson-street-glide",
+    "author": "Marcus D.",
+    "rating": 5,
+    "title": "Worth every penny",
+    "body": "Panels lined up perfectly around the mirrors and handles — zero trimming needed. Took a full weekend with a friend but the result looks OEM.",
+    "date": "2025-11-14"
+  },
+  {
+    "id": "harley-davidson-street-glide-review-2",
+    "productId": "harley-davidson-street-glide",
+    "author": "Owen L.",
+    "rating": 5,
+    "title": "Worth every penny",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2026-01-06"
+  },
+  {
+    "id": "harley-davidson-street-glide-review-3",
+    "productId": "harley-davidson-street-glide",
+    "author": "Jonah R.",
+    "rating": 4,
+    "title": "Good kit, minor trimming",
+    "body": "Would buy again — just wish the instructions were a little more detailed for first-timers.",
+    "date": "2026-03-30"
+  },
+  {
+    "id": "yamaha-yzf-r1-review-1",
+    "productId": "yamaha-yzf-r1",
+    "author": "Jonah R.",
+    "rating": 5,
+    "title": "Fit was dead-on",
+    "body": "Panels lined up perfectly around the mirrors and handles — zero trimming needed. Took a full weekend with a friend but the result looks OEM.",
+    "date": "2026-06-09"
+  },
+  {
+    "id": "yamaha-yzf-r1-review-2",
+    "productId": "yamaha-yzf-r1",
+    "author": "Marcus D.",
+    "rating": 4,
+    "title": "Solid but not perfect",
+    "body": "Color is great, took a bit longer to install than expected but the end result was worth it.",
+    "date": "2025-11-30"
+  },
+  {
+    "id": "yamaha-yzf-r1-review-3",
+    "productId": "yamaha-yzf-r1",
+    "author": "Sam T.",
+    "rating": 5,
+    "title": "Better than factory paint",
+    "body": "Panels lined up perfectly around the mirrors and handles — zero trimming needed. Took a full weekend with a friend but the result looks OEM.",
+    "date": "2026-05-06"
+  },
+  {
+    "id": "boston-whaler-outrage-230-review-1",
+    "productId": "boston-whaler-outrage-230",
+    "author": "Marcus D.",
+    "rating": 5,
+    "title": "Worth every penny",
+    "body": "Color match to the photos was spot on and the finish has held up through a full season of daily driving.",
+    "date": "2025-10-13"
+  },
+  {
+    "id": "boston-whaler-outrage-230-review-2",
+    "productId": "boston-whaler-outrage-230",
+    "author": "Sam T.",
+    "rating": 5,
+    "title": "Better than factory paint",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2026-05-28"
+  },
+  {
+    "id": "boston-whaler-outrage-230-review-3",
+    "productId": "boston-whaler-outrage-230",
+    "author": "Devon S.",
+    "rating": 5,
+    "title": "Fit was dead-on",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2026-05-22"
+  },
+  {
+    "id": "window-tint-film-roll-review-1",
+    "productId": "window-tint-film-roll",
+    "author": "Layla A.",
+    "rating": 4,
+    "title": "Happy overall",
+    "body": "Mostly precut correctly, needed a little trimming around one trim piece but nothing major.",
+    "date": "2026-03-26"
+  },
+  {
+    "id": "window-tint-film-roll-review-2",
+    "productId": "window-tint-film-roll",
+    "author": "Peter N.",
+    "rating": 5,
+    "title": "Better than factory paint",
+    "body": "Finish looks incredible in person, gets compliments at every gas stop.",
+    "date": "2025-12-03"
+  },
+  {
+    "id": "window-tint-film-roll-review-3",
+    "productId": "window-tint-film-roll",
+    "author": "Owen L.",
+    "rating": 5,
+    "title": "Install day went smooth",
+    "body": "Color match to the photos was spot on and the finish has held up through a full season of daily driving.",
+    "date": "2025-06-16"
+  },
+  {
+    "id": "window-tint-film-roll-review-4",
+    "productId": "window-tint-film-roll",
+    "author": "Layla A.",
+    "rating": 5,
+    "title": "Better than factory paint",
+    "body": "Went in nervous about doing this myself, kit made it easy. Heat gun and squeegee got every edge to lay flat.",
+    "date": "2026-06-04"
+  },
+  {
+    "id": "window-tint-film-roll-review-5",
+    "productId": "window-tint-film-roll",
+    "author": "Peter N.",
+    "rating": 4,
+    "title": "Solid but not perfect",
+    "body": "Would buy again — just wish the instructions were a little more detailed for first-timers.",
+    "date": "2025-11-24"
+  },
+  {
+    "id": "pro-heat-gun-kit-review-1",
+    "productId": "pro-heat-gun-kit",
+    "author": "Rosa H.",
+    "rating": 4,
+    "title": "Good kit, minor trimming",
+    "body": "Color is great, took a bit longer to install than expected but the end result was worth it.",
+    "date": "2026-03-24"
+  },
+  {
+    "id": "pro-heat-gun-kit-review-2",
+    "productId": "pro-heat-gun-kit",
+    "author": "Jonah R.",
+    "rating": 3,
+    "title": "Solid but not perfect",
+    "body": "Color is great, took a bit longer to install than expected but the end result was worth it.",
+    "date": "2025-11-17"
+  },
+  {
+    "id": "pro-heat-gun-kit-review-3",
+    "productId": "pro-heat-gun-kit",
+    "author": "Elena V.",
+    "rating": 4,
+    "title": "Happy overall",
+    "body": "Mostly precut correctly, needed a little trimming around one trim piece but nothing major.",
+    "date": "2025-06-19"
+  },
+  {
+    "id": "pro-heat-gun-kit-review-4",
+    "productId": "pro-heat-gun-kit",
+    "author": "Kenji O.",
+    "rating": 5,
+    "title": "Exactly as described",
+    "body": "Color match to the photos was spot on and the finish has held up through a full season of daily driving.",
+    "date": "2025-09-17"
+  }
+]
