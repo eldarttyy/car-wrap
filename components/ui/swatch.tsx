@@ -31,7 +31,7 @@ export function Swatch({
   size?: "sm" | "md" | "lg";
   onSelect?: () => void;
 }) {
-  const dimensions = { sm: "h-7 w-7", md: "h-9 w-9", lg: "h-12 w-12" }[size];
+  const dimensions = { sm: "h-8 w-8", md: "h-10 w-10", lg: "h-12 w-12" }[size];
   return (
     <button
       type="button"

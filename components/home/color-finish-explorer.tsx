@@ -51,7 +51,7 @@ export function ColorFinishExplorer({ builds: rawBuilds }: { builds: Product[] }
               aria-selected={build.id === active.id}
               onClick={() => selectBuild(build)}
               className={cn(
-                "rounded-full border px-4 py-2 text-sm font-medium transition-colors",
+                "rounded-full border px-4 py-2.5 text-sm font-medium transition-colors",
                 build.id === active.id
                   ? "border-accent-500 bg-accent-500 text-neutral-950"
                   : "border-border text-foreground-muted hover:text-foreground",
@@ -68,7 +68,13 @@ export function ColorFinishExplorer({ builds: rawBuilds }: { builds: Product[] }
           label={active.title}
           before={
             <div className="relative h-full w-full">
-              <Image src={active.baseImage} alt={`Stock ${active.title}`} fill className="object-contain" />
+              <Image
+                src={active.baseImage}
+                alt={`Stock ${active.title}`}
+                fill
+                sizes="(min-width: 1024px) 60vw, 100vw"
+                className="object-contain"
+              />
             </div>
           }
           after={

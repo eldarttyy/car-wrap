@@ -12,7 +12,7 @@ export function LanguageToggle() {
       aria-label={isRussian ? t("languageToggle.switchToEnglish") : t("languageToggle.switchToRussian")}
       aria-pressed={isRussian}
       onClick={toggleLanguage}
-      className="relative rounded-full px-2.5 py-2 text-xs font-semibold uppercase tracking-wide text-foreground-muted hover:bg-surface hover:text-foreground"
+      className="relative flex h-11 min-w-11 shrink-0 items-center justify-center rounded-full px-2.5 text-xs font-semibold uppercase tracking-wide text-foreground-muted hover:bg-surface hover:text-foreground"
     >
       {isRussian ? "RU" : "EN"}
     </button>

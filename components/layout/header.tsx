@@ -38,21 +38,21 @@ export function Header({ categories }: { categories: CategoryCardContent[] }) {
             : "border-transparent bg-background/0",
         )}
       >
-        <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 py-3 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl items-center gap-2 px-4 py-3 sm:gap-4 sm:px-6 lg:px-8">
           <button
             type="button"
-            className="rounded-full p-2 hover:bg-surface lg:hidden"
+            className="-ml-1 flex h-11 w-11 shrink-0 items-center justify-center rounded-full hover:bg-surface lg:hidden"
             aria-label={t("header.openMenu")}
             onClick={() => setMobileNavOpen(true)}
           >
             <Menu className="h-5 w-5" />
           </button>
 
-          <Link href="/" className="font-display text-2xl tracking-wide">
+          <Link href="/" className="shrink-0 font-display text-xl tracking-wide sm:text-2xl">
             WRAPLINE
           </Link>
 
-          <div className="ml-2">
+          <div className="hidden lg:ml-2 lg:block">
             <MegaMenu categories={categories} />
           </div>
 
@@ -60,13 +60,13 @@ export function Header({ categories }: { categories: CategoryCardContent[] }) {
             <PredictiveSearch />
           </div>
 
-          <div className="ml-auto flex items-center gap-1 sm:ml-4">
+          <div className="ml-auto flex items-center gap-0.5 sm:ml-4 sm:gap-1">
             <LanguageToggle />
             <ThemeToggle />
             <Link
               href="/account"
               aria-label={t("header.account")}
-              className="rounded-full p-2 text-foreground-muted hover:bg-surface hover:text-foreground"
+              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-foreground-muted hover:bg-surface hover:text-foreground"
             >
               <User className="h-5 w-5" />
             </Link>
@@ -80,11 +80,11 @@ export function Header({ categories }: { categories: CategoryCardContent[] }) {
                 }),
               })}
               onClick={openCart}
-              className="relative rounded-full p-2 text-foreground-muted hover:bg-surface hover:text-foreground"
+              className="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-foreground-muted hover:bg-surface hover:text-foreground"
             >
               <ShoppingBag className="h-5 w-5" />
               {itemCount > 0 && (
-                <span className="absolute -right-0.5 -top-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-accent-500 px-1 text-[10px] font-semibold text-neutral-950">
+                <span className="absolute right-0.5 top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-accent-500 px-1 text-[10px] font-semibold text-neutral-950">
                   {itemCount}
                 </span>
               )}
@@ -93,7 +93,7 @@ export function Header({ categories }: { categories: CategoryCardContent[] }) {
         </div>
 
         <div className="px-4 pb-3 sm:hidden">
-          <PredictiveSearch />
+          <PredictiveSearch className="max-w-none" />
         </div>
       </header>
 

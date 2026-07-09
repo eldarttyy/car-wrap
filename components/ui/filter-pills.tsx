@@ -43,7 +43,7 @@ export function FilterPills({
             aria-selected={selected}
             onClick={() => onChange(option.value)}
             className={cn(
-              "relative rounded-full px-4 py-2 text-sm font-medium transition-colors",
+              "relative rounded-full px-4 py-2.5 text-sm font-medium transition-colors",
               selected ? "text-neutral-950" : "text-foreground-muted hover:text-foreground",
             )}
           >

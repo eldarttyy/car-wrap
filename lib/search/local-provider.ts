@@ -31,7 +31,7 @@ function scoreProduct(query: string, product: Product): number {
   if (!q) return 0;
   const haystacks: { text: string; weight: number }[] = [
     { text: product.title.toLowerCase(), weight: 1.5 },
-    { text: product.category, weight: 1 },
+    { text: product.category.toLowerCase(), weight: 1 },
     ...product.tags.map((tag) => ({ text: tag.toLowerCase(), weight: 1.1 })),
   ];
   let best = 0;
@@ -44,7 +44,7 @@ function scoreProduct(query: string, product: Product): number {
 }
 
 export class LocalSearchProvider implements SearchProvider {
-  async search(query: string, limit = 6): Promise<SearchHit[]> {
+  async search(query: string, limit = 10): Promise<SearchHit[]> {
     if (!query.trim()) return [];
     const products = await commerce.listAllForSearch();
     return products

@@ -25,7 +25,14 @@ export function ProductGallery({
           className="lg:h-[28rem] lg:aspect-auto"
           before={
             <div className="relative h-full w-full">
-              <Image src={product.baseImage} alt={`Stock ${product.title}`} fill priority className="object-contain" />
+              <Image
+                src={product.baseImage}
+                alt={`Stock ${product.title}`}
+                fill
+                priority
+                sizes="(min-width: 1024px) 50vw, 100vw"
+                className="object-contain"
+              />
             </div>
           }
           after={

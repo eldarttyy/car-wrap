@@ -1,22 +1,30 @@
 "use client";
 
+import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Check, ChevronLeft } from "lucide-react";
 import { LinkButton } from "@/components/ui/link-button";
+import { CompareSlider } from "@/components/ui/compare-slider";
+import { RecoloredVehicleImage } from "@/components/ui/recolored-vehicle-image";
+import { Swatch } from "@/components/ui/swatch";
 import { getMakes, getModels, getYears } from "@/lib/fitment/data";
+import { getVehiclePhoto, STUDIO_COLOR_PALETTE } from "@/lib/vehicle-photos";
 import { cn } from "@/lib/utils";
 import { useLanguage } from "@/lib/i18n/language-context";
+import { localizeColorName } from "@/lib/i18n/localize";
 
 export function VehicleConfigurator() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const STEPS = [t("configurator.stepMake"), t("configurator.stepModel"), t("configurator.stepYear")];
   const [step, setStep] = useState(0);
   const [direction, setDirection] = useState(1);
   const [make, setMake] = useState<string | null>(null);
   const [model, setModel] = useState<string | null>(null);
   const [year, setYear] = useState<number | null>(null);
+  // Lives independently of make/model/year so switching vehicles never resets it.
+  const [colorHex, setColorHex] = useState(STUDIO_COLOR_PALETTE[0].hex);
   const router = useRouter();
 
   const makes = useMemo(() => getMakes(), []);
@@ -36,7 +44,7 @@ export function VehicleConfigurator() {
   };
 
   const complete = Boolean(make && model && year);
-  const vehicleLabel = `${year} ${make} ${model}`;
+  const vehicleLabel = year ? `${year} ${make} ${model}` : `${make} ${model}`;
   const matchesTemplate = t("configurator.showingMatches", { vehicle: "@@VEHICLE@@" });
   const [matchesPrefix, matchesSuffix] = matchesTemplate.split("@@VEHICLE@@");
 
@@ -100,7 +108,7 @@ export function VehicleConfigurator() {
                         setYear(null);
                         goTo(1);
                       }}
-                      className="rounded-full border border-border px-4 py-2 text-sm font-medium hover:border-accent-500 hover:text-accent-500"
+                      className="rounded-full border border-border px-4 py-2.5 text-sm font-medium hover:border-accent-500 hover:text-accent-500"
                     >
                       {m}
                     </button>
@@ -136,7 +144,7 @@ export function VehicleConfigurator() {
                         setYear(null);
                         goTo(2);
                       }}
-                      className="rounded-full border border-border px-4 py-2 text-sm font-medium hover:border-accent-500 hover:text-accent-500"
+                      className="rounded-full border border-border px-4 py-2.5 text-sm font-medium hover:border-accent-500 hover:text-accent-500"
                     >
                       {m}
                     </button>
@@ -172,7 +180,7 @@ export function VehicleConfigurator() {
                         router.push(`/?make=${encodeURIComponent(make!)}&model=${encodeURIComponent(model!)}&year=${y}#catalog`);
                       }}
                       className={cn(
-                        "rounded-full border px-4 py-2 text-sm font-medium hover:border-accent-500 hover:text-accent-500",
+                        "rounded-full border px-4 py-2.5 text-sm font-medium hover:border-accent-500 hover:text-accent-500",
                         year === y ? "border-accent-500 text-accent-500" : "border-border",
                       )}
                     >
@@ -184,6 +192,54 @@ export function VehicleConfigurator() {
             )}
           </AnimatePresence>
         </div>
+
+        {make && model && (
+          <div className="mt-6 border-t border-border pt-5">
+            <p className="mb-3 text-sm text-foreground-muted">{t("configurator.previewHeading")}</p>
+            <div className="grid gap-4 sm:grid-cols-[5rem_1fr]">
+              <div
+                role="radiogroup"
+                aria-label={t("configurator.colorAria")}
+                className="flex flex-row flex-wrap gap-2 sm:flex-col"
+              >
+                {STUDIO_COLOR_PALETTE.map((c) => (
+                  <Swatch
+                    key={c.hex}
+                    colorHex={c.hex}
+                    finish="gloss"
+                    label={localizeColorName(c.name, language)}
+                    selected={c.hex === colorHex}
+                    onSelect={() => setColorHex(c.hex)}
+                  />
+                ))}
+              </div>
+              <CompareSlider
+                label={vehicleLabel}
+                className="sm:aspect-auto sm:h-64"
+                before={
+                  <div className="relative h-full w-full">
+                    <Image
+                      src={getVehiclePhoto(make, model).photo}
+                      alt={`${t("configurator.stockAlt")} ${vehicleLabel}`}
+                      fill
+                      sizes="(min-width: 640px) 500px, 100vw"
+                      className="object-contain"
+                    />
+                  </div>
+                }
+                after={
+                  <RecoloredVehicleImage
+                    src={getVehiclePhoto(make, model).photo}
+                    maskSrc={getVehiclePhoto(make, model).mask}
+                    colorHex={colorHex}
+                    alt={`${vehicleLabel} ${t("configurator.wrappedAlt")}`}
+                    className="h-full w-full"
+                  />
+                }
+              />
+            </div>
+          </div>
+        )}
 
         {complete && (
           <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-5">

@@ -110,7 +110,12 @@ export function ProductCard({
 
         <div className="mt-auto flex items-center justify-between pt-2">
           <span className="text-base font-medium">{formatPrice(product.basePrice)}</span>
-          <Button size="sm" variant="secondary" onClick={() => addItem(product, variant)}>
+          <Button
+            size="sm"
+            variant="secondary"
+            className="h-11 sm:h-9"
+            onClick={() => addItem(product, variant)}
+          >
             {t("productCard.quickAdd")}
           </Button>
         </div>

@@ -56,19 +56,19 @@ export function CompareSlider({
     <div
       ref={containerRef}
       className={cn(
-        "relative aspect-[4/3] w-full select-none overflow-hidden rounded-xl bg-surface",
+        "relative aspect-[4/3] w-full touch-none select-none overflow-hidden rounded-xl bg-surface",
         className,
       )}
       onPointerDown={onPointerDown}
       onPointerMove={onPointerMove}
       onPointerUp={onPointerUp}
     >
-      <div className="absolute inset-0 p-8">{after}</div>
+      <div className="absolute inset-0 p-4 sm:p-6 lg:p-8">{after}</div>
       <div
         className="absolute inset-0 overflow-hidden"
         style={{ clipPath: `inset(0 ${100 - position}% 0 0)` }}
       >
-        <div className="absolute inset-0 p-8">{before}</div>
+        <div className="absolute inset-0 p-4 sm:p-6 lg:p-8">{before}</div>
       </div>
 
       <div
@@ -80,7 +80,7 @@ export function CompareSlider({
         aria-valuenow={Math.round(position)}
         aria-valuetext={`${Math.round(position)}% wrapped view`}
         onKeyDown={onKeyDown}
-        className="absolute top-0 bottom-0 flex w-9 -translate-x-1/2 cursor-ew-resize items-center justify-center outline-none"
+        className="absolute top-0 bottom-0 flex w-11 -translate-x-1/2 cursor-ew-resize items-center justify-center outline-none"
         style={{ left: `${position}%` }}
       >
         <span className="absolute inset-y-0 left-1/2 w-0.5 -translate-x-1/2 bg-white/80 shadow" />

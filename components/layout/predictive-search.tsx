@@ -6,11 +6,11 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import type { SearchHit } from "@/lib/search/types";
-import { formatPrice } from "@/lib/utils";
+import { cn, formatPrice } from "@/lib/utils";
 import { useLanguage } from "@/lib/i18n/language-context";
 import { localizeProduct } from "@/lib/i18n/localize";
 
-export function PredictiveSearch() {
+export function PredictiveSearch({ className }: { className?: string } = {}) {
   const { language, t } = useLanguage();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
@@ -76,8 +76,8 @@ export function PredictiveSearch() {
   };
 
   return (
-    <div ref={containerRef} className="relative w-full max-w-xs">
-      <div className="flex items-center gap-2 rounded-full border border-border bg-surface px-3.5 py-2">
+    <div ref={containerRef} className={cn("relative w-full max-w-xs", className)}>
+      <div className="flex items-center gap-2 rounded-full border border-border bg-surface px-3.5 py-2.5">
         <Search className="h-4 w-4 shrink-0 text-foreground-muted" aria-hidden="true" />
         <input
           ref={inputRef}
@@ -105,6 +105,7 @@ export function PredictiveSearch() {
               setQuery("");
               inputRef.current?.focus();
             }}
+            className="-mr-1.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full hover:bg-surface-raised"
           >
             <X className="h-4 w-4 text-foreground-muted" />
           </button>

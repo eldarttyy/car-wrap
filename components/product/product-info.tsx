@@ -56,7 +56,7 @@ export function ProductInfo({
         {variant.colorName} · <span className="capitalize">{t(`finishes.${variant.finish}`)}</span>
       </p>
 
-      <div className="mt-5 flex items-center gap-4">
+      <div className="mt-5 flex flex-wrap items-center gap-4">
         <QuantityStepper
           value={quantity}
           onChange={onQuantityChange}

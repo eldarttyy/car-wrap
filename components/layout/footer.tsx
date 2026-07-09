@@ -76,7 +76,7 @@ export function Footer() {
             <p className="font-display text-2xl tracking-wide">WRAPLINE</p>
             <p className="mt-3 max-w-sm text-sm text-foreground-muted">{t("footer.tagline")}</p>
             <form
-              className="mt-5 flex max-w-sm gap-2"
+              className="mt-5 flex max-w-sm flex-col gap-2 sm:flex-row"
               onSubmit={(e) => {
                 e.preventDefault();
                 setSubmitted(true);
@@ -92,9 +92,9 @@ export function Footer() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder={t("footer.emailPlaceholder")}
-                className="w-full rounded-full border border-border bg-surface-raised px-4 py-2 text-sm outline-none focus-visible:border-accent-500"
+                className="h-11 min-w-0 flex-1 rounded-full border border-border bg-surface-raised px-4 text-sm outline-none focus-visible:border-accent-500"
               />
-              <Button type="submit" size="sm" variant="primary">
+              <Button type="submit" size="sm" variant="primary" className="h-11 shrink-0">
                 {submitted ? t("footer.subscribed") : t("footer.signUp")}
               </Button>
             </form>
@@ -134,14 +134,26 @@ export function Footer() {
           <p className="text-xs text-foreground-muted">
             {t("footer.rightsReserved", { year: new Date().getFullYear() })}
           </p>
-          <div className="flex items-center gap-3">
-            <a href="#" aria-label={t("footer.instagram")} className="rounded-full p-2 text-foreground-muted hover:bg-surface-raised hover:text-foreground">
+          <div className="flex items-center gap-1">
+            <a
+              href="#"
+              aria-label={t("footer.instagram")}
+              className="flex h-11 w-11 items-center justify-center rounded-full text-foreground-muted hover:bg-surface-raised hover:text-foreground"
+            >
               <InstagramIcon className="h-4 w-4" />
             </a>
-            <a href="#" aria-label={t("footer.facebook")} className="rounded-full p-2 text-foreground-muted hover:bg-surface-raised hover:text-foreground">
+            <a
+              href="#"
+              aria-label={t("footer.facebook")}
+              className="flex h-11 w-11 items-center justify-center rounded-full text-foreground-muted hover:bg-surface-raised hover:text-foreground"
+            >
               <FacebookIcon className="h-4 w-4" />
             </a>
-            <a href="#" aria-label={t("footer.youtube")} className="rounded-full p-2 text-foreground-muted hover:bg-surface-raised hover:text-foreground">
+            <a
+              href="#"
+              aria-label={t("footer.youtube")}
+              className="flex h-11 w-11 items-center justify-center rounded-full text-foreground-muted hover:bg-surface-raised hover:text-foreground"
+            >
               <YoutubeIcon className="h-4 w-4" />
             </a>
           </div>

@@ -14,7 +14,7 @@ export function RelatedProducts({ products }: { products: Product[] }) {
       <h2 id="related-heading" className="font-display text-3xl tracking-wide">
         {t("related.heading")}
       </h2>
-      <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
         {products.map((product) => (
           <ProductCard key={product.id} product={localizeProduct(product, language)} />
         ))}

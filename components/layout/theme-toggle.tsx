@@ -19,7 +19,7 @@ export function ThemeToggle() {
       aria-label={isDark ? t("theme.switchToLight") : t("theme.switchToDark")}
       aria-pressed={isDark}
       onClick={() => setTheme(isDark ? "light" : "dark")}
-      className="relative rounded-full p-2 text-foreground-muted hover:bg-surface hover:text-foreground"
+      className="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-foreground-muted hover:bg-surface hover:text-foreground"
     >
       {mounted && (isDark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />)}
     </button>

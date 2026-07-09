@@ -6,6 +6,9 @@ import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { SkipToContent } from "@/components/layout/skip-to-content";
 import { cms } from "@/lib/cms/mock-provider";
+import { auth } from "@/auth";
+import { getCartWithItems, mapCartItemsToLines } from "@/lib/cart/queries";
+import type { CartLine } from "@/lib/cart/cart-context";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -38,7 +41,13 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const content = await cms.getSiteContent();
+  const [content, session] = await Promise.all([cms.getSiteContent(), auth()]);
+
+  let initialCartLines: CartLine[] = [];
+  if (session?.user) {
+    const cart = await getCartWithItems(session.user.id);
+    initialCartLines = cart ? mapCartItemsToLines(cart.items) : [];
+  }
 
   return (
     <html
@@ -47,7 +56,7 @@ export default async function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} ${anton.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
-        <Providers>
+        <Providers session={session} initialCartLines={initialCartLines}>
           <SkipToContent />
           <Header categories={content.categoryCards} />
           <main id="main-content" className="flex-1">

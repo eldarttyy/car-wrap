@@ -70,7 +70,7 @@ export function Hero({ content: rawContent }: { content: HeroContent }) {
     <section
       ref={rootRef}
       aria-label={t("hero.ariaLabel")}
-      className="relative flex min-h-[92vh] items-center overflow-hidden bg-neutral-950 text-white"
+      className="relative flex min-h-[92svh] items-center overflow-hidden bg-neutral-950 text-white"
     >
       <div ref={imageRef} className="absolute inset-0">
         <ColorTintedImage
@@ -84,34 +84,43 @@ export function Hero({ content: rawContent }: { content: HeroContent }) {
         <div className="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/40 to-neutral-950/70" />
       </div>
 
-      <div className="relative mx-auto w-full max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
-        <p ref={eyebrowRef} className="text-sm font-medium uppercase tracking-[0.2em] text-accent-400">
+      <div className="relative mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8">
+        <p
+          ref={eyebrowRef}
+          className="text-xs font-medium uppercase tracking-[0.2em] text-accent-400 sm:text-sm"
+        >
           {content.eyebrow}
         </p>
         <h1
           ref={headlineRef}
-          className="mt-4 max-w-3xl font-display text-6xl uppercase leading-[0.95] tracking-wide sm:text-8xl"
+          className="mt-4 max-w-3xl font-display text-4xl uppercase leading-[0.95] tracking-wide sm:text-6xl md:text-7xl lg:text-8xl"
         >
           {words.map((word, i) => (
-            <span key={i} className="mr-4 inline-block overflow-hidden align-bottom">
+            <span key={i} className="mr-3 inline-block overflow-hidden align-bottom sm:mr-4">
               <span data-word className="inline-block">
                 {word}
               </span>
             </span>
           ))}
         </h1>
-        <p ref={subRef} className="mt-6 max-w-xl text-lg text-neutral-200">
+        <p ref={subRef} className="mt-6 max-w-xl text-base text-neutral-200 sm:text-lg">
           {content.subheadline}
         </p>
-        <div ref={ctaRef} className="mt-8 flex flex-wrap items-center gap-4">
-          <LinkButton href={content.primaryCta.href} variant="primary" size="lg" magnetic>
+        <div ref={ctaRef} className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
+          <LinkButton
+            href={content.primaryCta.href}
+            variant="primary"
+            size="lg"
+            magnetic
+            className="w-full sm:w-auto"
+          >
             {content.primaryCta.label}
           </LinkButton>
           <LinkButton
             href={content.secondaryCta.href}
             variant="outline"
             size="lg"
-            className="border-white/30 text-white hover:bg-white/10"
+            className="w-full border-white/30 text-white hover:bg-white/10 sm:w-auto"
           >
             {content.secondaryCta.label}
           </LinkButton>
@@ -121,7 +130,7 @@ export function Hero({ content: rawContent }: { content: HeroContent }) {
       <a
         href="#catalog"
         aria-label={t("hero.scrollToCatalog")}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce rounded-full border border-white/20 p-2 text-white/80 hover:text-white"
+        className="absolute bottom-6 left-1/2 flex h-11 w-11 -translate-x-1/2 animate-bounce items-center justify-center rounded-full border border-white/20 text-white/80 hover:text-white sm:bottom-8"
       >
         <ChevronDown className="h-5 w-5" />
       </a>

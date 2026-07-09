@@ -52,7 +52,7 @@ export function CartDrawer() {
                       type="button"
                       aria-label={t("cart.removeItem", { title: line.product.title })}
                       onClick={() => removeItem(line.key)}
-                      className="shrink-0 rounded-full p-1 text-foreground-muted hover:bg-surface hover:text-foreground"
+                      className="-mr-1.5 -mt-1.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-foreground-muted hover:bg-surface hover:text-foreground"
                     >
                       <X className="h-4 w-4" />
                     </button>

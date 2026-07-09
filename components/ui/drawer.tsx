@@ -93,7 +93,7 @@ export function Drawer({
                 type="button"
                 onClick={onClose}
                 aria-label={t("common.close")}
-                className="rounded-full p-2 hover:bg-surface"
+                className="-mr-2 flex h-11 w-11 shrink-0 items-center justify-center rounded-full hover:bg-surface"
               >
                 <X className="h-5 w-5" />
               </button>

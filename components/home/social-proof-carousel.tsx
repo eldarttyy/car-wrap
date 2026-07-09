@@ -29,7 +29,13 @@ export function SocialProofCarousel({ testimonials }: { testimonials: Testimonia
               className="w-72 shrink-0 rounded-2xl border border-border bg-surface-raised p-5"
             >
               <div className="relative mb-4 h-36 w-full overflow-hidden rounded-xl bg-surface">
-                <Image src={item.image} alt={`${item.vehicle} wrap by ${item.name}`} fill className="object-contain p-4" />
+                <Image
+                  src={item.image}
+                  alt={`${item.vehicle} wrap by ${item.name}`}
+                  fill
+                  sizes="288px"
+                  className="object-contain p-4"
+                />
               </div>
               <RatingStars rating={item.rating} className="mb-2" />
               <p className="text-sm">&ldquo;{item.quote}&rdquo;</p>
