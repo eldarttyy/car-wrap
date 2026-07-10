@@ -9,6 +9,10 @@ import { useLanguage } from "@/lib/i18n/language-context";
 import { localizeHero } from "@/lib/i18n/localize";
 import type { HeroContent } from "@/lib/cms/types";
 
+// Hides the hero's "Shop wraps" CTA from the live site without removing the
+// /shop-wraps route/page or any of its components. Flip back to true to re-enable.
+const SHOW_SHOP_WRAPS = false;
+
 export function Hero({ content: rawContent }: { content: HeroContent }) {
   const { language, t } = useLanguage();
   const content = localizeHero(rawContent, language);
@@ -107,15 +111,17 @@ export function Hero({ content: rawContent }: { content: HeroContent }) {
           {content.subheadline}
         </p>
         <div ref={ctaRef} className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
-          <LinkButton
-            href={content.primaryCta.href}
-            variant="primary"
-            size="lg"
-            magnetic
-            className="w-full sm:w-auto"
-          >
-            {content.primaryCta.label}
-          </LinkButton>
+          {SHOW_SHOP_WRAPS && (
+            <LinkButton
+              href={content.primaryCta.href}
+              variant="primary"
+              size="lg"
+              magnetic
+              className="w-full sm:w-auto"
+            >
+              {content.primaryCta.label}
+            </LinkButton>
+          )}
           <LinkButton
             href={content.secondaryCta.href}
             variant="outline"
