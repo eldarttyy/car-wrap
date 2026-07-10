@@ -26,30 +26,27 @@ export async function signupAction(
   const { name, email, mobileNumber, password } = parsed.data;
   const existing = await prisma.user.findUnique({ where: { email } });
 
-  if (existing?.password) {
+  // Signup only ever creates a brand-new credentials account. An existing
+  // row here — whether it already has a password or was created via
+  // Google (password null) — means this email is already claimed, and
+  // whoever submitted this form hasn't proven they own it. Letting an
+  // unauthenticated submitter attach a password to someone else's
+  // Google-linked account would be an account takeover. Users who signed
+  // up with Google and want to add a password should use "Forgot
+  // password", which proves ownership via an emailed token before
+  // touching the account.
+  if (existing) {
     return { error: "email_in_use" };
   }
 
   const passwordHash = await hashPassword(password);
+  const user = await prisma.user.create({
+    data: { name, email, mobileNumber, password: passwordHash },
+  });
+  const token = await issueToken(user.email, "EMAIL_VERIFICATION");
+  await sendVerificationEmail(user.email, token);
 
-  if (existing) {
-    // This email already belongs to a Google-only account (password is
-    // null) — attach the password to that same row instead of creating a
-    // duplicate user. Google already verified the email, so no
-    // verification email is needed here.
-    await prisma.user.update({
-      where: { id: existing.id },
-      data: { password: passwordHash, mobileNumber, name: existing.name ?? name },
-    });
-  } else {
-    const user = await prisma.user.create({
-      data: { name, email, mobileNumber, password: passwordHash },
-    });
-    const token = await issueToken(user.email, "EMAIL_VERIFICATION");
-    await sendVerificationEmail(user.email, token);
-  }
-
-  const redirectTo = existing ? "/account" : "/account/verify-email?pending=1";
+  const redirectTo = "/account/verify-email?pending=1";
 
   try {
     await signIn("credentials", { email, password, redirectTo });
