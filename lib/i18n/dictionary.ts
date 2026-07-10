@@ -15,6 +15,11 @@ const en = {
     carbon: "carbon",
     colorShift: "color-shift",
   },
+  tintTech: {
+    ceramic: "ceramic",
+    carbonTint: "carbon",
+    dyed: "dyed",
+  },
   languageToggle: {
     switchToRussian: "Switch to Russian",
     switchToEnglish: "Switch to English",
@@ -30,13 +35,13 @@ const en = {
   },
   footer: {
     tagline:
-      "Precision-cut vinyl wraps and automotive film for cars, trucks, SUVs, motorcycles, and boats.",
+      "Precision-cut vinyl wraps and automotive film for cars, trucks, SUVs, and motorcycles.",
     shop: "Shop",
     cars: "Cars",
     trucks: "Trucks",
     suvVans: "SUVs & Vans",
     motorcycles: "Motorcycles",
-    boats: "Boats",
+    tintCeramic: "Tint & ceramic coating",
     support: "Support",
     findYourFit: "Find your fit",
     installationGuides: "Installation guides",
@@ -63,6 +68,7 @@ const en = {
     searchProducts: "Search products",
     placeholder: "Search wraps, makes, finishes…",
     clearSearch: "Clear search",
+    seeAllResults: "See all results for “{query}”",
   },
   mobileNav: {
     shopByCategory: "Shop by category",
@@ -116,6 +122,11 @@ const en = {
     dragHint:
       "Drag the handle above, or use the arrow keys once it's focused, to compare stock vs. wrapped.",
   },
+  colorPicker: {
+    label: "Any color",
+    pickerAria: "Pick any color",
+    hexAria: "Hex color code",
+  },
   categoryGrid: {
     heading: "Shop by category",
     showAll: "Show all",
@@ -132,15 +143,87 @@ const en = {
       truck: "Trucks",
       "suv-van": "SUVs & Vans",
       motorcycle: "Motorcycles",
-      boat: "Boats",
       tint: "Tint",
-      tools: "Tools",
     },
   },
   productCard: {
     quickAdd: "Quick add",
     finishAndColorFor: "Finish and color for {title}",
     genericImage: "Stock photo",
+  },
+  shopWraps: {
+    eyebrow: "Partner retailers",
+    heading: "Shop wraps",
+    subheading:
+      "Curated vinyl films from 3M, Avery Dennison, VViViD, and TeckWrap — hand-picked from the retailers that stock them.",
+    disclaimer:
+      "Prices and ratings are as listed at curation time; checkout completes on the retailer's site.",
+    previewNote: "Film previews are rendered in each wrap's color and finish — see real photos on the retailer's page.",
+    previewAlt: "{color} vinyl wrap preview",
+    wrapsFromRetailers: "{wrapWord} from partner retailers",
+    allFinishes: "All finishes",
+    allBrands: "All brands",
+    viewOn: "View on {retailer}",
+    addToShortlist: "Shortlist",
+    inShortlist: "Shortlisted",
+    shortlist: "Shortlist",
+    shortlistWithCount: "Shortlist ({count})",
+    openShortlist: "Open shortlist, {count} {itemWord}",
+    removeFromShortlist: "Remove {title} from shortlist",
+    shortlistEmpty: "Your shortlist is empty.",
+    shortlistEmptyHint: "Save wraps you like, then finish checkout on each retailer's site.",
+    buyOn: "Buy on {retailer}",
+    estimatedTotal: "Estimated total",
+    checkoutNote: "Checkout completes on each retailer's site — the links above take you there.",
+    clearShortlist: "Clear shortlist",
+    loadError: "We couldn't load the retail catalog. Please try again.",
+    retry: "Try again",
+    noMatches: "No wraps match those filters yet.",
+    clearFilters: "Clear filters",
+  },
+  searchResults: {
+    eyebrow: "Search",
+    heading: "Search results",
+    headingFor: "Results for “{query}”",
+    subheading:
+      "Vinyl wraps and window tint from verified US retailers — compare listed prices and buy on the seller's official page.",
+    disclaimer:
+      "Prices are as listed by each seller and re-checked regularly; checkout completes on the seller's site.",
+    pricesVerified: "Prices last verified {date}",
+    searchLabel: "Search the catalog",
+    searchPlaceholder: "Try “matte black”, “ceramic 35%”, “chrome”…",
+    allMaterials: "All products",
+    wraps: "Vinyl Wraps",
+    tint: "Window Tint",
+    allFinishes: "All finishes",
+    allShades: "All darkness",
+    allBrands: "All brands",
+    allPrices: "Any price",
+    priceUnder25: "Under $25",
+    price25to100: "$25 – $100",
+    price100to200: "$100 – $200",
+    priceOver200: "$200+",
+    filterMaterial: "Type",
+    filterFinish: "Finish",
+    filterShade: "Tint darkness",
+    filterBrand: "Brand",
+    filterPrice: "Price",
+    comparePrices: "Compare Prices",
+    compareTitle: "Compare prices",
+    fromPrice: "from {price}",
+    bestPrice: "Best price",
+    buyAt: "Buy at {retailer}",
+    buyNote: "Buy buttons open the seller's official product page in a new tab.",
+    categoryAria: "Category: {path}",
+    previewAlt: "{title} sample preview",
+    noResults: "Nothing matches “{query}” yet.",
+    noFilterMatches: "No results match those filters.",
+    noResultsHint:
+      "Try a color (“red”), a finish (“matte”), a brand (“3M”), or a tint darkness (“35%”).",
+    clearFilters: "Clear filters",
+    browseAll: "Browse everything",
+    loadError: "We couldn't load the catalog. Please try again.",
+    retry: "Try again",
   },
   colorWall: {
     heading: "Shop by color",
@@ -305,6 +388,190 @@ const en = {
   breadcrumb: {
     ariaLabel: "Breadcrumb",
   },
+  tintCeramic: {
+    hero: {
+      eyebrow: "Protection studio",
+      heading: "Tint & Ceramic Coating",
+      subheading:
+        "Window tint filters heat, UV, and prying eyes; ceramic coating seals your paint under a glass-like shield. Together they keep your car cooler, cleaner, and looking freshly detailed for years — and protect its resale value.",
+      trust:
+        "Over a decade of installs, top-shelf films and coatings, and factory-trained installers on every job.",
+      ctaPrimary: "Get a free quote",
+      ctaSecondary: "Compare packages",
+      statYearsValue: "12+",
+      statYearsLabel: "Years of professional installs",
+      statVehiclesValue: "4,800+",
+      statVehiclesLabel: "Vehicles tinted & coated",
+      statWarrantyValue: "Lifetime",
+      statWarrantyLabel: "Warranty on premium film",
+    },
+    tint: {
+      eyebrow: "Window tint",
+      heading: "Know your film",
+      subheading:
+        "Not all tint is created equal. The film you choose sets how much heat stays out, how the glass looks, and how long the tint lasts.",
+      heatRejection: "Heat rejection",
+      uvBlock: "UV block",
+      bestFor: "Best for",
+      films: {
+        dyed: {
+          tier: "Budget",
+          name: "Dyed film",
+          description:
+            "A dyed polyester layer delivers the classic dark look at the lowest price. It cuts glare well but blocks only modest heat, and can fade toward purple after a few summers.",
+          bestFor: "Style and privacy on a budget",
+          f1: "Deep, non-reflective black appearance",
+          f2: "Good glare and privacy control",
+          f3: "Most affordable entry point",
+        },
+        carbon: {
+          tier: "Mid-range",
+          name: "Carbon film",
+          description:
+            "Carbon particles reject noticeably more infrared heat than dye, never fade, and contain no metal — so GPS, radio, and phone signals pass through untouched.",
+          bestFor: "Daily drivers who want real heat relief",
+          f1: "Matte charcoal finish that never fades",
+          f2: "Zero interference with GPS or phone signal",
+          f3: "Strong infrared heat rejection",
+        },
+        ceramic: {
+          tier: "Premium",
+          name: "Ceramic film",
+          description:
+            "Nano-ceramic particles block the most heat and 99% of UV while staying optically crystal-clear — maximum comfort with no signal interference and no fading, even in light shades.",
+          bestFor: "Maximum comfort, clarity, and longevity",
+          f1: "Best-in-class heat and UV rejection",
+          f2: "Highest optical clarity, day and night",
+          f3: "Backed by a lifetime warranty",
+        },
+      },
+      shades: {
+        heading: "How dark is each shade?",
+        subheading:
+          "Tint darkness is measured in VLT — the percentage of visible light that passes through the film. Lower numbers mean darker glass.",
+        vlt: "VLT",
+        s5: "Limo",
+        s5Note: "Nearly blacked out; maximum privacy",
+        s20: "Dark",
+        s20Note: "Hard to see into during the day",
+        s35: "Medium",
+        s35Note: "The popular sweet spot — sleek but visible",
+        s50: "Light",
+        s50Note: "Subtle shade with a strong heat cut",
+        s70: "Near-clear",
+        s70Note: "Barely visible; pure heat and UV control",
+        legal:
+          "Tint laws vary by state and country — front side windows and windshields usually have stricter limits than rear glass. Check your local regulations, or ask us: we verify what's legal for your vehicle before we cut any film.",
+      },
+    },
+    ceramic: {
+      eyebrow: "Ceramic coating",
+      heading: "A glass shield for your paint",
+      subheading:
+        "Ceramic coating is a liquid polymer that chemically bonds with your clear coat and cures into a hard, transparent layer. Unlike wax, it doesn't sit on the surface and wash away — it becomes the surface.",
+      compareTiers: "Compare coating packages →",
+      benefits: {
+        hydrophobic: {
+          title: "Hydrophobic effect",
+          description: "Water beads and sheets off, taking road grime with it.",
+        },
+        uv: {
+          title: "UV & oxidation resistance",
+          description: "Blocks the rays that fade, chalk, and dull paint over time.",
+        },
+        scratch: {
+          title: "Scratch resistance",
+          description: "A hard sacrificial layer shrugs off light swirls and wash marring.",
+        },
+        gloss: {
+          title: "Deep gloss",
+          description: "Amplifies color depth for a permanent just-detailed shine.",
+        },
+        cleaning: {
+          title: "Easier cleaning",
+          description: "Dirt, bugs, and bird droppings release with far less scrubbing.",
+        },
+      },
+      maintenance: {
+        heading: "Caring for your coating",
+        intro:
+          "A ceramic coating cuts your wash time in half, but it isn't maintenance-free. A few habits keep it performing for its full rated life:",
+        m1: "Skip washing for the first 7 days while the coating fully cures",
+        m2: "Hand wash with pH-neutral shampoo and the two-bucket method",
+        m3: "Avoid automatic brush car washes — touchless only",
+        m4: "Dry with clean microfiber towels to prevent water spots",
+        m5: "Book an annual inspection and booster application to keep the warranty active",
+      },
+    },
+    packages: {
+      eyebrow: "Packages",
+      heading: "Compare our packages",
+      subheading:
+        "Every package includes professional installation, premium materials, and a written warranty. Prices vary with vehicle size and glass count — quotes are always free.",
+      tintGroup: "Window tint packages",
+      ceramicGroup: "Ceramic coating packages",
+      protection: "Protection",
+      lifespan: "Lifespan",
+      priceRange: "Price range",
+      mostPopular: "Most popular",
+      learnMore: "Learn more",
+      getQuote: "Get a quote",
+      items: {
+        tintDyed: {
+          name: "Classic Dyed",
+          protection: "Glare & privacy control, 99% UV",
+          lifespan: "3–5 years",
+        },
+        tintCarbon: {
+          name: "Carbon Shield",
+          protection: "Strong heat cut, 99% UV, no signal loss",
+          lifespan: "7–10 years",
+        },
+        tintCeramicFilm: {
+          name: "Nano Ceramic",
+          protection: "Top-tier heat rejection, 99%+ UV",
+          lifespan: "10+ years, lifetime warranty",
+        },
+        coatEssential: {
+          name: "Essential Coat",
+          protection: "Entry ceramic layer: gloss & beading",
+          lifespan: "1–2 years",
+        },
+        coatPro: {
+          name: "Pro Coat",
+          protection: "Multi-layer 9H ceramic, swirl resistance",
+          lifespan: "3–5 years",
+        },
+        coatUltimate: {
+          name: "Ultimate Coat",
+          protection: "Flagship stack + annual inspections",
+          lifespan: "7–9+ years",
+        },
+      },
+    },
+    gallery: {
+      eyebrow: "Results",
+      heading: "Before & after",
+      subheading:
+        "Drag the slider to preview the difference a coating makes — real customer photos are on the way.",
+      before: "Before",
+      after: "After",
+      sliderLabel: "ceramic coating gloss",
+      demoBeforeCaption: "Oxidized, swirled clear coat",
+      demoAfterCaption: "Coated: deep gloss, sharp reflections",
+      placeholder: "Photo coming soon",
+      tile1: "Ceramic tint — sedan, 20% rear",
+      tile2: "Full ceramic coating — black SUV",
+      tile3: "Tint + coating combo — pickup",
+    },
+    quote: {
+      heading: "Ready to protect your ride?",
+      subheading:
+        "Tell us your year, make, and model and we'll send a tailored quote — usually within one business day.",
+      emailCta: "Email for a quote",
+      callCta: "Call (555) 012-3456",
+    },
+  },
 };
 
 const ru: typeof en = {
@@ -324,6 +591,11 @@ const ru: typeof en = {
     carbon: "карбон",
     colorShift: "хамелеон",
   },
+  tintTech: {
+    ceramic: "керамика",
+    carbonTint: "карбон",
+    dyed: "окрашенная",
+  },
   languageToggle: {
     switchToRussian: "Переключить на русский",
     switchToEnglish: "Switch to English",
@@ -339,13 +611,13 @@ const ru: typeof en = {
   },
   footer: {
     tagline:
-      "Точно вырезанная виниловая плёнка и автомобильная плёнка для легковых, грузовиков, внедорожников, мотоциклов и лодок.",
+      "Точно вырезанная виниловая плёнка и автомобильная плёнка для легковых, грузовиков, внедорожников и мотоциклов.",
     shop: "Каталог",
     cars: "Легковые",
     trucks: "Грузовики",
     suvVans: "Внедорожники и фургоны",
     motorcycles: "Мотоциклы",
-    boats: "Лодки",
+    tintCeramic: "Тонировка и керамика",
     support: "Поддержка",
     findYourFit: "Подбор по авто",
     installationGuides: "Инструкции по установке",
@@ -372,6 +644,7 @@ const ru: typeof en = {
     searchProducts: "Поиск товаров",
     placeholder: "Поиск плёнок, марок, покрытий…",
     clearSearch: "Очистить поиск",
+    seeAllResults: "Все результаты по запросу «{query}»",
   },
   mobileNav: {
     shopByCategory: "Категории",
@@ -425,6 +698,11 @@ const ru: typeof en = {
     dragHint:
       "Перетащите ползунок выше или используйте стрелки после фокуса, чтобы сравнить «до» и «после».",
   },
+  colorPicker: {
+    label: "Свой цвет",
+    pickerAria: "Выбрать любой цвет",
+    hexAria: "Hex-код цвета",
+  },
   categoryGrid: {
     heading: "Категории",
     showAll: "Показать все",
@@ -441,15 +719,87 @@ const ru: typeof en = {
       truck: "Грузовики",
       "suv-van": "Внедорожники и фургоны",
       motorcycle: "Мотоциклы",
-      boat: "Лодки",
       tint: "Тонировка",
-      tools: "Инструменты",
     },
   },
   productCard: {
     quickAdd: "Быстро в корзину",
     finishAndColorFor: "Покрытие и цвет: {title}",
     genericImage: "Стоковое фото",
+  },
+  shopWraps: {
+    eyebrow: "Партнёрские магазины",
+    heading: "Магазин плёнок",
+    subheading:
+      "Подборка виниловых плёнок от 3M, Avery Dennison, VViViD и TeckWrap — прямо из магазинов, где они продаются.",
+    disclaimer:
+      "Цены и рейтинги указаны на момент подборки; оформление заказа происходит на сайте магазина.",
+    previewNote: "Плёнка показана в цвете и покрытии каждого варианта — реальные фото смотрите на странице магазина.",
+    previewAlt: "Предпросмотр плёнки: {color}",
+    wrapsFromRetailers: "{wrapWord} от партнёрских магазинов",
+    allFinishes: "Все покрытия",
+    allBrands: "Все бренды",
+    viewOn: "Открыть на {retailer}",
+    addToShortlist: "В подборку",
+    inShortlist: "В подборке",
+    shortlist: "Подборка",
+    shortlistWithCount: "Подборка ({count})",
+    openShortlist: "Открыть подборку, {count} {itemWord}",
+    removeFromShortlist: "Удалить «{title}» из подборки",
+    shortlistEmpty: "Ваша подборка пуста.",
+    shortlistEmptyHint: "Сохраняйте понравившиеся плёнки и завершайте покупку на сайте магазина.",
+    buyOn: "Купить на {retailer}",
+    estimatedTotal: "Примерный итог",
+    checkoutNote: "Оформление заказа происходит на сайте каждого магазина — ссылки выше ведут туда.",
+    clearShortlist: "Очистить подборку",
+    loadError: "Не удалось загрузить каталог магазинов. Попробуйте ещё раз.",
+    retry: "Повторить",
+    noMatches: "По этим фильтрам ничего не найдено.",
+    clearFilters: "Сбросить фильтры",
+  },
+  searchResults: {
+    eyebrow: "Поиск",
+    heading: "Результаты поиска",
+    headingFor: "Результаты по запросу «{query}»",
+    subheading:
+      "Виниловые плёнки и тонировка от проверенных магазинов США — сравнивайте цены и покупайте на официальном сайте продавца.",
+    disclaimer:
+      "Цены указаны продавцами и регулярно проверяются; оформление заказа происходит на сайте продавца.",
+    pricesVerified: "Цены проверены {date}",
+    searchLabel: "Поиск по каталогу",
+    searchPlaceholder: "Например: «matte black», «ceramic 35%», «chrome»…",
+    allMaterials: "Все товары",
+    wraps: "Виниловые плёнки",
+    tint: "Тонировка",
+    allFinishes: "Все покрытия",
+    allShades: "Любая затемнённость",
+    allBrands: "Все бренды",
+    allPrices: "Любая цена",
+    priceUnder25: "До $25",
+    price25to100: "$25 – $100",
+    price100to200: "$100 – $200",
+    priceOver200: "От $200",
+    filterMaterial: "Тип",
+    filterFinish: "Покрытие",
+    filterShade: "Затемнённость",
+    filterBrand: "Бренд",
+    filterPrice: "Цена",
+    comparePrices: "Сравнить цены",
+    compareTitle: "Сравнение цен",
+    fromPrice: "от {price}",
+    bestPrice: "Лучшая цена",
+    buyAt: "Купить на {retailer}",
+    buyNote: "Кнопки «Купить» открывают официальную страницу продавца в новой вкладке.",
+    categoryAria: "Категория: {path}",
+    previewAlt: "Образец: {title}",
+    noResults: "По запросу «{query}» пока ничего не найдено.",
+    noFilterMatches: "По этим фильтрам ничего не найдено.",
+    noResultsHint:
+      "Попробуйте цвет («red»), покрытие («matte»), бренд («3M») или затемнённость («35%»).",
+    clearFilters: "Сбросить фильтры",
+    browseAll: "Показать всё",
+    loadError: "Не удалось загрузить каталог. Попробуйте ещё раз.",
+    retry: "Повторить",
   },
   colorWall: {
     heading: "Подбор по цвету",
@@ -613,6 +963,190 @@ const ru: typeof en = {
   },
   breadcrumb: {
     ariaLabel: "Хлебные крошки",
+  },
+  tintCeramic: {
+    hero: {
+      eyebrow: "Студия защиты",
+      heading: "Тонировка и керамика",
+      subheading:
+        "Тонировочная плёнка задерживает жару, ультрафиолет и посторонние взгляды, а керамическое покрытие запечатывает лак под стеклянным щитом. Вместе они делают машину прохладнее и чище, сохраняют вид «только из детейлинга» на годы и защищают её стоимость при перепродаже.",
+      trust:
+        "Более десяти лет установок, плёнки и составы премиум-класса и сертифицированные мастера на каждом заказе.",
+      ctaPrimary: "Бесплатный расчёт",
+      ctaSecondary: "Сравнить пакеты",
+      statYearsValue: "12+",
+      statYearsLabel: "Лет профессиональных установок",
+      statVehiclesValue: "4 800+",
+      statVehiclesLabel: "Автомобилей затонировано и покрыто",
+      statWarrantyValue: "Пожизненная",
+      statWarrantyLabel: "Гарантия на премиальную плёнку",
+    },
+    tint: {
+      eyebrow: "Тонировка",
+      heading: "Разберитесь в плёнках",
+      subheading:
+        "Плёнка плёнке рознь: от выбранного типа зависит, сколько тепла останется снаружи, как выглядит стекло и сколько прослужит тонировка.",
+      heatRejection: "Отсечение тепла",
+      uvBlock: "Защита от УФ",
+      bestFor: "Кому подходит",
+      films: {
+        dyed: {
+          tier: "Бюджет",
+          name: "Крашеная плёнка",
+          description:
+            "Окрашенный полиэстер даёт классический тёмный вид по минимальной цене. Хорошо гасит блики, но задерживает лишь немного тепла и через несколько лет может выгорать в фиолетовый.",
+          bestFor: "Стиль и приватность при ограниченном бюджете",
+          f1: "Глубокий чёрный цвет без зеркального блеска",
+          f2: "Хорошая защита от бликов и посторонних глаз",
+          f3: "Самый доступный вариант",
+        },
+        carbon: {
+          tier: "Средний класс",
+          name: "Карбоновая плёнка",
+          description:
+            "Частицы углерода отражают заметно больше инфракрасного тепла, не выгорают и не содержат металла — GPS, радио и сотовая связь работают без помех.",
+          bestFor: "Повседневная езда с реальной защитой от жары",
+          f1: "Матовый графитовый оттенок, не выгорает",
+          f2: "Ноль помех для GPS и телефона",
+          f3: "Уверенное отсечение инфракрасного тепла",
+        },
+        ceramic: {
+          tier: "Премиум",
+          name: "Керамическая плёнка",
+          description:
+            "Наночастицы керамики блокируют максимум тепла и 99% ультрафиолета, оставаясь оптически прозрачными — максимальный комфорт без помех связи и без выгорания даже в светлых оттенках.",
+          bestFor: "Максимум комфорта, прозрачности и ресурса",
+          f1: "Лучшее в классе отсечение тепла и УФ",
+          f2: "Высочайшая оптическая прозрачность днём и ночью",
+          f3: "Пожизненная гарантия",
+        },
+      },
+      shades: {
+        heading: "Насколько тёмен каждый оттенок?",
+        subheading:
+          "Затемнение измеряется в VLT — проценте видимого света, который проходит через плёнку. Чем меньше число, тем темнее стекло.",
+        vlt: "VLT",
+        s5: "Лимузин",
+        s5Note: "Почти чёрное стекло; максимум приватности",
+        s20: "Тёмный",
+        s20Note: "Днём салон почти не просматривается",
+        s35: "Средний",
+        s35Note: "Популярная золотая середина — эффектно и с обзором",
+        s50: "Светлый",
+        s50Note: "Лёгкое затемнение с серьёзным отсечением тепла",
+        s70: "Почти прозрачный",
+        s70Note: "Едва заметен; чистая защита от тепла и УФ",
+        legal:
+          "Нормы тонировки зависят от страны и региона — для передних боковых стёкол и лобового ограничения обычно строже, чем для задних. Проверьте местные правила или спросите нас: перед резкой плёнки мы уточняем, что разрешено для вашего автомобиля.",
+      },
+    },
+    ceramic: {
+      eyebrow: "Керамическое покрытие",
+      heading: "Стеклянный щит для кузова",
+      subheading:
+        "Керамическое покрытие — это жидкий полимер, который химически связывается с лаком и застывает твёрдым прозрачным слоем. В отличие от воска, оно не лежит на поверхности и не смывается — оно само становится поверхностью.",
+      compareTiers: "Сравнить пакеты покрытий →",
+      benefits: {
+        hydrophobic: {
+          title: "Гидрофобный эффект",
+          description: "Вода собирается в капли и скатывается, унося дорожную грязь.",
+        },
+        uv: {
+          title: "Защита от УФ и окисления",
+          description: "Блокирует лучи, из-за которых краска тускнеет и выцветает.",
+        },
+        scratch: {
+          title: "Стойкость к царапинам",
+          description: "Твёрдый жертвенный слой принимает на себя лёгкие царапины и паутинку от моек.",
+        },
+        gloss: {
+          title: "Глубокий глянец",
+          description: "Усиливает глубину цвета — эффект свежего детейлинга навсегда.",
+        },
+        cleaning: {
+          title: "Лёгкая мойка",
+          description: "Грязь, следы насекомых и птиц отходят почти без усилий.",
+        },
+      },
+      maintenance: {
+        heading: "Уход за покрытием",
+        intro:
+          "Керамика вдвое сокращает время мойки, но не отменяет уход. Несколько привычек, чтобы покрытие отработало весь заявленный срок:",
+        m1: "Не мойте машину первые 7 дней, пока покрытие полностью кристаллизуется",
+        m2: "Мойте вручную pH-нейтральным шампунем методом двух вёдер",
+        m3: "Избегайте щёточных автомоек — только бесконтактные",
+        m4: "Сушите чистыми микрофибровыми полотенцами, чтобы не оставалось разводов",
+        m5: "Раз в год приезжайте на осмотр и обновление верхнего слоя для сохранения гарантии",
+      },
+    },
+    packages: {
+      eyebrow: "Пакеты",
+      heading: "Сравните пакеты",
+      subheading:
+        "В каждый пакет входят профессиональная установка, премиальные материалы и письменная гарантия. Цена зависит от размера автомобиля и количества стёкол — расчёт всегда бесплатный.",
+      tintGroup: "Пакеты тонировки",
+      ceramicGroup: "Пакеты керамических покрытий",
+      protection: "Защита",
+      lifespan: "Срок службы",
+      priceRange: "Диапазон цен",
+      mostPopular: "Хит продаж",
+      learnMore: "Подробнее",
+      getQuote: "Получить расчёт",
+      items: {
+        tintDyed: {
+          name: "Classic Dyed",
+          protection: "Защита от бликов и посторонних глаз, 99% УФ",
+          lifespan: "3–5 лет",
+        },
+        tintCarbon: {
+          name: "Carbon Shield",
+          protection: "Сильное отсечение тепла, 99% УФ, без помех связи",
+          lifespan: "7–10 лет",
+        },
+        tintCeramicFilm: {
+          name: "Nano Ceramic",
+          protection: "Максимальное отсечение тепла, 99%+ УФ",
+          lifespan: "10+ лет, пожизненная гарантия",
+        },
+        coatEssential: {
+          name: "Essential Coat",
+          protection: "Базовый керамический слой: глянец и гидрофобика",
+          lifespan: "1–2 года",
+        },
+        coatPro: {
+          name: "Pro Coat",
+          protection: "Многослойная керамика 9H, стойкость к паутинке",
+          lifespan: "3–5 лет",
+        },
+        coatUltimate: {
+          name: "Ultimate Coat",
+          protection: "Флагманский состав + ежегодные осмотры",
+          lifespan: "7–9+ лет",
+        },
+      },
+    },
+    gallery: {
+      eyebrow: "Результаты",
+      heading: "До и после",
+      subheading:
+        "Потяните ползунок, чтобы увидеть разницу от покрытия — реальные фото клиентов скоро появятся.",
+      before: "До",
+      after: "После",
+      sliderLabel: "глянец после керамического покрытия",
+      demoBeforeCaption: "Окисленный лак с паутинкой",
+      demoAfterCaption: "С покрытием: глубокий глянец и чёткие блики",
+      placeholder: "Фото скоро появится",
+      tile1: "Керамическая тонировка — седан, 20% сзади",
+      tile2: "Полное керамическое покрытие — чёрный кроссовер",
+      tile3: "Тонировка + керамика — пикап",
+    },
+    quote: {
+      heading: "Готовы защитить свой автомобиль?",
+      subheading:
+        "Назовите год, марку и модель — пришлём персональный расчёт, обычно в течение одного рабочего дня.",
+      emailCta: "Написать на почту",
+      callCta: "Позвонить: (555) 012-3456",
+    },
   },
 };
 

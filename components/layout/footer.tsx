@@ -46,7 +46,7 @@ export function Footer() {
         { label: t("footer.trucks"), href: "/?category=truck#catalog" },
         { label: t("footer.suvVans"), href: "/?category=suv-van#catalog" },
         { label: t("footer.motorcycles"), href: "/?category=motorcycle#catalog" },
-        { label: t("footer.boats"), href: "/?category=boat#catalog" },
+        { label: t("footer.tintCeramic"), href: "/tint-ceramic" },
       ],
     },
     {

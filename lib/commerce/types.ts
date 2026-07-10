@@ -10,10 +10,9 @@ export type VehicleType =
   | "car"
   | "truck"
   | "suv-van"
-  | "motorcycle"
-  | "boat";
+  | "motorcycle";
 
-export type ProductCategory = VehicleType | "tint" | "tools";
+export type ProductCategory = VehicleType | "tint";
 
 export interface FitmentRule {
   make: string;

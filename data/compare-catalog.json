@@ -1,0 +1,926 @@
+{
+  "pricesVerifiedAt": "2026-07-09",
+  "products": [
+    {
+      "id": "3m-2080-g12-gloss-black",
+      "material": "wrap",
+      "brand": "3M",
+      "title": "3M 2080 G12 Gloss Black Vinyl Wrap",
+      "colorName": "Gloss Black",
+      "colorHex": "#0a0a0c",
+      "finish": "gloss",
+      "rating": 4.6,
+      "reviewCount": 2874,
+      "size": "10ft x 5ft",
+      "materialSpec": "Cast vinyl, Controltac + Comply adhesive",
+      "description": "Installer-grade cast film with repositionable adhesive and a paint-like gloss.",
+      "keywords": [
+        "black",
+        "piano",
+        "stealth",
+        "2080"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=3M+2080+G12+gloss+black+vinyl+wrap",
+          "priceCents": 22995
+        },
+        {
+          "retailer": "metro-restyling",
+          "url": "https://www.metrorestyling.com/search?q=3m+2080+g12+gloss+black",
+          "priceCents": 23995
+        },
+        {
+          "retailer": "rvinyl",
+          "url": "https://www.rvinyl.com/search.php?search_query=3m+2080+g12+gloss+black",
+          "priceCents": 24499
+        }
+      ]
+    },
+    {
+      "id": "avery-sw900-gloss-carmine-red",
+      "material": "wrap",
+      "brand": "Avery Dennison",
+      "title": "Avery Dennison SW900 Gloss Carmine Red",
+      "colorName": "Carmine Red",
+      "colorHex": "#a01622",
+      "finish": "gloss",
+      "rating": 4.7,
+      "reviewCount": 238,
+      "size": "10ft x 5ft",
+      "materialSpec": "Cast vinyl, Easy Apply RS adhesive",
+      "description": "Rich show-car red with long-term durability and clean, bubble-free application.",
+      "keywords": [
+        "red",
+        "sw900",
+        "show car"
+      ],
+      "offers": [
+        {
+          "retailer": "metro-restyling",
+          "url": "https://www.metrorestyling.com/search?q=avery+sw900+gloss+carmine+red",
+          "priceCents": 19995
+        },
+        {
+          "retailer": "rvinyl",
+          "url": "https://www.rvinyl.com/search.php?search_query=avery+sw900+carmine+red",
+          "priceCents": 21499
+        },
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=avery+dennison+sw900+gloss+carmine+red",
+          "priceCents": 20999
+        }
+      ]
+    },
+    {
+      "id": "vvivid-plus-gloss-black",
+      "material": "wrap",
+      "brand": "VViViD+",
+      "title": "VViViD+ Gloss Black Premium Vinyl Wrap Film",
+      "colorName": "Gloss Black",
+      "colorHex": "#0b0b0d",
+      "finish": "gloss",
+      "rating": 4.4,
+      "reviewCount": 11238,
+      "size": "25ft x 5ft",
+      "materialSpec": "Calendered vinyl, air-release adhesive",
+      "description": "Deep piano-black gloss with enough stretch for full panels, bumpers, and mirrors.",
+      "keywords": [
+        "black",
+        "budget",
+        "diy"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=VViViD%2B+gloss+black+premium+vinyl+wrap+25ft",
+          "priceCents": 15499
+        },
+        {
+          "retailer": "vvivid",
+          "url": "https://vvividshop.com/search?q=gloss+black+premium",
+          "priceCents": 14999
+        }
+      ]
+    },
+    {
+      "id": "teckwrap-gloss-midnight-purple",
+      "material": "wrap",
+      "brand": "TeckWrap",
+      "title": "TeckWrap Glossy Midnight Purple Vinyl Wrap",
+      "colorName": "Midnight Purple",
+      "colorHex": "#3b2a6e",
+      "finish": "gloss",
+      "rating": 4.7,
+      "reviewCount": 264,
+      "size": "10ft x 5ft",
+      "materialSpec": "High-polymeric calendered vinyl",
+      "description": "Deep violet gloss that flips dark in shade and pops under direct sun.",
+      "keywords": [
+        "purple",
+        "violet",
+        "midnight"
+      ],
+      "offers": [
+        {
+          "retailer": "teckwrap",
+          "url": "https://www.teckwrap.com/search?q=glossy+midnight+purple",
+          "priceCents": 15900
+        },
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=teckwrap+glossy+midnight+purple+vinyl+wrap",
+          "priceCents": 16999
+        }
+      ]
+    },
+    {
+      "id": "3m-2080-m12-matte-black",
+      "material": "wrap",
+      "brand": "3M",
+      "title": "3M 2080 M12 Matte Black Vinyl Wrap",
+      "colorName": "Matte Black",
+      "colorHex": "#1a1a1d",
+      "finish": "matte",
+      "rating": 4.7,
+      "reviewCount": 1932,
+      "size": "10ft x 5ft",
+      "materialSpec": "Cast vinyl, Controltac + Comply adhesive",
+      "description": "The stealth standard \u2014 a true flat black that hides reflections and fingerprints.",
+      "keywords": [
+        "black",
+        "stealth",
+        "flat",
+        "2080"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=3M+2080+M12+matte+black+vinyl+wrap",
+          "priceCents": 21995
+        },
+        {
+          "retailer": "metro-restyling",
+          "url": "https://www.metrorestyling.com/search?q=3m+2080+m12+matte+black",
+          "priceCents": 22995
+        },
+        {
+          "retailer": "rvinyl",
+          "url": "https://www.rvinyl.com/search.php?search_query=3m+2080+m12+matte+black",
+          "priceCents": 23499
+        }
+      ]
+    },
+    {
+      "id": "avery-sw900-matte-military-green",
+      "material": "wrap",
+      "brand": "Avery Dennison",
+      "title": "Avery Dennison SW900 Matte Military Green",
+      "colorName": "Military Green",
+      "colorHex": "#4b5142",
+      "finish": "matte",
+      "rating": 4.6,
+      "reviewCount": 187,
+      "size": "10ft x 5ft",
+      "materialSpec": "Cast vinyl, Easy Apply RS adhesive",
+      "description": "Muted olive drab with a dead-flat sheen \u2014 the off-road and overland favorite.",
+      "keywords": [
+        "green",
+        "olive",
+        "army",
+        "overland"
+      ],
+      "offers": [
+        {
+          "retailer": "metro-restyling",
+          "url": "https://www.metrorestyling.com/search?q=avery+sw900+matte+military+green",
+          "priceCents": 20995
+        },
+        {
+          "retailer": "rvinyl",
+          "url": "https://www.rvinyl.com/search.php?search_query=avery+sw900+matte+military+green",
+          "priceCents": 21999
+        }
+      ]
+    },
+    {
+      "id": "vvivid-xpo-matte-black",
+      "material": "wrap",
+      "brand": "VViViD",
+      "title": "VViViD XPO Matte Black Vinyl Wrap",
+      "colorName": "Matte Black",
+      "colorHex": "#1c1c1f",
+      "finish": "matte",
+      "rating": 4.5,
+      "reviewCount": 8412,
+      "size": "10ft x 5ft",
+      "materialSpec": "Calendered vinyl, air-release adhesive",
+      "description": "Budget-friendly flat black with air-release channels that forgive first-time installs.",
+      "keywords": [
+        "black",
+        "budget",
+        "diy",
+        "xpo"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=VViViD+XPO+matte+black+vinyl+wrap",
+          "priceCents": 14999
+        },
+        {
+          "retailer": "vvivid",
+          "url": "https://vvividshop.com/search?q=xpo+matte+black",
+          "priceCents": 13999
+        }
+      ]
+    },
+    {
+      "id": "avery-sw900-satin-black",
+      "material": "wrap",
+      "brand": "Avery Dennison",
+      "title": "Avery Dennison SW900 Satin Black",
+      "colorName": "Satin Black",
+      "colorHex": "#17171a",
+      "finish": "satin",
+      "rating": 4.8,
+      "reviewCount": 402,
+      "size": "10ft x 5ft",
+      "materialSpec": "Cast vinyl, Easy Apply RS adhesive",
+      "description": "The sweet spot between gloss and matte \u2014 a soft eggshell sheen that reads factory.",
+      "keywords": [
+        "black",
+        "eggshell",
+        "sw900"
+      ],
+      "offers": [
+        {
+          "retailer": "metro-restyling",
+          "url": "https://www.metrorestyling.com/search?q=avery+sw900+satin+black",
+          "priceCents": 19995
+        },
+        {
+          "retailer": "rvinyl",
+          "url": "https://www.rvinyl.com/search.php?search_query=avery+sw900+satin+black",
+          "priceCents": 20999
+        },
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=avery+dennison+sw900+satin+black+vinyl+wrap",
+          "priceCents": 21499
+        }
+      ]
+    },
+    {
+      "id": "3m-2080-s261-satin-dark-gray",
+      "material": "wrap",
+      "brand": "3M",
+      "title": "3M 2080 S261 Satin Dark Gray Vinyl Wrap",
+      "colorName": "Satin Dark Gray",
+      "colorHex": "#4a4d52",
+      "finish": "satin",
+      "rating": 4.6,
+      "reviewCount": 356,
+      "size": "10ft x 5ft",
+      "materialSpec": "Cast vinyl, Controltac + Comply adhesive",
+      "description": "Smoked gunmetal satin that hides swirls and gives OEM+ vibes on any body line.",
+      "keywords": [
+        "gray",
+        "grey",
+        "gunmetal",
+        "2080"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=3M+2080+S261+satin+dark+gray+vinyl+wrap",
+          "priceCents": 22495
+        },
+        {
+          "retailer": "rvinyl",
+          "url": "https://www.rvinyl.com/search.php?search_query=3m+2080+s261+satin+dark+gray",
+          "priceCents": 23999
+        }
+      ]
+    },
+    {
+      "id": "kpmf-k75403-satin-white-pearl",
+      "material": "wrap",
+      "brand": "KPMF",
+      "title": "KPMF K75403 Satin Pearl White Vinyl Wrap",
+      "colorName": "Pearl White",
+      "colorHex": "#e9e7e0",
+      "finish": "satin",
+      "rating": 4.7,
+      "reviewCount": 96,
+      "size": "10ft x 5ft",
+      "materialSpec": "Cast vinyl, Airelease adhesive",
+      "description": "Creamy pearl white with a silky satin sheen from the UK wrap-film specialists.",
+      "keywords": [
+        "white",
+        "pearl",
+        "k75400"
+      ],
+      "offers": [
+        {
+          "retailer": "metro-restyling",
+          "url": "https://www.metrorestyling.com/search?q=kpmf+satin+pearl+white",
+          "priceCents": 18995
+        },
+        {
+          "retailer": "rvinyl",
+          "url": "https://www.rvinyl.com/search.php?search_query=kpmf+satin+pearl+white",
+          "priceCents": 19495
+        }
+      ]
+    },
+    {
+      "id": "vvivid-chrome-silver",
+      "material": "wrap",
+      "brand": "VViViD",
+      "title": "VViViD Silver Chrome Vinyl Wrap",
+      "colorName": "Silver Chrome",
+      "colorHex": "#c6cbd2",
+      "finish": "chrome",
+      "rating": 4.2,
+      "reviewCount": 1244,
+      "size": "5ft x 4ft",
+      "materialSpec": "Stretchable chrome calendered vinyl",
+      "description": "Mirror-finish silver that stays reflective through moderate curves and accents.",
+      "keywords": [
+        "silver",
+        "mirror",
+        "reflective"
+      ],
+      "offers": [
+        {
+          "retailer": "vvivid",
+          "url": "https://vvividshop.com/search?q=chrome+silver",
+          "priceCents": 8999
+        },
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=vvivid+silver+chrome+vinyl+wrap",
+          "priceCents": 9499
+        }
+      ]
+    },
+    {
+      "id": "rwraps-chrome-red",
+      "material": "wrap",
+      "brand": "Rwraps",
+      "title": "Rwraps Red Chrome Vinyl Wrap",
+      "colorName": "Red Chrome",
+      "colorHex": "#c01824",
+      "finish": "chrome",
+      "rating": 4.1,
+      "reviewCount": 318,
+      "size": "5ft x 3ft",
+      "materialSpec": "Specialty chrome calendered vinyl",
+      "description": "Candy-red mirror chrome for accents, trim, and full attention-grabbing panels.",
+      "keywords": [
+        "red",
+        "mirror",
+        "candy"
+      ],
+      "offers": [
+        {
+          "retailer": "rvinyl",
+          "url": "https://www.rvinyl.com/search.php?search_query=red+chrome+vinyl+wrap",
+          "priceCents": 7999
+        },
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=rwraps+red+chrome+vinyl+wrap",
+          "priceCents": 8599
+        }
+      ]
+    },
+    {
+      "id": "3m-2080-cfs12-carbon-fiber",
+      "material": "wrap",
+      "brand": "3M",
+      "title": "3M 2080 CFS12 Carbon Fiber Black Vinyl Wrap",
+      "colorName": "Carbon Fiber Black",
+      "colorHex": "#131417",
+      "finish": "carbon",
+      "rating": 4.7,
+      "reviewCount": 3105,
+      "size": "10ft x 5ft",
+      "materialSpec": "Cast vinyl with textured carbon-weave emboss",
+      "description": "Deep-texture carbon weave with real dimensional feel \u2014 hoods, roofs, and spoilers.",
+      "keywords": [
+        "black",
+        "weave",
+        "texture",
+        "hood",
+        "roof"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=3M+2080+CFS12+carbon+fiber+black+vinyl+wrap",
+          "priceCents": 23995
+        },
+        {
+          "retailer": "metro-restyling",
+          "url": "https://www.metrorestyling.com/search?q=3m+2080+cfs12+carbon+fiber",
+          "priceCents": 24495
+        },
+        {
+          "retailer": "rvinyl",
+          "url": "https://www.rvinyl.com/search.php?search_query=3m+2080+cfs12+carbon+fiber",
+          "priceCents": 24995
+        }
+      ]
+    },
+    {
+      "id": "vvivid-xpo-black-carbon",
+      "material": "wrap",
+      "brand": "VViViD",
+      "title": "VViViD XPO Black Carbon Fiber Vinyl Wrap",
+      "colorName": "Black Carbon",
+      "colorHex": "#16171a",
+      "finish": "carbon",
+      "rating": 4.5,
+      "reviewCount": 6820,
+      "size": "10ft x 5ft",
+      "materialSpec": "Calendered vinyl, dry carbon texture",
+      "description": "Affordable dry-carbon look with air-release backing for clean DIY installs.",
+      "keywords": [
+        "black",
+        "weave",
+        "diy",
+        "xpo"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=VViViD+XPO+black+carbon+fiber+vinyl+wrap",
+          "priceCents": 12999
+        },
+        {
+          "retailer": "vvivid",
+          "url": "https://vvividshop.com/search?q=xpo+black+carbon",
+          "priceCents": 11999
+        }
+      ]
+    },
+    {
+      "id": "rwraps-3d-black-carbon",
+      "material": "wrap",
+      "brand": "Rwraps",
+      "title": "Rwraps 3D Black Carbon Fiber Vinyl Wrap",
+      "colorName": "3D Black Carbon",
+      "colorHex": "#191a1e",
+      "finish": "carbon",
+      "rating": 4.3,
+      "reviewCount": 542,
+      "size": "5ft x 3ft",
+      "materialSpec": "Calendered vinyl, embossed 3D weave",
+      "description": "Budget 3D weave for interior trim, mirrors, and small exterior accents.",
+      "keywords": [
+        "black",
+        "weave",
+        "trim",
+        "interior"
+      ],
+      "offers": [
+        {
+          "retailer": "rvinyl",
+          "url": "https://www.rvinyl.com/search.php?search_query=3d+black+carbon+fiber",
+          "priceCents": 5999
+        },
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=rwraps+3d+black+carbon+fiber+vinyl",
+          "priceCents": 6499
+        }
+      ]
+    },
+    {
+      "id": "3m-2080-gp281-flip-psychedelic",
+      "material": "wrap",
+      "brand": "3M",
+      "title": "3M 2080 GP281 Gloss Flip Psychedelic",
+      "colorName": "Flip Psychedelic",
+      "colorHex": "#5b2a8c",
+      "finish": "colorShift",
+      "rating": 4.8,
+      "reviewCount": 415,
+      "size": "10ft x 5ft",
+      "materialSpec": "Cast vinyl, color-flip pigment",
+      "description": "Shifts violet-teal-gold as the light moves \u2014 the wildest film in the 2080 line.",
+      "keywords": [
+        "purple",
+        "chameleon",
+        "flip",
+        "iridescent"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=3M+2080+GP281+gloss+flip+psychedelic+vinyl+wrap",
+          "priceCents": 28995
+        },
+        {
+          "retailer": "rvinyl",
+          "url": "https://www.rvinyl.com/search.php?search_query=3m+2080+gp281+flip+psychedelic",
+          "priceCents": 29995
+        }
+      ]
+    },
+    {
+      "id": "avery-colorflow-rising-sun",
+      "material": "wrap",
+      "brand": "Avery Dennison",
+      "title": "Avery Dennison SW900 ColorFlow Rising Sun",
+      "colorName": "Rising Sun",
+      "colorHex": "#b3462a",
+      "finish": "colorShift",
+      "rating": 4.7,
+      "reviewCount": 129,
+      "size": "10ft x 5ft",
+      "materialSpec": "Cast vinyl, ColorFlow pigment",
+      "description": "Red-to-gold flow that turns every body line into a sunset gradient.",
+      "keywords": [
+        "red",
+        "gold",
+        "chameleon",
+        "colorflow"
+      ],
+      "offers": [
+        {
+          "retailer": "metro-restyling",
+          "url": "https://www.metrorestyling.com/search?q=avery+colorflow+gloss+rising+sun",
+          "priceCents": 27995
+        },
+        {
+          "retailer": "rvinyl",
+          "url": "https://www.rvinyl.com/search.php?search_query=avery+sw900+colorflow+rising+sun",
+          "priceCents": 28995
+        }
+      ]
+    },
+    {
+      "id": "teckwrap-rainbow-drift",
+      "material": "wrap",
+      "brand": "TeckWrap",
+      "title": "TeckWrap Rainbow Drift Vinyl Wrap",
+      "colorName": "Rainbow Drift",
+      "colorHex": "#2f7f8f",
+      "finish": "colorShift",
+      "rating": 4.6,
+      "reviewCount": 198,
+      "size": "10ft x 5ft",
+      "materialSpec": "High-polymeric calendered vinyl, laser pigment",
+      "description": "Full-spectrum holographic shift on a teal base \u2014 built for show cars.",
+      "keywords": [
+        "teal",
+        "holographic",
+        "chameleon",
+        "rainbow"
+      ],
+      "offers": [
+        {
+          "retailer": "teckwrap",
+          "url": "https://www.teckwrap.com/search?q=rainbow+drift",
+          "priceCents": 18900
+        },
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=teckwrap+rainbow+drift+vinyl+wrap",
+          "priceCents": 19999
+        }
+      ]
+    },
+    {
+      "id": "motoshield-ceramic-5",
+      "material": "tint",
+      "brand": "MotoShield Pro",
+      "title": "MotoShield Pro Nano Ceramic Tint 5% VLT",
+      "colorName": "Limo Black 5%",
+      "colorHex": "#0d0f12",
+      "tintTech": "ceramic",
+      "tintPercent": 5,
+      "rating": 4.5,
+      "reviewCount": 2210,
+      "size": "24in x 10ft roll",
+      "materialSpec": "2-ply nano-ceramic film, 99% UV block",
+      "description": "Limo-dark ceramic that rejects up to 70% of infrared heat without blocking signal.",
+      "keywords": [
+        "limo",
+        "vlt",
+        "heat rejection",
+        "uv"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=motoshield+pro+nano+ceramic+tint+5+percent",
+          "priceCents": 5999
+        },
+        {
+          "retailer": "motoshield",
+          "url": "https://motoshieldpro.com/search?q=nano+ceramic+film+5",
+          "priceCents": 5499
+        }
+      ]
+    },
+    {
+      "id": "motoshield-ceramic-35",
+      "material": "tint",
+      "brand": "MotoShield Pro",
+      "title": "MotoShield Pro Nano Ceramic Tint 35% VLT",
+      "colorName": "Charcoal 35%",
+      "colorHex": "#3a3f47",
+      "tintTech": "ceramic",
+      "tintPercent": 35,
+      "rating": 4.5,
+      "reviewCount": 1876,
+      "size": "24in x 10ft roll",
+      "materialSpec": "2-ply nano-ceramic film, 99% UV block",
+      "description": "The legal-friendly sweet spot \u2014 real ceramic heat rejection with clear night vision.",
+      "keywords": [
+        "vlt",
+        "heat rejection",
+        "legal",
+        "uv"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=motoshield+pro+nano+ceramic+tint+35+percent",
+          "priceCents": 5999
+        },
+        {
+          "retailer": "motoshield",
+          "url": "https://motoshieldpro.com/search?q=nano+ceramic+film+35",
+          "priceCents": 5499
+        }
+      ]
+    },
+    {
+      "id": "lexen-max-ceramic-20",
+      "material": "tint",
+      "brand": "Lexen",
+      "title": "Lexen MAX 2Ply Ceramic Tint 20% VLT",
+      "colorName": "Dark Smoke 20%",
+      "colorHex": "#23272e",
+      "tintTech": "ceramic",
+      "tintPercent": 20,
+      "rating": 4.4,
+      "reviewCount": 1533,
+      "size": "20in x 10ft roll",
+      "materialSpec": "2-ply ceramic film, scratch-resistant coating",
+      "description": "Factory-look dark smoke with ceramic IR rejection at a DIY-roll price.",
+      "keywords": [
+        "vlt",
+        "smoke",
+        "heat rejection"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=lexen+max+2ply+ceramic+tint+20+percent",
+          "priceCents": 3799
+        },
+        {
+          "retailer": "lexen",
+          "url": "https://lexenauto.com/search?q=max+ceramic+20",
+          "priceCents": 3499
+        }
+      ]
+    },
+    {
+      "id": "lexen-max-ceramic-50",
+      "material": "tint",
+      "brand": "Lexen",
+      "title": "Lexen MAX 2Ply Ceramic Tint 50% VLT",
+      "colorName": "Light Smoke 50%",
+      "colorHex": "#575d66",
+      "tintTech": "ceramic",
+      "tintPercent": 50,
+      "rating": 4.4,
+      "reviewCount": 987,
+      "size": "20in x 10ft roll",
+      "materialSpec": "2-ply ceramic film, scratch-resistant coating",
+      "description": "Barely-there shade that still cuts heat and UV \u2014 windshield-strip friendly.",
+      "keywords": [
+        "vlt",
+        "light",
+        "windshield",
+        "legal"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=lexen+max+2ply+ceramic+tint+50+percent",
+          "priceCents": 3799
+        },
+        {
+          "retailer": "lexen",
+          "url": "https://lexenauto.com/search?q=max+ceramic+50",
+          "priceCents": 3499
+        }
+      ]
+    },
+    {
+      "id": "lexen-2ply-carbon-5",
+      "material": "tint",
+      "brand": "Lexen",
+      "title": "Lexen 2Ply Carbon Tint 5% VLT",
+      "colorName": "Limo Black 5%",
+      "colorHex": "#101216",
+      "tintTech": "carbonTint",
+      "tintPercent": 5,
+      "rating": 4.3,
+      "reviewCount": 2045,
+      "size": "20in x 10ft roll",
+      "materialSpec": "2-ply carbon film, no-fade dye-free construction",
+      "description": "Matte-charcoal limo tint that won't fade purple or interfere with electronics.",
+      "keywords": [
+        "limo",
+        "vlt",
+        "no fade"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=lexen+2ply+carbon+tint+5+percent",
+          "priceCents": 2699
+        },
+        {
+          "retailer": "lexen",
+          "url": "https://lexenauto.com/search?q=2ply+carbon+5",
+          "priceCents": 2499
+        }
+      ]
+    },
+    {
+      "id": "lexen-2ply-carbon-20",
+      "material": "tint",
+      "brand": "Lexen",
+      "title": "Lexen 2Ply Carbon Tint 20% VLT",
+      "colorName": "Dark Smoke 20%",
+      "colorHex": "#22252b",
+      "tintTech": "carbonTint",
+      "tintPercent": 20,
+      "rating": 4.3,
+      "reviewCount": 1782,
+      "size": "20in x 10ft roll",
+      "materialSpec": "2-ply carbon film, no-fade dye-free construction",
+      "description": "The most-installed darkness \u2014 private in the back, still legal up front in many states.",
+      "keywords": [
+        "vlt",
+        "smoke",
+        "no fade"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=lexen+2ply+carbon+tint+20+percent",
+          "priceCents": 2699
+        },
+        {
+          "retailer": "lexen",
+          "url": "https://lexenauto.com/search?q=2ply+carbon+20",
+          "priceCents": 2499
+        }
+      ]
+    },
+    {
+      "id": "lexen-2ply-carbon-35",
+      "material": "tint",
+      "brand": "Lexen",
+      "title": "Lexen 2Ply Carbon Tint 35% VLT",
+      "colorName": "Charcoal 35%",
+      "colorHex": "#383d45",
+      "tintTech": "carbonTint",
+      "tintPercent": 35,
+      "rating": 4.4,
+      "reviewCount": 1420,
+      "size": "20in x 10ft roll",
+      "materialSpec": "2-ply carbon film, no-fade dye-free construction",
+      "description": "Balanced charcoal shade with a matte look from outside and clear view from inside.",
+      "keywords": [
+        "vlt",
+        "charcoal",
+        "legal"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=lexen+2ply+carbon+tint+35+percent",
+          "priceCents": 2699
+        },
+        {
+          "retailer": "lexen",
+          "url": "https://lexenauto.com/search?q=2ply+carbon+35",
+          "priceCents": 2499
+        }
+      ]
+    },
+    {
+      "id": "gila-heat-shield-20",
+      "material": "tint",
+      "brand": "Gila",
+      "title": "Gila Heat Shield Plus Tint 20% VLT",
+      "colorName": "Dark Smoke 20%",
+      "colorHex": "#24272d",
+      "tintTech": "dyed",
+      "tintPercent": 20,
+      "rating": 4.0,
+      "reviewCount": 5310,
+      "size": "24in x 6.5ft roll",
+      "materialSpec": "Dyed polyester film, scratch-resistant coating",
+      "description": "The classic parts-store DIY roll \u2014 easy glare and heat relief on a budget.",
+      "keywords": [
+        "vlt",
+        "diy",
+        "budget",
+        "glare"
+      ],
+      "offers": [
+        {
+          "retailer": "walmart",
+          "url": "https://www.walmart.com/search?q=gila+heat+shield+plus+20+window+tint",
+          "priceCents": 1288
+        },
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=gila+heat+shield+plus+20+percent+window+tint",
+          "priceCents": 1497
+        }
+      ]
+    },
+    {
+      "id": "gila-heat-shield-50",
+      "material": "tint",
+      "brand": "Gila",
+      "title": "Gila Heat Shield Plus Tint 50% VLT",
+      "colorName": "Light Smoke 50%",
+      "colorHex": "#53585f",
+      "tintTech": "dyed",
+      "tintPercent": 50,
+      "rating": 4.0,
+      "reviewCount": 3122,
+      "size": "24in x 6.5ft roll",
+      "materialSpec": "Dyed polyester film, scratch-resistant coating",
+      "description": "Subtle smoke that softens glare while keeping near-stock visibility.",
+      "keywords": [
+        "vlt",
+        "diy",
+        "budget",
+        "light"
+      ],
+      "offers": [
+        {
+          "retailer": "walmart",
+          "url": "https://www.walmart.com/search?q=gila+heat+shield+plus+50+window+tint",
+          "priceCents": 1288
+        },
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=gila+heat+shield+plus+50+percent+window+tint",
+          "priceCents": 1497
+        }
+      ]
+    },
+    {
+      "id": "vvivid-air-tint-5",
+      "material": "tint",
+      "brand": "VViViD",
+      "title": "VViViD Air-Tint Dark Black 5% VLT",
+      "colorName": "Limo Black 5%",
+      "colorHex": "#0f1114",
+      "tintTech": "dyed",
+      "tintPercent": 5,
+      "rating": 4.2,
+      "reviewCount": 1654,
+      "size": "30in x 5ft roll",
+      "materialSpec": "Dyed PVC film with air-release adhesive",
+      "description": "Air-release backing makes this the easiest limo-dark film for first-timers.",
+      "keywords": [
+        "limo",
+        "vlt",
+        "diy",
+        "air release"
+      ],
+      "offers": [
+        {
+          "retailer": "amazon",
+          "url": "https://www.amazon.com/s?k=vvivid+air-tint+dark+black+5+percent",
+          "priceCents": 1999
+        },
+        {
+          "retailer": "vvivid",
+          "url": "https://vvividshop.com/search?q=air-tint+dark+black",
+          "priceCents": 1749
+        }
+      ]
+    }
+  ]
+}

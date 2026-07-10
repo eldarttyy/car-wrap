@@ -17,7 +17,7 @@ function levenshtein(a: string, b: string): number {
   return dp[a.length][b.length];
 }
 
-function tokenScore(query: string, token: string): number {
+export function tokenScore(query: string, token: string): number {
   if (!token) return 0;
   if (token.includes(query)) return 1 - query.length / (token.length + query.length);
   const distance = levenshtein(query, token.slice(0, query.length + 2));

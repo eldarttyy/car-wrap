@@ -1091,66 +1091,6 @@
     ]
   },
   {
-    "id": "boston-whaler-outrage-230",
-    "slug": "boston-whaler-outrage-230",
-    "title": "Boston Whaler Outrage 230 Hull Wrap Kit",
-    "category": "boat",
-    "vehicleType": "boat",
-    "shortDescription": "Premium precut gloss vinyl wrap kit, laser-cut for a factory-tight fit.",
-    "basePrice": 3199,
-    "rating": 4.5,
-    "reviewCount": 265,
-    "tags": [
-      "boston whaler",
-      "boat",
-      "marine wrap"
-    ],
-    "fitment": [
-      {
-        "make": "Boston Whaler",
-        "models": [
-          "Outrage 230"
-        ],
-        "yearStart": 2016,
-        "yearEnd": 2026
-      }
-    ],
-    "baseImage": "/images/vehicles/boat.jpg",
-    "variants": [
-      {
-        "id": "boston-whaler-outrage-230-gloss",
-        "finish": "gloss",
-        "colorName": "Gloss Black",
-        "colorHex": "#0b0b0d"
-      },
-      {
-        "id": "boston-whaler-outrage-230-matte",
-        "finish": "matte",
-        "colorName": "Matte Gunmetal",
-        "colorHex": "#3a3d42"
-      },
-      {
-        "id": "boston-whaler-outrage-230-satin",
-        "finish": "satin",
-        "colorName": "Satin Ember Orange",
-        "colorHex": "#c8501f"
-      }
-    ],
-    "featured": true,
-    "beforeAfter": {
-      "before": "/images/vehicles/boat.jpg",
-      "after": "/images/vehicles/boat.jpg",
-      "label": "Boston Whaler Outrage 230 — Gloss White"
-    },
-    "description": "Every panel in this kit is laser-cut to Boston Whaler Outrage 230 Hull Wrap Kit's factory panel lines, so there's no trimming around mirrors, handles, or badges. The film itself is high-gloss cast vinyl with a mirror-like topcoat that holds its shine for years. Whether you're daily-driving it or prepping for a show, this kit is designed to install clean and outlast the elements.",
-    "highlights": [
-      "Laser-cut, model-specific panels — no trimming or guesswork",
-      "High-gloss cast vinyl with a mirror-like topcoat that holds its shine for years",
-      "Typical install time: 2–3 days accounting for hull curvature",
-      "3-year manufacturer warranty against cracking, fading, and lifting"
-    ]
-  },
-  {
     "id": "window-tint-film-roll",
     "slug": "window-tint-film-roll",
     "title": "Precision Ceramic Window Tint Film — 36in Roll",
@@ -1182,39 +1122,6 @@
       }
     ],
     "description": "Precision Ceramic Window Tint Film — 36in Roll is built for daily use on the shop floor or in the driveway. Ceramic construction blocks heat without the purple fade of dyed film. Backed by our standard workmanship guarantee when paired with any Wrapline kit.",
-    "highlights": [
-      "Shop-grade construction built for repeated professional use",
-      "Typical install time: under an hour, no install crew needed",
-      "3-year manufacturer warranty against cracking, fading, and lifting"
-    ]
-  },
-  {
-    "id": "pro-heat-gun-kit",
-    "slug": "pro-heat-gun-kit",
-    "title": "Pro Installer Heat Gun & Squeegee Kit",
-    "category": "tools",
-    "vehicleType": null,
-    "shortDescription": "Premium precut matte vinyl wrap kit, laser-cut for a factory-tight fit.",
-    "basePrice": 89,
-    "rating": 4.7,
-    "reviewCount": 111,
-    "tags": [
-      "tools",
-      "heat gun",
-      "squeegee",
-      "install kit"
-    ],
-    "fitment": null,
-    "baseImage": "/images/vehicles/tools.jpg",
-    "variants": [
-      {
-        "id": "pro-heat-gun-kit-matte",
-        "finish": "matte",
-        "colorName": "Matte Black",
-        "colorHex": "#1c1b1f"
-      }
-    ],
-    "description": "Pro Installer Heat Gun & Squeegee Kit is built for daily use on the shop floor or in the driveway. Professional-grade tools that hold up to repeated installs, not just one job. Backed by our standard workmanship guarantee when paired with any Wrapline kit.",
     "highlights": [
       "Shop-grade construction built for repeated professional use",
       "Typical install time: under an hour, no install crew needed",

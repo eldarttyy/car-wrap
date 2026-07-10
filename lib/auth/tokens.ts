@@ -30,12 +30,16 @@ function siteUrl(): string {
 
 // Dev stub: no real email provider is configured, so verification/reset
 // links are printed to the server terminal instead of being emailed.
-export async function sendVerificationEmail(email: string, token: string): Promise<void> {
-  const url = `${siteUrl()}/account/verify-email?token=${token}`;
-  console.log(`[dev email] Verify ${email}: ${url}`);
+export async function sendVerificationEmail(_email: string, token: string): Promise<void> {
+  if (process.env.NODE_ENV !== "production") {
+    const url = `${siteUrl()}/account/verify-email?token=${token}`;
+    console.log(`[dev email] Verify email: ${url}`);
+  }
 }
 
-export async function sendPasswordResetEmail(email: string, token: string): Promise<void> {
-  const url = `${siteUrl()}/account/reset-password?token=${token}`;
-  console.log(`[dev email] Reset password for ${email}: ${url}`);
+export async function sendPasswordResetEmail(_email: string, token: string): Promise<void> {
+  if (process.env.NODE_ENV !== "production") {
+    const url = `${siteUrl()}/account/reset-password?token=${token}`;
+    console.log(`[dev email] Reset password: ${url}`);
+  }
 }

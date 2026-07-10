@@ -8,6 +8,7 @@ import { Check, ChevronLeft } from "lucide-react";
 import { LinkButton } from "@/components/ui/link-button";
 import { CompareSlider } from "@/components/ui/compare-slider";
 import { RecoloredVehicleImage } from "@/components/ui/recolored-vehicle-image";
+import { ColorPicker } from "@/components/ui/color-picker";
 import { Swatch } from "@/components/ui/swatch";
 import { getMakes, getModels, getYears } from "@/lib/fitment/data";
 import { getVehiclePhoto, STUDIO_COLOR_PALETTE } from "@/lib/vehicle-photos";
@@ -200,7 +201,7 @@ export function VehicleConfigurator() {
               <div
                 role="radiogroup"
                 aria-label={t("configurator.colorAria")}
-                className="flex flex-row flex-wrap gap-2 sm:flex-col"
+                className="flex flex-row flex-wrap items-center gap-2 sm:flex-col"
               >
                 {STUDIO_COLOR_PALETTE.map((c) => (
                   <Swatch
@@ -212,6 +213,12 @@ export function VehicleConfigurator() {
                     onSelect={() => setColorHex(c.hex)}
                   />
                 ))}
+                <ColorPicker
+                  value={colorHex}
+                  selected={!STUDIO_COLOR_PALETTE.some((c) => c.hex === colorHex)}
+                  onChange={setColorHex}
+                  className="sm:flex-col"
+                />
               </div>
               <CompareSlider
                 label={vehicleLabel}

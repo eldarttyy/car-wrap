@@ -4,9 +4,12 @@ import Image from "next/image";
 import { useMemo, useState } from "react";
 import { CompareSlider } from "@/components/ui/compare-slider";
 import { ColorTintedImage } from "@/components/ui/color-tinted-image";
+import { RecoloredVehicleImage } from "@/components/ui/recolored-vehicle-image";
+import { ColorPicker } from "@/components/ui/color-picker";
 import { Swatch } from "@/components/ui/swatch";
 import { Button } from "@/components/ui/button";
 import { useCart } from "@/lib/cart/cart-context";
+import { getVehicleMask } from "@/lib/vehicle-photos";
 import { formatPrice, cn } from "@/lib/utils";
 import { useLanguage } from "@/lib/i18n/language-context";
 import { localizeProduct, shortTitle } from "@/lib/i18n/localize";
@@ -18,6 +21,9 @@ export function ColorFinishExplorer({ builds: rawBuilds }: { builds: Product[] }
   const [activeId, setActiveId] = useState(builds[0]?.id);
   const active = builds.find((b) => b.id === activeId) ?? builds[0];
   const [variantId, setVariantId] = useState(active?.variants[0]?.id);
+  // A color from the free-form picker; overrides the variant swatch until a
+  // swatch is clicked again. Survives switching builds, like the swatches.
+  const [customHex, setCustomHex] = useState<string | null>(null);
   const { addItem } = useCart();
 
   const variant = useMemo(
@@ -26,6 +32,9 @@ export function ColorFinishExplorer({ builds: rawBuilds }: { builds: Product[] }
   );
 
   if (!active || !variant) return null;
+
+  const previewHex = customHex ?? variant.colorHex;
+  const bodyMask = getVehicleMask(active.baseImage);
 
   const selectBuild = (product: Product) => {
     setActiveId(product.id);
@@ -78,13 +87,23 @@ export function ColorFinishExplorer({ builds: rawBuilds }: { builds: Product[] }
             </div>
           }
           after={
-            <ColorTintedImage
-              src={active.baseImage}
-              alt={`${active.title} in ${variant.colorName}`}
-              colorHex={variant.colorHex}
-              finish={variant.finish}
-              className="h-full w-full"
-            />
+            bodyMask ? (
+              <RecoloredVehicleImage
+                src={active.baseImage}
+                maskSrc={bodyMask}
+                colorHex={previewHex}
+                alt={`${active.title} in ${customHex ?? variant.colorName}`}
+                className="h-full w-full"
+              />
+            ) : (
+              <ColorTintedImage
+                src={active.baseImage}
+                alt={`${active.title} in ${variant.colorName}`}
+                colorHex={previewHex}
+                finish={variant.finish}
+                className="h-full w-full"
+              />
+            )
           }
           className="lg:aspect-auto lg:h-[28rem]"
         />
@@ -107,12 +126,22 @@ export function ColorFinishExplorer({ builds: rawBuilds }: { builds: Product[] }
                 colorHex={v.colorHex}
                 finish={v.finish}
                 label={`${v.colorName}, ${t(`finishes.${v.finish}`)}`}
-                selected={v.id === variant.id}
+                selected={customHex === null && v.id === variant.id}
                 size="lg"
-                onSelect={() => setVariantId(v.id)}
+                onSelect={() => {
+                  setCustomHex(null);
+                  setVariantId(v.id);
+                }}
               />
             ))}
           </div>
+
+          <ColorPicker
+            value={previewHex}
+            selected={customHex !== null}
+            onChange={setCustomHex}
+            className="mt-4"
+          />
 
           <Button
             variant="primary"

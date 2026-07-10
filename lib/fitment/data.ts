@@ -80,10 +80,6 @@ export const fitmentCatalog: MakeEntry[] = [
     make: "Yamaha",
     models: [{ model: "YZF-R1", yearStart: 2015, yearEnd: 2026 }],
   },
-  {
-    make: "Boston Whaler",
-    models: [{ model: "Outrage 230", yearStart: 2016, yearEnd: 2026 }],
-  },
 ];
 
 export function getMakes(): string[] {

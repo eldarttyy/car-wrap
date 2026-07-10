@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     template: "%s | Wrapline",
   },
   description:
-    "Precut vinyl wrap kits and automotive film for cars, trucks, SUVs, motorcycles, and boats. Laser-matched fitment, gloss to color-shift finishes.",
+    "Precut vinyl wrap kits and automotive film for cars, trucks, SUVs, and motorcycles. Laser-matched fitment, gloss to color-shift finishes.",
 };
 
 export default async function RootLayout({

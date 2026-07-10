@@ -3,7 +3,9 @@
 import Image from "next/image";
 import { CompareSlider } from "@/components/ui/compare-slider";
 import { ColorTintedImage } from "@/components/ui/color-tinted-image";
+import { RecoloredVehicleImage } from "@/components/ui/recolored-vehicle-image";
 import { Swatch } from "@/components/ui/swatch";
+import { getVehicleMask } from "@/lib/vehicle-photos";
 import { useLanguage } from "@/lib/i18n/language-context";
 import type { Product, ProductVariant } from "@/lib/commerce/types";
 
@@ -36,14 +38,24 @@ export function ProductGallery({
             </div>
           }
           after={
-            <ColorTintedImage
-              src={product.baseImage}
-              alt={`${product.title} in ${variant.colorName}`}
-              colorHex={variant.colorHex}
-              finish={variant.finish}
-              priority
-              className="h-full w-full"
-            />
+            getVehicleMask(product.baseImage) ? (
+              <RecoloredVehicleImage
+                src={product.baseImage}
+                maskSrc={getVehicleMask(product.baseImage)!}
+                colorHex={variant.colorHex}
+                alt={`${product.title} in ${variant.colorName}`}
+                className="h-full w-full"
+              />
+            ) : (
+              <ColorTintedImage
+                src={product.baseImage}
+                alt={`${product.title} in ${variant.colorName}`}
+                colorHex={variant.colorHex}
+                finish={variant.finish}
+                priority
+                className="h-full w-full"
+              />
+            )
           }
         />
       ) : (

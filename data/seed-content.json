@@ -2,8 +2,8 @@
   "hero": {
     "eyebrow": "Precut. Laser-matched. Made to move.",
     "headline": "Wrap it your way.",
-    "subheadline": "Precision-cut vinyl wraps and automotive film for cars, trucks, SUVs, motorcycles, and boats — installed in an afternoon, built to outlast the daily grind.",
-    "primaryCta": { "label": "Shop wraps", "href": "#catalog" },
+    "subheadline": "Precision-cut vinyl wraps and automotive film for cars, trucks, SUVs, and motorcycles — installed in an afternoon, built to outlast the daily grind.",
+    "primaryCta": { "label": "Shop wraps", "href": "/shop-wraps" },
     "secondaryCta": { "label": "Find your fit", "href": "#configurator" },
     "image": "/images/vehicles/car.jpg"
   },
@@ -12,9 +12,7 @@
     { "id": "truck", "label": "Trucks", "category": "truck", "image": "/images/vehicles/truck.jpg" },
     { "id": "suv-van", "label": "SUVs & Vans", "category": "suv-van", "image": "/images/vehicles/suv.jpg" },
     { "id": "motorcycle", "label": "Motorcycles", "category": "motorcycle", "image": "/images/vehicles/motorcycle.jpg" },
-    { "id": "boat", "label": "Boats", "category": "boat", "image": "/images/vehicles/boat.jpg" },
-    { "id": "tint", "label": "Tint", "category": "tint", "image": "/images/vehicles/tint.jpg" },
-    { "id": "tools", "label": "Tools", "category": "tools", "image": "/images/vehicles/tools.jpg" }
+    { "id": "tint", "label": "Tint", "category": "tint", "image": "/images/vehicles/tint.jpg" }
   ],
   "banner": {
     "headline": "Free precut templates for 400+ makes and models.",
@@ -26,7 +24,6 @@
     { "id": "t2", "name": "Priya K.", "vehicle": "Tesla Model 3", "rating": 5, "quote": "Satin black wrap looks better than factory paint. Install took one weekend.", "image": "/images/vehicles/car.jpg" },
     { "id": "t3", "name": "Jonah R.", "vehicle": "Jeep Wrangler", "rating": 4, "quote": "Matte finish held up great through a full off-road season.", "image": "/images/vehicles/suv.jpg" },
     { "id": "t4", "name": "Elena V.", "vehicle": "Chevrolet Camaro", "rating": 5, "quote": "Color-shift wrap gets stopped at every gas station. Worth it.", "image": "/images/vehicles/car.jpg" },
-    { "id": "t5", "name": "Sam T.", "vehicle": "Harley-Davidson Street Glide", "rating": 5, "quote": "Chrome finish is a showstopper, wrapped the tank in an hour.", "image": "/images/vehicles/motorcycle.jpg" },
-    { "id": "t6", "name": "Dana W.", "vehicle": "Boston Whaler Outrage 230", "rating": 4, "quote": "Marine-grade film handled saltwater exposure with no lifting.", "image": "/images/vehicles/boat.jpg" }
+    { "id": "t5", "name": "Sam T.", "vehicle": "Harley-Davidson Street Glide", "rating": 5, "quote": "Chrome finish is a showstopper, wrapped the tank in an hour.", "image": "/images/vehicles/motorcycle.jpg" }
   ]
 }

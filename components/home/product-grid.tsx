@@ -38,9 +38,7 @@ export function ProductGrid() {
     { value: "truck", label: t("productGrid.categories.truck") },
     { value: "suv-van", label: t("productGrid.categories.suv-van") },
     { value: "motorcycle", label: t("productGrid.categories.motorcycle") },
-    { value: "boat", label: t("productGrid.categories.boat") },
     { value: "tint", label: t("productGrid.categories.tint") },
-    { value: "tools", label: t("productGrid.categories.tools") },
   ];
   const searchParams = useSearchParams();
   const [category, setCategory] = useState("all");

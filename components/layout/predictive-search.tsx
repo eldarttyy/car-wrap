@@ -57,6 +57,14 @@ export function PredictiveSearch({ className }: { className?: string } = {}) {
     router.push(`/?q=${encodeURIComponent(slug)}#catalog`);
   };
 
+  const goToResults = () => {
+    const q = query.trim();
+    if (!q) return;
+    setOpen(false);
+    setQuery("");
+    router.push(`/search?q=${encodeURIComponent(q)}`);
+  };
+
   const onKeyDown = (e: React.KeyboardEvent) => {
     if (e.key === "Escape") {
       setOpen(false);
@@ -70,8 +78,12 @@ export function PredictiveSearch({ className }: { className?: string } = {}) {
       e.preventDefault();
       setActiveIndex((i) => Math.max(0, i - 1));
     }
-    if (e.key === "Enter" && activeIndex >= 0 && hits[activeIndex]) {
-      goToProduct(hits[activeIndex].product.slug);
+    if (e.key === "Enter") {
+      if (activeIndex >= 0 && hits[activeIndex]) {
+        goToProduct(hits[activeIndex].product.slug);
+      } else {
+        goToResults();
+      }
     }
   };
 
@@ -148,6 +160,16 @@ export function PredictiveSearch({ className }: { className?: string } = {}) {
                 </li>
               );
             })}
+            <li className="mt-1 border-t border-border pt-1">
+              <button
+                type="button"
+                onClick={goToResults}
+                className="flex w-full items-center gap-2 rounded-xl p-2.5 text-left text-sm text-foreground-muted transition-colors hover:bg-surface hover:text-foreground"
+              >
+                <Search className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <span className="truncate">{t("search.seeAllResults", { query: query.trim() })}</span>
+              </button>
+            </li>
           </motion.ul>
         )}
       </AnimatePresence>

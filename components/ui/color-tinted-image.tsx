@@ -1,20 +1,7 @@
 import Image from "next/image";
 import type { CSSProperties } from "react";
 import type { FinishKey } from "@/lib/commerce/types";
-
-/**
- * Real product photography has no alpha channel, so it can't mask itself —
- * every pixel is opaque and the tint would cover the whole frame. These
- * hand-traced silhouettes isolate just the vehicle body in each stock photo.
- */
-const VEHICLE_PHOTO_MASKS: Record<string, string> = {
-  "/images/vehicles/car.jpg": "/images/vehicles/car-mask.svg",
-  "/images/vehicles/suv.jpg": "/images/vehicles/suv-mask.svg",
-  "/images/vehicles/truck.jpg": "/images/vehicles/truck-mask.svg",
-  "/images/vehicles/motorcycle.jpg": "/images/vehicles/motorcycle-mask.svg",
-  "/images/vehicles/van.jpg": "/images/vehicles/van-mask.svg",
-  "/images/vehicles/boat.jpg": "/images/vehicles/boat-mask.svg",
-};
+import { VEHICLE_PHOTO_MASKS } from "@/lib/vehicle-photos";
 
 const FINISH_OVERLAY: Record<FinishKey, string> = {
   gloss: "linear-gradient(135deg, rgba(255,255,255,0.5) 0%, rgba(255,255,255,0) 40%, rgba(255,255,255,0.25) 70%)",

@@ -12,7 +12,7 @@ export default async function VerifyEmailPage({
 }: {
   searchParams: Promise<{ token?: string; pending?: string }>;
 }) {
-  const { token, pending } = await searchParams;
+  const { token } = await searchParams;
 
   let status: Status = "pending";
   if (token) {
@@ -23,8 +23,6 @@ export default async function VerifyEmailPage({
     } else {
       status = "invalid";
     }
-  } else if (!pending) {
-    status = "pending";
   }
 
   return <VerifyEmailStatus status={status} />;

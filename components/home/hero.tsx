@@ -96,7 +96,7 @@ export function Hero({ content: rawContent }: { content: HeroContent }) {
           className="mt-4 max-w-3xl font-display text-4xl uppercase leading-[0.95] tracking-wide sm:text-6xl md:text-7xl lg:text-8xl"
         >
           {words.map((word, i) => (
-            <span key={i} className="mr-3 inline-block overflow-hidden align-bottom sm:mr-4">
+            <span key={`word-${i}-${word}`} className="mr-3 inline-block overflow-hidden align-bottom sm:mr-4">
               <span data-word className="inline-block">
                 {word}
               </span>

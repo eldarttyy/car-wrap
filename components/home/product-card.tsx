@@ -50,7 +50,7 @@ export function ProductCard({
   const isGenericFallbackImage = Boolean(fitment?.make) && !product.vehicleType;
 
   useEffect(() => {
-    if (isGenericFallbackImage) {
+    if (isGenericFallbackImage && process.env.NODE_ENV !== "production") {
       console.warn(
         `[ProductCard] No vehicle-specific image for "${product.title}" under fitment ${fitment?.make} ${fitment?.model ?? ""} ${fitment?.year ?? ""}. Falling back to default product image.`,
       );
