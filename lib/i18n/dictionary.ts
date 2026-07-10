@@ -132,7 +132,7 @@ const en = {
     showAll: "Show all",
   },
   productGrid: {
-    heading: "Shop wraps",
+    heading: "Browse the catalog",
     kitsAvailable: "{kitWord} available",
     noMatches: "No wraps match those filters yet.",
     loadingMore: "Loading…",
