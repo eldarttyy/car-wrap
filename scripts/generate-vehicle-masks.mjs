@@ -58,8 +58,20 @@ const VEHICLES = {
       ],
     ],
     exclude: [
-      // rear taillight (red glass, not paint)
-      [[18, 222], [82, 222], [82, 288], [18, 288]],
+      // rear taillight (red glass, not paint) — tight box around just the
+      // lens; the previous box (18,222)-(82,288) was oversized and clipped
+      // real fender paint around it out of the mask, leaving a patch of
+      // unwrapped body color next to the light
+      [[46, 234], [70, 234], [70, 286], [46, 286]],
+      // sliver of storefront window (with a reflected red car in it) sitting
+      // between the coarse include boundary and the true roofline: the
+      // reflection passes the same red hue rule and bridges via the thin
+      // roof-rail highlight into the seed-connected body, so without this
+      // it gets swept in and wrapped along with the actual roof-rail strip
+      [
+        [660, 70], [710, 110], [760, 150], [810, 190], [860, 225], [880, 238],
+        [890, 268], [870, 250], [830, 214], [790, 182], [750, 155], [710, 136], [670, 122],
+      ],
     ],
     forceInclude: [
       // rocker panel/side skirt between the wheels: shadowed so deeply the

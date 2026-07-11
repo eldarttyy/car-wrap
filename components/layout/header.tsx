@@ -49,7 +49,7 @@ export function Header({ categories }: { categories: CategoryCardContent[] }) {
           </button>
 
           <Link href="/" className="shrink-0 font-display text-xl tracking-wide sm:text-2xl">
-            WRAPLINE
+            NO PAINT WRAPS
           </Link>
 
           <div className="hidden lg:ml-2 lg:block">

@@ -4,7 +4,7 @@ import { ShopWrapsView } from "@/components/shop-wraps/shop-wraps-view";
 export const metadata: Metadata = {
   title: "Shop Wraps",
   description:
-    "Browse curated vinyl wrap films from 3M, Avery Dennison, VViViD, and TeckWrap — compare prices, shortlist favorites, and buy from partner retailers.",
+    "Browse the vinyl wrap films we install — 3M, Avery Dennison, VViViD, and TeckWrap — shortlist your favorites and get a quote for professional installation.",
 };
 
 export default function ShopWrapsPage() {

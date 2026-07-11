@@ -74,7 +74,7 @@ export function TintCeramicView() {
           <p className="mx-auto mt-4 max-w-xl text-neutral-300">{t("tintCeramic.quote.subheading")}</p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
             <a
-              href="mailto:quotes@wrapline.example"
+              href="mailto:quotes@nopaintwraps.example"
               className={cn(buttonVariants({ variant: "primary", size: "lg" }), "w-full sm:w-auto")}
             >
               <Mail className="h-5 w-5" aria-hidden="true" />

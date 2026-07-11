@@ -10,6 +10,11 @@ import { CatalogLoadingFallback } from "@/components/home/catalog-loading-fallba
 import { cms } from "@/lib/cms/mock-provider";
 import { commerce } from "@/lib/commerce";
 
+// TODO: re-enable Shop by color section
+const SHOW_SHOP_BY_COLOR = false;
+// TODO: re-enable Shop by category section
+const SHOW_SHOP_BY_CATEGORY = false;
+
 export default async function HomePage() {
   const [content, featured, allProducts] = await Promise.all([
     cms.getSiteContent(),
@@ -67,14 +72,16 @@ export default async function HomePage() {
       />
       <Hero content={content.hero} />
       <VehicleConfigurator />
-      <ColorFinishExplorer builds={featured} />
-      <CategoryGrid categories={content.categoryCards} />
+      <ColorFinishExplorer />
+      {SHOW_SHOP_BY_CATEGORY && <CategoryGrid categories={content.categoryCards} />}
       <Suspense fallback={<CatalogLoadingFallback />}>
         <ProductGrid />
       </Suspense>
-      <Suspense fallback={null}>
-        <ShopByColorWall colors={colors} />
-      </Suspense>
+      {SHOW_SHOP_BY_COLOR && (
+        <Suspense fallback={null}>
+          <ShopByColorWall colors={colors} />
+        </Suspense>
+      )}
       <SocialProofCarousel testimonials={content.testimonials} />
     </>
   );

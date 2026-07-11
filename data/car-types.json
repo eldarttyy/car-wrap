@@ -1,0 +1,202 @@
+[
+  {
+    "id": "micro-smart-fortwo",
+    "carType": "Micro",
+    "brand": "Smart",
+    "model": "Fortwo",
+    "popularityNote": "Micro cars are rare in the US, but the Smart Fortwo is the most common.",
+    "bodyStyle": "car",
+    "basePrice": 1299,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "hatchback-honda-civic",
+    "carType": "Hatchback",
+    "brand": "Honda",
+    "model": "Civic Hatchback",
+    "popularityNote": "Perennial best-seller alongside the Toyota Corolla Hatchback.",
+    "bodyStyle": "car",
+    "basePrice": 1699,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "crossover-honda-toyota-crv-rav4",
+    "carType": "Crossover",
+    "brand": "Honda/Toyota",
+    "model": "CR-V / RAV4",
+    "popularityNote": "Top-selling non-pickup vehicle segments in America.",
+    "bodyStyle": "suv",
+    "basePrice": 1999,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "sedan-toyota-camry",
+    "carType": "Sedan",
+    "brand": "Toyota",
+    "model": "Camry",
+    "popularityNote": "The definitive, undisputed best-selling passenger sedan in the US.",
+    "bodyStyle": "car",
+    "basePrice": 1899,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "coupe-ford-mustang",
+    "carType": "Coupe",
+    "brand": "Ford",
+    "model": "Mustang",
+    "popularityNote": "The most common traditional 2-door coupe on US roads.",
+    "bodyStyle": "car",
+    "basePrice": 1999,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "coupe-suv-bmw-x6-x4",
+    "carType": "Coupe SUV",
+    "brand": "BMW",
+    "model": "X6 / X4",
+    "popularityNote": "BMW popularized this sloped-roof SUV segment with the X6.",
+    "bodyStyle": "suv",
+    "basePrice": 2299,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "suv-jeep-chevrolet-grand-cherokee-tahoe",
+    "carType": "SUV",
+    "brand": "Jeep/Chevrolet",
+    "model": "Grand Cherokee / Tahoe",
+    "popularityNote": "Classic, high-volume mid-to-full-size traditional SUVs.",
+    "bodyStyle": "suv",
+    "basePrice": 2199,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "off-roader-jeep-wrangler",
+    "carType": "Off-Roader",
+    "brand": "Jeep",
+    "model": "Wrangler",
+    "popularityNote": "The quintessential US off-road vehicle with massive volume.",
+    "bodyStyle": "suv",
+    "basePrice": 2099,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "pick-up-ford-f150",
+    "carType": "Pick-Up",
+    "brand": "Ford",
+    "model": "F-150 (F-Series)",
+    "popularityNote": "The best-selling vehicle in America for over 4 decades.",
+    "bodyStyle": "truck",
+    "basePrice": 2399,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "mpv-chrysler-honda-pacifica-odyssey",
+    "carType": "MPV",
+    "brand": "Chrysler/Honda",
+    "model": "Pacifica / Odyssey",
+    "popularityNote": "Top choices for families who prefer minivans over SUVs.",
+    "bodyStyle": "van",
+    "basePrice": 2299,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "wagon-estate-subaru-outback",
+    "carType": "Wagon/Estate",
+    "brand": "Subaru",
+    "model": "Outback",
+    "popularityNote": "Traditional wagons are rare in the US, but the Outback dominates.",
+    "bodyStyle": "car",
+    "basePrice": 1999,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "van-ford-transit",
+    "carType": "Van",
+    "brand": "Ford",
+    "model": "Transit",
+    "popularityNote": "Volume leader for commercial and passenger vans.",
+    "bodyStyle": "van",
+    "basePrice": 2499,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "sport-chevrolet-corvette",
+    "carType": "Sport",
+    "brand": "Chevrolet",
+    "model": "Corvette",
+    "popularityNote": "America's sports car \u2014 highly common relative to European rivals.",
+    "bodyStyle": "car",
+    "basePrice": 2599,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "cabriolet-mazda-mx5-miata",
+    "carType": "Cabriolet",
+    "brand": "Mazda",
+    "model": "MX-5 Miata",
+    "popularityNote": "The most widely produced and popular convertible roadster in history.",
+    "bodyStyle": "car",
+    "basePrice": 1899,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "roadster-tesla-bmw-roadster-z4",
+    "carType": "Roadster",
+    "brand": "Tesla/BMW",
+    "model": "Roadster (Gen 1) / Z4",
+    "popularityNote": "True 2-seat open-top roadsters.",
+    "bodyStyle": "car",
+    "basePrice": 2199,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "shooting-brake-porsche-panamera-sport-turismo",
+    "carType": "Shooting Brake",
+    "brand": "Porsche",
+    "model": "Panamera Sport Turismo",
+    "popularityNote": "Very rare body style in the US.",
+    "bodyStyle": "car",
+    "basePrice": 2799,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "hyper-bugatti-chiron-tourbillon",
+    "carType": "Hyper",
+    "brand": "Bugatti",
+    "model": "Chiron / Tourbillon",
+    "popularityNote": "Extremely low production, but the most famous hypercar name.",
+    "bodyStyle": "car",
+    "basePrice": 3999,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "muscle-dodge-ford-challenger-mustang-gt",
+    "carType": "Muscle",
+    "brand": "Dodge/Ford",
+    "model": "Challenger / Mustang GT",
+    "popularityNote": "Iconic American muscle, heavily populated on US highways.",
+    "bodyStyle": "car",
+    "basePrice": 2099,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "limousine-lincoln-cadillac-town-car-xts",
+    "carType": "Limousine",
+    "brand": "Lincoln/Cadillac",
+    "model": "Town Car / XTS Limo",
+    "popularityNote": "Make up nearly all standard US limos.",
+    "bodyStyle": "car",
+    "basePrice": 3299,
+    "hasRealPhoto": false
+  },
+  {
+    "id": "open-wheel-dallara-indycar-chassis",
+    "carType": "Open Wheel",
+    "brand": "Dallara",
+    "model": "IndyCar Chassis",
+    "popularityNote": "Dallara supplies the open-wheel spec cars for the Indy 500.",
+    "bodyStyle": "car",
+    "basePrice": 3499,
+    "hasRealPhoto": false
+  }
+]

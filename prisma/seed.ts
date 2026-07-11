@@ -4,8 +4,8 @@ import seedProducts from "../data/seed-products.json" with { type: "json" };
 
 const prisma = new PrismaClient();
 
-const DEMO_EMAIL = "demo@wrapline.test";
-const DEMO_PASSWORD = "Wrapline123!";
+const DEMO_EMAIL = "demo@nopaintwraps.test";
+const DEMO_PASSWORD = "NoPaintWraps123!";
 
 type SeedProduct = (typeof seedProducts)[number];
 

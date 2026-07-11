@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Shield, Truck } from "lucide-react";
+import { Shield } from "lucide-react";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/lib/i18n/language-context";
@@ -40,6 +40,13 @@ export function Footer() {
 
   const sitemap = [
     {
+      heading: t("footer.services"),
+      links: [
+        { label: t("footer.getQuote"), href: "mailto:quotes@nopaintwraps.example" },
+        { label: t("footer.bookInstall"), href: "/tint-ceramic#quote" },
+      ],
+    },
+    {
       heading: t("footer.shop"),
       links: [
         { label: t("footer.cars"), href: "/?category=car#catalog" },
@@ -73,7 +80,7 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-[2fr_3fr]">
           <div>
-            <p className="font-display text-2xl tracking-wide">WRAPLINE</p>
+            <p className="font-display text-2xl tracking-wide">NO PAINT WRAPS</p>
             <p className="mt-3 max-w-sm text-sm text-foreground-muted">{t("footer.tagline")}</p>
             <form
               className="mt-5 flex max-w-sm flex-col gap-2 sm:flex-row"
@@ -104,15 +111,12 @@ export function Footer() {
 
             <div className="mt-6 flex items-center gap-5 text-sm text-foreground-muted">
               <span className="flex items-center gap-1.5">
-                <Truck className="h-4 w-4" /> {t("footer.freeShipping")}
-              </span>
-              <span className="flex items-center gap-1.5">
                 <Shield className="h-4 w-4" /> {t("footer.warranty")}
               </span>
             </div>
           </div>
 
-          <nav aria-label={t("footer.sitemap")} className="grid grid-cols-2 gap-6 sm:grid-cols-3">
+          <nav aria-label={t("footer.sitemap")} className="grid grid-cols-2 gap-6 sm:grid-cols-4">
             {sitemap.map((group) => (
               <div key={group.heading}>
                 <p className="text-sm font-semibold">{group.heading}</p>

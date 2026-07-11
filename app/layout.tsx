@@ -29,11 +29,11 @@ const anton = Anton({
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
   title: {
-    default: "Wrapline — Vehicle Vinyl Wraps & Automotive Film",
-    template: "%s | Wrapline",
+    default: "No PainT Wraps — Professional Vehicle Wrap Installation",
+    template: "%s | No PainT Wraps",
   },
   description:
-    "Precut vinyl wrap kits and automotive film for cars, trucks, SUVs, and motorcycles. Laser-matched fitment, gloss to color-shift finishes.",
+    "Professional vinyl wrap and automotive film installation for cars, trucks, SUVs, and motorcycles. Laser-matched precision, done by our installers.",
 };
 
 export default async function RootLayout({

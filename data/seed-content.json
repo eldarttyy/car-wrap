@@ -1,10 +1,10 @@
 {
   "hero": {
-    "eyebrow": "Precut. Laser-matched. Made to move.",
-    "headline": "Wrap it your way.",
-    "subheadline": "Precision-cut vinyl wraps and automotive film for cars, trucks, SUVs, and motorcycles — installed in an afternoon, built to outlast the daily grind.",
-    "primaryCta": { "label": "Shop wraps", "href": "/shop-wraps" },
-    "secondaryCta": { "label": "Find your fit", "href": "#configurator" },
+    "eyebrow": "Professional installation. Laser-matched precision.",
+    "headline": "Wrapped by the pros.",
+    "subheadline": "Vehicle wrap and film installation for cars, trucks, SUVs, and motorcycles — laser-matched precision fitment, installed by our certified team, built to outlast the daily grind.",
+    "primaryCta": { "label": "Get a quote", "href": "mailto:quotes@nopaintwraps.example" },
+    "secondaryCta": { "label": "Shop wraps", "href": "/shop-wraps" },
     "image": "/images/vehicles/car.jpg"
   },
   "categoryCards": [
@@ -20,10 +20,10 @@
     "cta": { "label": "Start configurator", "href": "#configurator" }
   },
   "testimonials": [
-    { "id": "t1", "name": "Marcus D.", "vehicle": "Ford F-150", "rating": 5, "quote": "Fit was dead-on out of the kit. Zero trimming around the mirrors.", "image": "/images/vehicles/truck.jpg" },
-    { "id": "t2", "name": "Priya K.", "vehicle": "Tesla Model 3", "rating": 5, "quote": "Satin black wrap looks better than factory paint. Install took one weekend.", "image": "/images/vehicles/car.jpg" },
-    { "id": "t3", "name": "Jonah R.", "vehicle": "Jeep Wrangler", "rating": 4, "quote": "Matte finish held up great through a full off-road season.", "image": "/images/vehicles/suv.jpg" },
-    { "id": "t4", "name": "Elena V.", "vehicle": "Chevrolet Camaro", "rating": 5, "quote": "Color-shift wrap gets stopped at every gas station. Worth it.", "image": "/images/vehicles/car.jpg" },
-    { "id": "t5", "name": "Sam T.", "vehicle": "Harley-Davidson Street Glide", "rating": 5, "quote": "Chrome finish is a showstopper, wrapped the tank in an hour.", "image": "/images/vehicles/motorcycle.jpg" }
+    { "id": "t1", "name": "Marcus D.", "vehicle": "Ford F-150", "rating": 5, "quote": "Their installer nailed the fit dead-on — zero trimming around the mirrors.", "image": "/images/vehicles/truck.jpg" },
+    { "id": "t2", "name": "Priya K.", "vehicle": "Tesla Model 3", "rating": 5, "quote": "The install crew made this satin black wrap look better than factory paint — done in one weekend.", "image": "/images/vehicles/car.jpg" },
+    { "id": "t3", "name": "Jonah R.", "vehicle": "Jeep Wrangler", "rating": 4, "quote": "Their team’s install held up great through a full off-road season — not a single edge lifted.", "image": "/images/vehicles/suv.jpg" },
+    { "id": "t4", "name": "Elena V.", "vehicle": "Chevrolet Camaro", "rating": 5, "quote": "Their installers laid this color-shift wrap without a single seam showing. Gets stopped at every gas station.", "image": "/images/vehicles/car.jpg" },
+    { "id": "t5", "name": "Sam T.", "vehicle": "Harley-Davidson Street Glide", "rating": 5, "quote": "Their installer wrapped the tank in an hour flat — chrome finish is a showstopper.", "image": "/images/vehicles/motorcycle.jpg" }
   ]
 }

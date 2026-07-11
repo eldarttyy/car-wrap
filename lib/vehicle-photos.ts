@@ -14,13 +14,15 @@ export interface VehiclePhoto {
   mask: string;
 }
 
-const BODY_STYLE_PHOTOS = {
+export const BODY_STYLE_PHOTOS = {
   car: { photo: "/images/vehicles/car.jpg", mask: "/images/vehicles/car-mask.png" },
   suv: { photo: "/images/vehicles/suv.jpg", mask: "/images/vehicles/suv-mask.png" },
   truck: { photo: "/images/vehicles/truck.jpg", mask: "/images/vehicles/truck-mask.png" },
   van: { photo: "/images/vehicles/van.jpg", mask: "/images/vehicles/van-mask.png" },
   motorcycle: { photo: "/images/vehicles/motorcycle.jpg", mask: "/images/vehicles/motorcycle-mask.png" },
 } as const satisfies Record<string, VehiclePhoto>;
+
+export type BodyStyleKey = keyof typeof BODY_STYLE_PHOTOS;
 
 /** Photo → body-panel mask, for callers that start from a product baseImage. */
 export const VEHICLE_PHOTO_MASKS: Record<string, string> = Object.fromEntries(
@@ -31,9 +33,7 @@ export function getVehicleMask(photoSrc: string): string | undefined {
   return VEHICLE_PHOTO_MASKS[photoSrc];
 }
 
-type BodyStyle = keyof typeof BODY_STYLE_PHOTOS;
-
-const MODEL_BODY_STYLE: Record<string, BodyStyle> = {
+const MODEL_BODY_STYLE: Record<string, BodyStyleKey> = {
   "Tesla|Model 3": "car",
   "Tesla|Model Y": "suv",
   "Ford|F-150": "truck",
