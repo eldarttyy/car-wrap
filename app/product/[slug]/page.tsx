@@ -66,7 +66,6 @@ export default async function ProductPage({
                   "@type": "ListItem",
                   position: 2,
                   name: categoryCard.label,
-                  item: `/?category=${product.category}#catalog`,
                 },
               ]
             : []),

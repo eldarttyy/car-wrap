@@ -5,7 +5,6 @@ import { Providers } from "@/components/providers/providers";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { SkipToContent } from "@/components/layout/skip-to-content";
-import { cms } from "@/lib/cms/mock-provider";
 import { auth } from "@/auth";
 import { getCartWithItems, mapCartItemsToLines } from "@/lib/cart/queries";
 import type { CartLine } from "@/lib/cart/cart-context";
@@ -41,7 +40,7 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const [content, session] = await Promise.all([cms.getSiteContent(), auth()]);
+  const session = await auth();
 
   let initialCartLines: CartLine[] = [];
   if (session?.user) {
@@ -58,7 +57,7 @@ export default async function RootLayout({
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <Providers session={session} initialCartLines={initialCartLines}>
           <SkipToContent />
-          <Header categories={content.categoryCards} />
+          <Header />
           <main id="main-content" className="flex-1">
             {children}
           </main>

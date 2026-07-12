@@ -3,9 +3,7 @@
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import { useMemo, useState } from "react";
-import { useRouter } from "next/navigation";
 import { Check, ChevronLeft } from "lucide-react";
-import { LinkButton } from "@/components/ui/link-button";
 import { CompareSlider } from "@/components/ui/compare-slider";
 import { RecoloredVehicleImage } from "@/components/ui/recolored-vehicle-image";
 import { ColorPicker } from "@/components/ui/color-picker";
@@ -26,7 +24,6 @@ export function VehicleConfigurator() {
   const [year, setYear] = useState<number | null>(null);
   // Lives independently of make/model/year so switching vehicles never resets it.
   const [colorHex, setColorHex] = useState(STUDIO_COLOR_PALETTE[0].hex);
-  const router = useRouter();
 
   const makes = useMemo(() => getMakes(), []);
   const models = useMemo(() => (make ? getModels(make) : []), [make]);
@@ -37,17 +34,7 @@ export function VehicleConfigurator() {
     setStep(next);
   };
 
-  const reset = () => {
-    setMake(null);
-    setModel(null);
-    setYear(null);
-    goTo(0);
-  };
-
-  const complete = Boolean(make && model && year);
   const vehicleLabel = year ? `${year} ${make} ${model}` : `${make} ${model}`;
-  const matchesTemplate = t("configurator.showingMatches", { vehicle: "@@VEHICLE@@" });
-  const [matchesPrefix, matchesSuffix] = matchesTemplate.split("@@VEHICLE@@");
 
   return (
     <section
@@ -176,10 +163,7 @@ export function VehicleConfigurator() {
                     <button
                       key={y}
                       type="button"
-                      onClick={() => {
-                        setYear(y);
-                        router.push(`/?make=${encodeURIComponent(make!)}&model=${encodeURIComponent(model!)}&year=${y}#catalog`);
-                      }}
+                      onClick={() => setYear(y)}
                       className={cn(
                         "rounded-full border px-4 py-2.5 text-sm font-medium hover:border-accent-500 hover:text-accent-500",
                         year === y ? "border-accent-500 text-accent-500" : "border-border",
@@ -248,27 +232,6 @@ export function VehicleConfigurator() {
           </div>
         )}
 
-        {complete && (
-          <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-5">
-            <p className="text-sm">
-              {matchesPrefix}
-              <span className="font-medium">{vehicleLabel}</span>
-              {matchesSuffix}
-            </p>
-            <div className="flex gap-2">
-              <button type="button" onClick={reset} className="text-sm text-foreground-muted hover:text-foreground">
-                {t("configurator.reset")}
-              </button>
-              <LinkButton
-                href={`/?make=${encodeURIComponent(make!)}&model=${encodeURIComponent(model!)}&year=${year}#catalog`}
-                variant="primary"
-                size="sm"
-              >
-                {t("configurator.viewMatches")}
-              </LinkButton>
-            </div>
-          </div>
-        )}
       </div>
     </section>
   );

@@ -118,7 +118,7 @@ export function PredictiveSearch({ className }: { className?: string } = {}) {
 
   const goToProduct = (slug: string) => {
     close();
-    router.push(`/?q=${encodeURIComponent(slug)}#catalog`);
+    router.push(`/product/${encodeURIComponent(slug)}`);
   };
 
   const goToResults = () => {

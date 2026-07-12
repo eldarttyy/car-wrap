@@ -3,10 +3,8 @@ import { Hero } from "@/components/home/hero";
 import { VehicleConfigurator } from "@/components/home/vehicle-configurator";
 import { ColorFinishExplorer } from "@/components/home/color-finish-explorer";
 import { CategoryGrid } from "@/components/home/category-grid";
-import { ProductGrid } from "@/components/home/product-grid";
 import { ShopByColorWall, type ColorSwatchEntry } from "@/components/home/shop-by-color-wall";
 import { SocialProofCarousel } from "@/components/home/social-proof-carousel";
-import { CatalogLoadingFallback } from "@/components/home/catalog-loading-fallback";
 import { cms } from "@/lib/cms/mock-provider";
 import { commerce } from "@/lib/commerce";
 
@@ -74,9 +72,6 @@ export default async function HomePage() {
       <VehicleConfigurator />
       <ColorFinishExplorer />
       {SHOW_SHOP_BY_CATEGORY && <CategoryGrid categories={content.categoryCards} />}
-      <Suspense fallback={<CatalogLoadingFallback />}>
-        <ProductGrid />
-      </Suspense>
       {SHOW_SHOP_BY_COLOR && (
         <Suspense fallback={null}>
           <ShopByColorWall colors={colors} />

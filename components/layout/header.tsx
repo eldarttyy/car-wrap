@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { Menu, ShoppingBag, User } from "lucide-react";
 import { useEffect, useState } from "react";
-import { MegaMenu } from "./mega-menu";
 import { MobileNav } from "./mobile-nav";
 import { PredictiveSearch } from "./predictive-search";
 import { ThemeToggle } from "./theme-toggle";
@@ -12,10 +11,9 @@ import { CartDrawer } from "./cart-drawer";
 import { useCart } from "@/lib/cart/cart-context";
 import { useLanguage } from "@/lib/i18n/language-context";
 import { pluralize } from "@/lib/i18n/plural";
-import type { CategoryCardContent } from "@/lib/cms/types";
 import { cn } from "@/lib/utils";
 
-export function Header({ categories }: { categories: CategoryCardContent[] }) {
+export function Header() {
   const { itemCount, openCart } = useCart();
   const { language, t } = useLanguage();
   const [scrolled, setScrolled] = useState(false);
@@ -53,7 +51,6 @@ export function Header({ categories }: { categories: CategoryCardContent[] }) {
           </Link>
 
           <div className="hidden items-center lg:ml-2 lg:flex">
-            <MegaMenu categories={categories} />
             <Link
               href="/quote"
               className="rounded-full px-3.5 py-2 text-sm font-medium text-foreground-muted transition-colors hover:bg-surface hover:text-foreground"
@@ -103,7 +100,7 @@ export function Header({ categories }: { categories: CategoryCardContent[] }) {
         </div>
       </header>
 
-      <MobileNav open={mobileNavOpen} onClose={() => setMobileNavOpen(false)} categories={categories} />
+      <MobileNav open={mobileNavOpen} onClose={() => setMobileNavOpen(false)} />
       <CartDrawer />
     </>
   );

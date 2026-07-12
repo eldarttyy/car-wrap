@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { ChevronDown } from "lucide-react";
 import { ColorTintedImage } from "@/components/ui/color-tinted-image";
 import { LinkButton } from "@/components/ui/link-button";
 import { prefersReducedMotion } from "@/lib/motion/reduced-motion";
@@ -126,14 +125,6 @@ export function Hero({ content: rawContent }: { content: HeroContent }) {
           </LinkButton>
         </div>
       </div>
-
-      <a
-        href="#catalog"
-        aria-label={t("hero.scrollToCatalog")}
-        className="absolute bottom-6 left-1/2 flex h-11 w-11 -translate-x-1/2 animate-bounce items-center justify-center rounded-full border border-white/20 text-white/80 hover:text-white sm:bottom-8"
-      >
-        <ChevronDown className="h-5 w-5" />
-      </a>
     </section>
   );
 }

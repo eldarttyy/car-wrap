@@ -21,9 +21,7 @@ export function LocalizedBreadcrumbs({
     <Breadcrumbs
       items={[
         { label: t("common.home"), href: "/" },
-        ...(localizedCategory
-          ? [{ label: localizedCategory.label, href: `/?category=${product.category}#catalog` }]
-          : []),
+        ...(localizedCategory ? [{ label: localizedCategory.label }] : []),
         { label: localizedProduct.title },
       ]}
     />

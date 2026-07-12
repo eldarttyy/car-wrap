@@ -2,7 +2,6 @@
 
 import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
-import Link from "next/link";
 import { useState } from "react";
 import { FilterPills, type PillOption } from "@/components/ui/filter-pills";
 import { useLanguage } from "@/lib/i18n/language-context";
@@ -40,10 +39,7 @@ export function CategoryGrid({ categories: rawCategories }: { categories: Catego
               exit={{ opacity: 0, scale: 0.94 }}
               transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
             >
-              <Link
-                href={`/?category=${category.category}#catalog`}
-                className="group relative block aspect-square overflow-hidden rounded-2xl bg-surface"
-              >
+              <div className="group relative block aspect-square overflow-hidden rounded-2xl bg-surface">
                 <span className="absolute inset-0">
                   <Image
                     src={category.image}
@@ -56,7 +52,7 @@ export function CategoryGrid({ categories: rawCategories }: { categories: Catego
                 <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-4">
                   <span className="font-display text-lg tracking-wide text-white">{category.label}</span>
                 </span>
-              </Link>
+              </div>
             </motion.div>
           ))}
         </AnimatePresence>
