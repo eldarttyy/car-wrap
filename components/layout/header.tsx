@@ -52,8 +52,14 @@ export function Header({ categories }: { categories: CategoryCardContent[] }) {
             NO PAINT WRAPS
           </Link>
 
-          <div className="hidden lg:ml-2 lg:block">
+          <div className="hidden items-center lg:ml-2 lg:flex">
             <MegaMenu categories={categories} />
+            <Link
+              href="/quote"
+              className="rounded-full px-3.5 py-2 text-sm font-medium text-foreground-muted transition-colors hover:bg-surface hover:text-foreground"
+            >
+              {t("header.quote")}
+            </Link>
           </div>
 
           <div className="ml-auto hidden flex-1 justify-end sm:flex">

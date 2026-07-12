@@ -1,0 +1,3649 @@
+{
+  "source": "seed",
+  "generatedAt": "2026-07-11",
+  "count": 398,
+  "vehicles": [
+    {
+      "id": "acura-ilx",
+      "make": "Acura",
+      "model": "ILX",
+      "yearStart": 2013,
+      "yearEnd": 2022,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "acura-integra",
+      "make": "Acura",
+      "model": "Integra",
+      "yearStart": 2023,
+      "yearEnd": 2026,
+      "type": "Hatchback",
+      "popularity": 1
+    },
+    {
+      "id": "acura-mdx",
+      "make": "Acura",
+      "model": "MDX",
+      "yearStart": 2001,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "acura-nsx",
+      "make": "Acura",
+      "model": "NSX",
+      "yearStart": 2017,
+      "yearEnd": 2022,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "acura-rdx",
+      "make": "Acura",
+      "model": "RDX",
+      "yearStart": 2007,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "acura-tlx",
+      "make": "Acura",
+      "model": "TLX",
+      "yearStart": 2015,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "alfa-romeo-4c",
+      "make": "Alfa Romeo",
+      "model": "4C",
+      "yearStart": 2015,
+      "yearEnd": 2020,
+      "type": "Sport",
+      "popularity": 0
+    },
+    {
+      "id": "alfa-romeo-giulia",
+      "make": "Alfa Romeo",
+      "model": "Giulia",
+      "yearStart": 2017,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "alfa-romeo-stelvio",
+      "make": "Alfa Romeo",
+      "model": "Stelvio",
+      "yearStart": 2018,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "aston-martin-db11",
+      "make": "Aston Martin",
+      "model": "DB11",
+      "yearStart": 2017,
+      "yearEnd": 2023,
+      "type": "Sport",
+      "popularity": 0
+    },
+    {
+      "id": "aston-martin-db12",
+      "make": "Aston Martin",
+      "model": "DB12",
+      "yearStart": 2024,
+      "yearEnd": 2026,
+      "type": "Sport",
+      "popularity": 0
+    },
+    {
+      "id": "aston-martin-dbx",
+      "make": "Aston Martin",
+      "model": "DBX",
+      "yearStart": 2021,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "aston-martin-vantage",
+      "make": "Aston Martin",
+      "model": "Vantage",
+      "yearStart": 2006,
+      "yearEnd": 2026,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "audi-a3",
+      "make": "Audi",
+      "model": "A3",
+      "yearStart": 2006,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "audi-a4",
+      "make": "Audi",
+      "model": "A4",
+      "yearStart": 1996,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "audi-a5",
+      "make": "Audi",
+      "model": "A5",
+      "yearStart": 2008,
+      "yearEnd": 2026,
+      "type": "Coupe",
+      "popularity": 1
+    },
+    {
+      "id": "audi-a6",
+      "make": "Audi",
+      "model": "A6",
+      "yearStart": 1995,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "audi-a7",
+      "make": "Audi",
+      "model": "A7",
+      "yearStart": 2012,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "audi-a8",
+      "make": "Audi",
+      "model": "A8",
+      "yearStart": 1997,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "audi-e-tron-gt",
+      "make": "Audi",
+      "model": "e-tron GT",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "audi-q3",
+      "make": "Audi",
+      "model": "Q3",
+      "yearStart": 2015,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "audi-q5",
+      "make": "Audi",
+      "model": "Q5",
+      "yearStart": 2009,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "audi-q7",
+      "make": "Audi",
+      "model": "Q7",
+      "yearStart": 2007,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "audi-q8",
+      "make": "Audi",
+      "model": "Q8",
+      "yearStart": 2019,
+      "yearEnd": 2026,
+      "type": "Coupe SUV",
+      "popularity": 0
+    },
+    {
+      "id": "audi-r8",
+      "make": "Audi",
+      "model": "R8",
+      "yearStart": 2008,
+      "yearEnd": 2023,
+      "type": "Sport",
+      "popularity": 2
+    },
+    {
+      "id": "audi-rs-6-avant",
+      "make": "Audi",
+      "model": "RS 6 Avant",
+      "yearStart": 2021,
+      "yearEnd": 2026,
+      "type": "Wagon/Estate",
+      "popularity": 1,
+      "aliases": [
+        "RS6"
+      ]
+    },
+    {
+      "id": "audi-rs-7",
+      "make": "Audi",
+      "model": "RS 7",
+      "yearStart": 2014,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1,
+      "aliases": [
+        "RS7"
+      ]
+    },
+    {
+      "id": "audi-s4",
+      "make": "Audi",
+      "model": "S4",
+      "yearStart": 2000,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "audi-tt",
+      "make": "Audi",
+      "model": "TT",
+      "yearStart": 2000,
+      "yearEnd": 2023,
+      "type": "Sport",
+      "popularity": 0
+    },
+    {
+      "id": "bentley-bentayga",
+      "make": "Bentley",
+      "model": "Bentayga",
+      "yearStart": 2016,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "bentley-continental-gt",
+      "make": "Bentley",
+      "model": "Continental GT",
+      "yearStart": 2004,
+      "yearEnd": 2026,
+      "type": "Coupe",
+      "popularity": 1
+    },
+    {
+      "id": "bentley-flying-spur",
+      "make": "Bentley",
+      "model": "Flying Spur",
+      "yearStart": 2006,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "bmw-2-series",
+      "make": "BMW",
+      "model": "2 Series",
+      "yearStart": 2014,
+      "yearEnd": 2026,
+      "type": "Coupe",
+      "popularity": 1
+    },
+    {
+      "id": "bmw-3-series",
+      "make": "BMW",
+      "model": "3 Series",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 2
+    },
+    {
+      "id": "bmw-4-series",
+      "make": "BMW",
+      "model": "4 Series",
+      "yearStart": 2014,
+      "yearEnd": 2026,
+      "type": "Coupe",
+      "popularity": 1
+    },
+    {
+      "id": "bmw-5-series",
+      "make": "BMW",
+      "model": "5 Series",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "bmw-7-series",
+      "make": "BMW",
+      "model": "7 Series",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "bmw-8-series",
+      "make": "BMW",
+      "model": "8 Series",
+      "yearStart": 2019,
+      "yearEnd": 2026,
+      "type": "Coupe",
+      "popularity": 0
+    },
+    {
+      "id": "bmw-i4",
+      "make": "BMW",
+      "model": "i4",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "bmw-i8",
+      "make": "BMW",
+      "model": "i8",
+      "yearStart": 2014,
+      "yearEnd": 2020,
+      "type": "Sport",
+      "popularity": 0
+    },
+    {
+      "id": "bmw-ix",
+      "make": "BMW",
+      "model": "iX",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "bmw-m2",
+      "make": "BMW",
+      "model": "M2",
+      "yearStart": 2016,
+      "yearEnd": 2026,
+      "type": "Coupe",
+      "popularity": 2
+    },
+    {
+      "id": "bmw-m3",
+      "make": "BMW",
+      "model": "M3",
+      "yearStart": 1995,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 2
+    },
+    {
+      "id": "bmw-m4",
+      "make": "BMW",
+      "model": "M4",
+      "yearStart": 2015,
+      "yearEnd": 2026,
+      "type": "Coupe",
+      "popularity": 2
+    },
+    {
+      "id": "bmw-m5",
+      "make": "BMW",
+      "model": "M5",
+      "yearStart": 2000,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 2
+    },
+    {
+      "id": "bmw-x1",
+      "make": "BMW",
+      "model": "X1",
+      "yearStart": 2013,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "bmw-x3",
+      "make": "BMW",
+      "model": "X3",
+      "yearStart": 2004,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "bmw-x4",
+      "make": "BMW",
+      "model": "X4",
+      "yearStart": 2015,
+      "yearEnd": 2026,
+      "type": "Coupe SUV",
+      "popularity": 0
+    },
+    {
+      "id": "bmw-x5",
+      "make": "BMW",
+      "model": "X5",
+      "yearStart": 2000,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2
+    },
+    {
+      "id": "bmw-x6",
+      "make": "BMW",
+      "model": "X6",
+      "yearStart": 2008,
+      "yearEnd": 2026,
+      "type": "Coupe SUV",
+      "popularity": 1
+    },
+    {
+      "id": "bmw-x7",
+      "make": "BMW",
+      "model": "X7",
+      "yearStart": 2019,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "bmw-z4",
+      "make": "BMW",
+      "model": "Z4",
+      "yearStart": 2003,
+      "yearEnd": 2026,
+      "type": "Roadster",
+      "popularity": 1
+    },
+    {
+      "id": "bugatti-chiron",
+      "make": "Bugatti",
+      "model": "Chiron",
+      "yearStart": 2017,
+      "yearEnd": 2024,
+      "type": "Hyper",
+      "popularity": 1
+    },
+    {
+      "id": "bugatti-veyron",
+      "make": "Bugatti",
+      "model": "Veyron",
+      "yearStart": 2006,
+      "yearEnd": 2015,
+      "type": "Hyper",
+      "popularity": 0
+    },
+    {
+      "id": "buick-enclave",
+      "make": "Buick",
+      "model": "Enclave",
+      "yearStart": 2008,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "buick-encore",
+      "make": "Buick",
+      "model": "Encore",
+      "yearStart": 2013,
+      "yearEnd": 2022,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "buick-envision",
+      "make": "Buick",
+      "model": "Envision",
+      "yearStart": 2016,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "cadillac-ats",
+      "make": "Cadillac",
+      "model": "ATS",
+      "yearStart": 2013,
+      "yearEnd": 2019,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "cadillac-ct4",
+      "make": "Cadillac",
+      "model": "CT4",
+      "yearStart": 2020,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "cadillac-ct5",
+      "make": "Cadillac",
+      "model": "CT5",
+      "yearStart": 2020,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "cadillac-cts",
+      "make": "Cadillac",
+      "model": "CTS",
+      "yearStart": 2003,
+      "yearEnd": 2019,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "cadillac-escalade",
+      "make": "Cadillac",
+      "model": "Escalade",
+      "yearStart": 1999,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2
+    },
+    {
+      "id": "cadillac-lyriq",
+      "make": "Cadillac",
+      "model": "Lyriq",
+      "yearStart": 2023,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "cadillac-xt4",
+      "make": "Cadillac",
+      "model": "XT4",
+      "yearStart": 2019,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "cadillac-xt5",
+      "make": "Cadillac",
+      "model": "XT5",
+      "yearStart": 2017,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "cadillac-xt6",
+      "make": "Cadillac",
+      "model": "XT6",
+      "yearStart": 2020,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "chevrolet-blazer",
+      "make": "Chevrolet",
+      "model": "Blazer",
+      "yearStart": 2019,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "chevrolet-bolt-ev",
+      "make": "Chevrolet",
+      "model": "Bolt EV",
+      "yearStart": 2017,
+      "yearEnd": 2023,
+      "type": "Hatchback",
+      "popularity": 0
+    },
+    {
+      "id": "chevrolet-camaro",
+      "make": "Chevrolet",
+      "model": "Camaro",
+      "yearStart": 1990,
+      "yearEnd": 2024,
+      "type": "Muscle",
+      "popularity": 2
+    },
+    {
+      "id": "chevrolet-colorado",
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "yearStart": 2004,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 1
+    },
+    {
+      "id": "chevrolet-corvette",
+      "make": "Chevrolet",
+      "model": "Corvette",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Sport",
+      "popularity": 2,
+      "aliases": [
+        "Vette"
+      ]
+    },
+    {
+      "id": "chevrolet-cruze",
+      "make": "Chevrolet",
+      "model": "Cruze",
+      "yearStart": 2011,
+      "yearEnd": 2019,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "chevrolet-equinox",
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "yearStart": 2005,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 2
+    },
+    {
+      "id": "chevrolet-express",
+      "make": "Chevrolet",
+      "model": "Express",
+      "yearStart": 1996,
+      "yearEnd": 2026,
+      "type": "Van",
+      "popularity": 0
+    },
+    {
+      "id": "chevrolet-impala",
+      "make": "Chevrolet",
+      "model": "Impala",
+      "yearStart": 1994,
+      "yearEnd": 2020,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "chevrolet-malibu",
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "yearStart": 1997,
+      "yearEnd": 2025,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "chevrolet-silverado-1500",
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "yearStart": 1999,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 3,
+      "aliases": [
+        "Silverado"
+      ]
+    },
+    {
+      "id": "chevrolet-silverado-2500hd",
+      "make": "Chevrolet",
+      "model": "Silverado 2500HD",
+      "yearStart": 2001,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 1
+    },
+    {
+      "id": "chevrolet-spark",
+      "make": "Chevrolet",
+      "model": "Spark",
+      "yearStart": 2013,
+      "yearEnd": 2022,
+      "type": "Micro",
+      "popularity": 0
+    },
+    {
+      "id": "chevrolet-suburban",
+      "make": "Chevrolet",
+      "model": "Suburban",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "chevrolet-tahoe",
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "yearStart": 1995,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2
+    },
+    {
+      "id": "chevrolet-trailblazer",
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "yearStart": 2021,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "chevrolet-traverse",
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "yearStart": 2009,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "chevrolet-trax",
+      "make": "Chevrolet",
+      "model": "Trax",
+      "yearStart": 2015,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "chrysler-300",
+      "make": "Chrysler",
+      "model": "300",
+      "yearStart": 2005,
+      "yearEnd": 2023,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "chrysler-pacifica",
+      "make": "Chrysler",
+      "model": "Pacifica",
+      "yearStart": 2017,
+      "yearEnd": 2026,
+      "type": "MPV",
+      "popularity": 2
+    },
+    {
+      "id": "chrysler-town-country",
+      "make": "Chrysler",
+      "model": "Town & Country",
+      "yearStart": 1990,
+      "yearEnd": 2016,
+      "type": "MPV",
+      "popularity": 0
+    },
+    {
+      "id": "chrysler-voyager",
+      "make": "Chrysler",
+      "model": "Voyager",
+      "yearStart": 2020,
+      "yearEnd": 2023,
+      "type": "MPV",
+      "popularity": 0
+    },
+    {
+      "id": "dodge-challenger",
+      "make": "Dodge",
+      "model": "Challenger",
+      "yearStart": 2008,
+      "yearEnd": 2023,
+      "type": "Muscle",
+      "popularity": 2
+    },
+    {
+      "id": "dodge-charger",
+      "make": "Dodge",
+      "model": "Charger",
+      "yearStart": 2006,
+      "yearEnd": 2026,
+      "type": "Muscle",
+      "popularity": 2
+    },
+    {
+      "id": "dodge-durango",
+      "make": "Dodge",
+      "model": "Durango",
+      "yearStart": 1998,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "dodge-grand-caravan",
+      "make": "Dodge",
+      "model": "Grand Caravan",
+      "yearStart": 1990,
+      "yearEnd": 2020,
+      "type": "MPV",
+      "popularity": 1
+    },
+    {
+      "id": "dodge-hornet",
+      "make": "Dodge",
+      "model": "Hornet",
+      "yearStart": 2023,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "dodge-viper",
+      "make": "Dodge",
+      "model": "Viper",
+      "yearStart": 1992,
+      "yearEnd": 2017,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "ferrari-296-gtb",
+      "make": "Ferrari",
+      "model": "296 GTB",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "ferrari-488-gtb",
+      "make": "Ferrari",
+      "model": "488 GTB",
+      "yearStart": 2016,
+      "yearEnd": 2019,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "ferrari-f8-tributo",
+      "make": "Ferrari",
+      "model": "F8 Tributo",
+      "yearStart": 2020,
+      "yearEnd": 2023,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "ferrari-purosangue",
+      "make": "Ferrari",
+      "model": "Purosangue",
+      "yearStart": 2023,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "ferrari-roma",
+      "make": "Ferrari",
+      "model": "Roma",
+      "yearStart": 2021,
+      "yearEnd": 2026,
+      "type": "Sport",
+      "popularity": 0
+    },
+    {
+      "id": "ferrari-sf90-stradale",
+      "make": "Ferrari",
+      "model": "SF90 Stradale",
+      "yearStart": 2021,
+      "yearEnd": 2026,
+      "type": "Hyper",
+      "popularity": 0
+    },
+    {
+      "id": "fiat-500",
+      "make": "Fiat",
+      "model": "500",
+      "yearStart": 2012,
+      "yearEnd": 2019,
+      "type": "Micro",
+      "popularity": 0
+    },
+    {
+      "id": "fiat-500x",
+      "make": "Fiat",
+      "model": "500X",
+      "yearStart": 2016,
+      "yearEnd": 2023,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "ford-bronco",
+      "make": "Ford",
+      "model": "Bronco",
+      "yearStart": 2021,
+      "yearEnd": 2026,
+      "type": "Off-Roader",
+      "popularity": 2
+    },
+    {
+      "id": "ford-bronco-sport",
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "yearStart": 2021,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "ford-e-series",
+      "make": "Ford",
+      "model": "E-Series",
+      "yearStart": 1990,
+      "yearEnd": 2014,
+      "type": "Van",
+      "popularity": 0,
+      "aliases": [
+        "Econoline"
+      ]
+    },
+    {
+      "id": "ford-ecosport",
+      "make": "Ford",
+      "model": "EcoSport",
+      "yearStart": 2018,
+      "yearEnd": 2022,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "ford-edge",
+      "make": "Ford",
+      "model": "Edge",
+      "yearStart": 2007,
+      "yearEnd": 2024,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "ford-escape",
+      "make": "Ford",
+      "model": "Escape",
+      "yearStart": 2001,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 2
+    },
+    {
+      "id": "ford-expedition",
+      "make": "Ford",
+      "model": "Expedition",
+      "yearStart": 1997,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "ford-explorer",
+      "make": "Ford",
+      "model": "Explorer",
+      "yearStart": 1991,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2
+    },
+    {
+      "id": "ford-f-150",
+      "make": "Ford",
+      "model": "F-150",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 3
+    },
+    {
+      "id": "ford-f-150-lightning",
+      "make": "Ford",
+      "model": "F-150 Lightning",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 2
+    },
+    {
+      "id": "ford-f-250-super-duty",
+      "make": "Ford",
+      "model": "F-250 Super Duty",
+      "yearStart": 1999,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 1,
+      "aliases": [
+        "F-250"
+      ]
+    },
+    {
+      "id": "ford-f-350-super-duty",
+      "make": "Ford",
+      "model": "F-350 Super Duty",
+      "yearStart": 1999,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 1,
+      "aliases": [
+        "F-350"
+      ]
+    },
+    {
+      "id": "ford-fiesta",
+      "make": "Ford",
+      "model": "Fiesta",
+      "yearStart": 2011,
+      "yearEnd": 2019,
+      "type": "Hatchback",
+      "popularity": 0
+    },
+    {
+      "id": "ford-focus",
+      "make": "Ford",
+      "model": "Focus",
+      "yearStart": 2000,
+      "yearEnd": 2018,
+      "type": "Hatchback",
+      "popularity": 1
+    },
+    {
+      "id": "ford-fusion",
+      "make": "Ford",
+      "model": "Fusion",
+      "yearStart": 2006,
+      "yearEnd": 2020,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "ford-gt",
+      "make": "Ford",
+      "model": "GT",
+      "yearStart": 2017,
+      "yearEnd": 2022,
+      "type": "Sport",
+      "popularity": 0
+    },
+    {
+      "id": "ford-maverick",
+      "make": "Ford",
+      "model": "Maverick",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 2
+    },
+    {
+      "id": "ford-mustang",
+      "make": "Ford",
+      "model": "Mustang",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Coupe",
+      "popularity": 3
+    },
+    {
+      "id": "ford-mustang-mach-e",
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "yearStart": 2021,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 2
+    },
+    {
+      "id": "ford-ranger",
+      "make": "Ford",
+      "model": "Ranger",
+      "yearStart": 2019,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 1
+    },
+    {
+      "id": "ford-taurus",
+      "make": "Ford",
+      "model": "Taurus",
+      "yearStart": 1990,
+      "yearEnd": 2019,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "ford-transit",
+      "make": "Ford",
+      "model": "Transit",
+      "yearStart": 2015,
+      "yearEnd": 2026,
+      "type": "Van",
+      "popularity": 2
+    },
+    {
+      "id": "ford-transit-connect",
+      "make": "Ford",
+      "model": "Transit Connect",
+      "yearStart": 2010,
+      "yearEnd": 2023,
+      "type": "Van",
+      "popularity": 0
+    },
+    {
+      "id": "genesis-g70",
+      "make": "Genesis",
+      "model": "G70",
+      "yearStart": 2019,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "genesis-g80",
+      "make": "Genesis",
+      "model": "G80",
+      "yearStart": 2017,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "genesis-g90",
+      "make": "Genesis",
+      "model": "G90",
+      "yearStart": 2017,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "genesis-gv70",
+      "make": "Genesis",
+      "model": "GV70",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "genesis-gv80",
+      "make": "Genesis",
+      "model": "GV80",
+      "yearStart": 2021,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "gmc-acadia",
+      "make": "GMC",
+      "model": "Acadia",
+      "yearStart": 2007,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "gmc-canyon",
+      "make": "GMC",
+      "model": "Canyon",
+      "yearStart": 2004,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 0
+    },
+    {
+      "id": "gmc-hummer-ev",
+      "make": "GMC",
+      "model": "Hummer EV",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 1
+    },
+    {
+      "id": "gmc-savana",
+      "make": "GMC",
+      "model": "Savana",
+      "yearStart": 1996,
+      "yearEnd": 2026,
+      "type": "Van",
+      "popularity": 0
+    },
+    {
+      "id": "gmc-sierra-1500",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "yearStart": 1999,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 2,
+      "aliases": [
+        "Sierra"
+      ]
+    },
+    {
+      "id": "gmc-sierra-2500hd",
+      "make": "GMC",
+      "model": "Sierra 2500HD",
+      "yearStart": 2001,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 1
+    },
+    {
+      "id": "gmc-terrain",
+      "make": "GMC",
+      "model": "Terrain",
+      "yearStart": 2010,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "gmc-yukon",
+      "make": "GMC",
+      "model": "Yukon",
+      "yearStart": 1992,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2
+    },
+    {
+      "id": "honda-accord",
+      "make": "Honda",
+      "model": "Accord",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 3
+    },
+    {
+      "id": "honda-civic",
+      "make": "Honda",
+      "model": "Civic",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 3
+    },
+    {
+      "id": "honda-civic-hatchback",
+      "make": "Honda",
+      "model": "Civic Hatchback",
+      "yearStart": 2017,
+      "yearEnd": 2026,
+      "type": "Hatchback",
+      "popularity": 2
+    },
+    {
+      "id": "honda-civic-type-r",
+      "make": "Honda",
+      "model": "Civic Type R",
+      "yearStart": 2017,
+      "yearEnd": 2026,
+      "type": "Hatchback",
+      "popularity": 2
+    },
+    {
+      "id": "honda-cr-v",
+      "make": "Honda",
+      "model": "CR-V",
+      "yearStart": 1997,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 3
+    },
+    {
+      "id": "honda-fit",
+      "make": "Honda",
+      "model": "Fit",
+      "yearStart": 2007,
+      "yearEnd": 2020,
+      "type": "Hatchback",
+      "popularity": 0
+    },
+    {
+      "id": "honda-hr-v",
+      "make": "Honda",
+      "model": "HR-V",
+      "yearStart": 2016,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "honda-insight",
+      "make": "Honda",
+      "model": "Insight",
+      "yearStart": 2010,
+      "yearEnd": 2022,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "honda-odyssey",
+      "make": "Honda",
+      "model": "Odyssey",
+      "yearStart": 1995,
+      "yearEnd": 2026,
+      "type": "MPV",
+      "popularity": 2
+    },
+    {
+      "id": "honda-passport",
+      "make": "Honda",
+      "model": "Passport",
+      "yearStart": 2019,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "honda-pilot",
+      "make": "Honda",
+      "model": "Pilot",
+      "yearStart": 2003,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2
+    },
+    {
+      "id": "honda-prologue",
+      "make": "Honda",
+      "model": "Prologue",
+      "yearStart": 2024,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "honda-ridgeline",
+      "make": "Honda",
+      "model": "Ridgeline",
+      "yearStart": 2006,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 1
+    },
+    {
+      "id": "honda-s2000",
+      "make": "Honda",
+      "model": "S2000",
+      "yearStart": 2000,
+      "yearEnd": 2009,
+      "type": "Roadster",
+      "popularity": 1
+    },
+    {
+      "id": "hyundai-accent",
+      "make": "Hyundai",
+      "model": "Accent",
+      "yearStart": 1995,
+      "yearEnd": 2022,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "hyundai-elantra",
+      "make": "Hyundai",
+      "model": "Elantra",
+      "yearStart": 1992,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 2
+    },
+    {
+      "id": "hyundai-ioniq-5",
+      "make": "Hyundai",
+      "model": "Ioniq 5",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 2
+    },
+    {
+      "id": "hyundai-ioniq-6",
+      "make": "Hyundai",
+      "model": "Ioniq 6",
+      "yearStart": 2023,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "hyundai-kona",
+      "make": "Hyundai",
+      "model": "Kona",
+      "yearStart": 2018,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "hyundai-palisade",
+      "make": "Hyundai",
+      "model": "Palisade",
+      "yearStart": 2020,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2
+    },
+    {
+      "id": "hyundai-santa-cruz",
+      "make": "Hyundai",
+      "model": "Santa Cruz",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 0
+    },
+    {
+      "id": "hyundai-santa-fe",
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "yearStart": 2001,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "hyundai-sonata",
+      "make": "Hyundai",
+      "model": "Sonata",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 2
+    },
+    {
+      "id": "hyundai-tucson",
+      "make": "Hyundai",
+      "model": "Tucson",
+      "yearStart": 2005,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 2
+    },
+    {
+      "id": "hyundai-veloster",
+      "make": "Hyundai",
+      "model": "Veloster",
+      "yearStart": 2012,
+      "yearEnd": 2022,
+      "type": "Hatchback",
+      "popularity": 1
+    },
+    {
+      "id": "hyundai-venue",
+      "make": "Hyundai",
+      "model": "Venue",
+      "yearStart": 2020,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "infiniti-g35",
+      "make": "Infiniti",
+      "model": "G35",
+      "yearStart": 2003,
+      "yearEnd": 2008,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "infiniti-g37",
+      "make": "Infiniti",
+      "model": "G37",
+      "yearStart": 2008,
+      "yearEnd": 2013,
+      "type": "Coupe",
+      "popularity": 1
+    },
+    {
+      "id": "infiniti-q50",
+      "make": "Infiniti",
+      "model": "Q50",
+      "yearStart": 2014,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "infiniti-q60",
+      "make": "Infiniti",
+      "model": "Q60",
+      "yearStart": 2017,
+      "yearEnd": 2022,
+      "type": "Coupe",
+      "popularity": 1
+    },
+    {
+      "id": "infiniti-qx50",
+      "make": "Infiniti",
+      "model": "QX50",
+      "yearStart": 2019,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "infiniti-qx60",
+      "make": "Infiniti",
+      "model": "QX60",
+      "yearStart": 2013,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "infiniti-qx80",
+      "make": "Infiniti",
+      "model": "QX80",
+      "yearStart": 2011,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "jaguar-e-pace",
+      "make": "Jaguar",
+      "model": "E-Pace",
+      "yearStart": 2018,
+      "yearEnd": 2024,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "jaguar-f-pace",
+      "make": "Jaguar",
+      "model": "F-Pace",
+      "yearStart": 2017,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "jaguar-f-type",
+      "make": "Jaguar",
+      "model": "F-Type",
+      "yearStart": 2014,
+      "yearEnd": 2024,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "jaguar-i-pace",
+      "make": "Jaguar",
+      "model": "I-Pace",
+      "yearStart": 2019,
+      "yearEnd": 2024,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "jaguar-xe",
+      "make": "Jaguar",
+      "model": "XE",
+      "yearStart": 2017,
+      "yearEnd": 2020,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "jaguar-xf",
+      "make": "Jaguar",
+      "model": "XF",
+      "yearStart": 2009,
+      "yearEnd": 2024,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "jeep-cherokee",
+      "make": "Jeep",
+      "model": "Cherokee",
+      "yearStart": 1990,
+      "yearEnd": 2023,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "jeep-compass",
+      "make": "Jeep",
+      "model": "Compass",
+      "yearStart": 2007,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "jeep-gladiator",
+      "make": "Jeep",
+      "model": "Gladiator",
+      "yearStart": 2020,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 1
+    },
+    {
+      "id": "jeep-grand-cherokee",
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "yearStart": 1993,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 3
+    },
+    {
+      "id": "jeep-grand-wagoneer",
+      "make": "Jeep",
+      "model": "Grand Wagoneer",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "jeep-patriot",
+      "make": "Jeep",
+      "model": "Patriot",
+      "yearStart": 2007,
+      "yearEnd": 2017,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "jeep-renegade",
+      "make": "Jeep",
+      "model": "Renegade",
+      "yearStart": 2015,
+      "yearEnd": 2023,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "jeep-wagoneer",
+      "make": "Jeep",
+      "model": "Wagoneer",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "jeep-wrangler",
+      "make": "Jeep",
+      "model": "Wrangler",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Off-Roader",
+      "popularity": 3
+    },
+    {
+      "id": "kia-carnival",
+      "make": "Kia",
+      "model": "Carnival",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "MPV",
+      "popularity": 1
+    },
+    {
+      "id": "kia-ev6",
+      "make": "Kia",
+      "model": "EV6",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "kia-ev9",
+      "make": "Kia",
+      "model": "EV9",
+      "yearStart": 2024,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "kia-forte",
+      "make": "Kia",
+      "model": "Forte",
+      "yearStart": 2010,
+      "yearEnd": 2024,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "kia-k4",
+      "make": "Kia",
+      "model": "K4",
+      "yearStart": 2025,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "kia-k5",
+      "make": "Kia",
+      "model": "K5",
+      "yearStart": 2021,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "kia-niro",
+      "make": "Kia",
+      "model": "Niro",
+      "yearStart": 2017,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "kia-optima",
+      "make": "Kia",
+      "model": "Optima",
+      "yearStart": 2001,
+      "yearEnd": 2020,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "kia-rio",
+      "make": "Kia",
+      "model": "Rio",
+      "yearStart": 2001,
+      "yearEnd": 2023,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "kia-sedona",
+      "make": "Kia",
+      "model": "Sedona",
+      "yearStart": 2002,
+      "yearEnd": 2021,
+      "type": "MPV",
+      "popularity": 0
+    },
+    {
+      "id": "kia-seltos",
+      "make": "Kia",
+      "model": "Seltos",
+      "yearStart": 2021,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "kia-sorento",
+      "make": "Kia",
+      "model": "Sorento",
+      "yearStart": 2003,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "kia-soul",
+      "make": "Kia",
+      "model": "Soul",
+      "yearStart": 2010,
+      "yearEnd": 2026,
+      "type": "Hatchback",
+      "popularity": 1
+    },
+    {
+      "id": "kia-sportage",
+      "make": "Kia",
+      "model": "Sportage",
+      "yearStart": 1995,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 2
+    },
+    {
+      "id": "kia-stinger",
+      "make": "Kia",
+      "model": "Stinger",
+      "yearStart": 2018,
+      "yearEnd": 2023,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "kia-telluride",
+      "make": "Kia",
+      "model": "Telluride",
+      "yearStart": 2020,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2
+    },
+    {
+      "id": "lamborghini-aventador",
+      "make": "Lamborghini",
+      "model": "Aventador",
+      "yearStart": 2012,
+      "yearEnd": 2022,
+      "type": "Sport",
+      "popularity": 2
+    },
+    {
+      "id": "lamborghini-gallardo",
+      "make": "Lamborghini",
+      "model": "Gallardo",
+      "yearStart": 2004,
+      "yearEnd": 2014,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "lamborghini-huracan",
+      "make": "Lamborghini",
+      "model": "Huracán",
+      "yearStart": 2015,
+      "yearEnd": 2026,
+      "type": "Sport",
+      "popularity": 2,
+      "aliases": [
+        "Huracan"
+      ]
+    },
+    {
+      "id": "lamborghini-revuelto",
+      "make": "Lamborghini",
+      "model": "Revuelto",
+      "yearStart": 2024,
+      "yearEnd": 2026,
+      "type": "Sport",
+      "popularity": 0
+    },
+    {
+      "id": "lamborghini-urus",
+      "make": "Lamborghini",
+      "model": "Urus",
+      "yearStart": 2019,
+      "yearEnd": 2026,
+      "type": "Coupe SUV",
+      "popularity": 2
+    },
+    {
+      "id": "land-rover-defender",
+      "make": "Land Rover",
+      "model": "Defender",
+      "yearStart": 2020,
+      "yearEnd": 2026,
+      "type": "Off-Roader",
+      "popularity": 2
+    },
+    {
+      "id": "land-rover-discovery",
+      "make": "Land Rover",
+      "model": "Discovery",
+      "yearStart": 1994,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "land-rover-discovery-sport",
+      "make": "Land Rover",
+      "model": "Discovery Sport",
+      "yearStart": 2015,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "land-rover-range-rover",
+      "make": "Land Rover",
+      "model": "Range Rover",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2
+    },
+    {
+      "id": "land-rover-range-rover-evoque",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "yearStart": 2012,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "land-rover-range-rover-sport",
+      "make": "Land Rover",
+      "model": "Range Rover Sport",
+      "yearStart": 2006,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2
+    },
+    {
+      "id": "land-rover-range-rover-velar",
+      "make": "Land Rover",
+      "model": "Range Rover Velar",
+      "yearStart": 2018,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "lexus-es",
+      "make": "Lexus",
+      "model": "ES",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 2
+    },
+    {
+      "id": "lexus-gs",
+      "make": "Lexus",
+      "model": "GS",
+      "yearStart": 1993,
+      "yearEnd": 2020,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "lexus-gx",
+      "make": "Lexus",
+      "model": "GX",
+      "yearStart": 2003,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "lexus-is",
+      "make": "Lexus",
+      "model": "IS",
+      "yearStart": 2001,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "lexus-lc",
+      "make": "Lexus",
+      "model": "LC",
+      "yearStart": 2018,
+      "yearEnd": 2026,
+      "type": "Coupe",
+      "popularity": 1
+    },
+    {
+      "id": "lexus-ls",
+      "make": "Lexus",
+      "model": "LS",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "lexus-lx",
+      "make": "Lexus",
+      "model": "LX",
+      "yearStart": 1996,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "lexus-nx",
+      "make": "Lexus",
+      "model": "NX",
+      "yearStart": 2015,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "lexus-rc",
+      "make": "Lexus",
+      "model": "RC",
+      "yearStart": 2015,
+      "yearEnd": 2026,
+      "type": "Coupe",
+      "popularity": 1
+    },
+    {
+      "id": "lexus-rx",
+      "make": "Lexus",
+      "model": "RX",
+      "yearStart": 1999,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2
+    },
+    {
+      "id": "lexus-tx",
+      "make": "Lexus",
+      "model": "TX",
+      "yearStart": 2024,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "lexus-ux",
+      "make": "Lexus",
+      "model": "UX",
+      "yearStart": 2019,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "lincoln-aviator",
+      "make": "Lincoln",
+      "model": "Aviator",
+      "yearStart": 2020,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "lincoln-continental",
+      "make": "Lincoln",
+      "model": "Continental",
+      "yearStart": 2017,
+      "yearEnd": 2020,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "lincoln-corsair",
+      "make": "Lincoln",
+      "model": "Corsair",
+      "yearStart": 2020,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "lincoln-mkz",
+      "make": "Lincoln",
+      "model": "MKZ",
+      "yearStart": 2007,
+      "yearEnd": 2020,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "lincoln-nautilus",
+      "make": "Lincoln",
+      "model": "Nautilus",
+      "yearStart": 2019,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "lincoln-navigator",
+      "make": "Lincoln",
+      "model": "Navigator",
+      "yearStart": 1998,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "lincoln-town-car",
+      "make": "Lincoln",
+      "model": "Town Car",
+      "yearStart": 1990,
+      "yearEnd": 2011,
+      "type": "Limousine",
+      "popularity": 0
+    },
+    {
+      "id": "lucid-air",
+      "make": "Lucid",
+      "model": "Air",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "lucid-gravity",
+      "make": "Lucid",
+      "model": "Gravity",
+      "yearStart": 2025,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "maserati-ghibli",
+      "make": "Maserati",
+      "model": "Ghibli",
+      "yearStart": 2014,
+      "yearEnd": 2024,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "maserati-granturismo",
+      "make": "Maserati",
+      "model": "GranTurismo",
+      "yearStart": 2008,
+      "yearEnd": 2026,
+      "type": "Coupe",
+      "popularity": 0
+    },
+    {
+      "id": "maserati-grecale",
+      "make": "Maserati",
+      "model": "Grecale",
+      "yearStart": 2023,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "maserati-levante",
+      "make": "Maserati",
+      "model": "Levante",
+      "yearStart": 2017,
+      "yearEnd": 2024,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "maserati-mc20",
+      "make": "Maserati",
+      "model": "MC20",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Sport",
+      "popularity": 0
+    },
+    {
+      "id": "maserati-quattroporte",
+      "make": "Maserati",
+      "model": "Quattroporte",
+      "yearStart": 2005,
+      "yearEnd": 2024,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "mazda-cx-30",
+      "make": "Mazda",
+      "model": "CX-30",
+      "yearStart": 2020,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "mazda-cx-5",
+      "make": "Mazda",
+      "model": "CX-5",
+      "yearStart": 2013,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 2
+    },
+    {
+      "id": "mazda-cx-50",
+      "make": "Mazda",
+      "model": "CX-50",
+      "yearStart": 2023,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "mazda-cx-9",
+      "make": "Mazda",
+      "model": "CX-9",
+      "yearStart": 2007,
+      "yearEnd": 2023,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "mazda-cx-90",
+      "make": "Mazda",
+      "model": "CX-90",
+      "yearStart": 2024,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "mazda-mazda3",
+      "make": "Mazda",
+      "model": "Mazda3",
+      "yearStart": 2004,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 2
+    },
+    {
+      "id": "mazda-mazda6",
+      "make": "Mazda",
+      "model": "Mazda6",
+      "yearStart": 2003,
+      "yearEnd": 2021,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "mazda-mx-5-miata",
+      "make": "Mazda",
+      "model": "MX-5 Miata",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Cabriolet",
+      "popularity": 2,
+      "aliases": [
+        "Miata",
+        "MX5"
+      ]
+    },
+    {
+      "id": "mazda-rx-7",
+      "make": "Mazda",
+      "model": "RX-7",
+      "yearStart": 1990,
+      "yearEnd": 1995,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "mazda-rx-8",
+      "make": "Mazda",
+      "model": "RX-8",
+      "yearStart": 2004,
+      "yearEnd": 2011,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "mclaren-570s",
+      "make": "McLaren",
+      "model": "570S",
+      "yearStart": 2016,
+      "yearEnd": 2021,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "mclaren-720s",
+      "make": "McLaren",
+      "model": "720S",
+      "yearStart": 2018,
+      "yearEnd": 2023,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "mclaren-765lt",
+      "make": "McLaren",
+      "model": "765LT",
+      "yearStart": 2021,
+      "yearEnd": 2023,
+      "type": "Sport",
+      "popularity": 0
+    },
+    {
+      "id": "mclaren-artura",
+      "make": "McLaren",
+      "model": "Artura",
+      "yearStart": 2023,
+      "yearEnd": 2026,
+      "type": "Sport",
+      "popularity": 0
+    },
+    {
+      "id": "mercedes-benz-a-class",
+      "make": "Mercedes-Benz",
+      "model": "A-Class",
+      "yearStart": 2019,
+      "yearEnd": 2022,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "mercedes-benz-amg-gt",
+      "make": "Mercedes-Benz",
+      "model": "AMG GT",
+      "yearStart": 2016,
+      "yearEnd": 2026,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "mercedes-benz-c-class",
+      "make": "Mercedes-Benz",
+      "model": "C-Class",
+      "yearStart": 1994,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 2
+    },
+    {
+      "id": "mercedes-benz-cla",
+      "make": "Mercedes-Benz",
+      "model": "CLA",
+      "yearStart": 2014,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "mercedes-benz-cls",
+      "make": "Mercedes-Benz",
+      "model": "CLS",
+      "yearStart": 2006,
+      "yearEnd": 2023,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "mercedes-benz-e-class",
+      "make": "Mercedes-Benz",
+      "model": "E-Class",
+      "yearStart": 1994,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 2
+    },
+    {
+      "id": "mercedes-benz-eqe",
+      "make": "Mercedes-Benz",
+      "model": "EQE",
+      "yearStart": 2023,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "mercedes-benz-eqs",
+      "make": "Mercedes-Benz",
+      "model": "EQS",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "mercedes-benz-g-class",
+      "make": "Mercedes-Benz",
+      "model": "G-Class",
+      "yearStart": 2002,
+      "yearEnd": 2026,
+      "type": "Off-Roader",
+      "popularity": 2,
+      "aliases": [
+        "G-Wagon",
+        "G Wagen"
+      ]
+    },
+    {
+      "id": "mercedes-benz-gla",
+      "make": "Mercedes-Benz",
+      "model": "GLA",
+      "yearStart": 2015,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "mercedes-benz-glb",
+      "make": "Mercedes-Benz",
+      "model": "GLB",
+      "yearStart": 2020,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "mercedes-benz-glc",
+      "make": "Mercedes-Benz",
+      "model": "GLC",
+      "yearStart": 2016,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 2
+    },
+    {
+      "id": "mercedes-benz-gle",
+      "make": "Mercedes-Benz",
+      "model": "GLE",
+      "yearStart": 2016,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2,
+      "aliases": [
+        "ML"
+      ]
+    },
+    {
+      "id": "mercedes-benz-gls",
+      "make": "Mercedes-Benz",
+      "model": "GLS",
+      "yearStart": 2017,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "mercedes-benz-metris",
+      "make": "Mercedes-Benz",
+      "model": "Metris",
+      "yearStart": 2016,
+      "yearEnd": 2023,
+      "type": "Van",
+      "popularity": 0
+    },
+    {
+      "id": "mercedes-benz-s-class",
+      "make": "Mercedes-Benz",
+      "model": "S-Class",
+      "yearStart": 1992,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 2
+    },
+    {
+      "id": "mercedes-benz-sl",
+      "make": "Mercedes-Benz",
+      "model": "SL",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Roadster",
+      "popularity": 0
+    },
+    {
+      "id": "mercedes-benz-sprinter",
+      "make": "Mercedes-Benz",
+      "model": "Sprinter",
+      "yearStart": 2002,
+      "yearEnd": 2026,
+      "type": "Van",
+      "popularity": 2
+    },
+    {
+      "id": "mini-clubman",
+      "make": "Mini",
+      "model": "Clubman",
+      "yearStart": 2008,
+      "yearEnd": 2024,
+      "type": "Hatchback",
+      "popularity": 0
+    },
+    {
+      "id": "mini-cooper",
+      "make": "Mini",
+      "model": "Cooper",
+      "yearStart": 2002,
+      "yearEnd": 2026,
+      "type": "Hatchback",
+      "popularity": 2
+    },
+    {
+      "id": "mini-cooper-convertible",
+      "make": "Mini",
+      "model": "Cooper Convertible",
+      "yearStart": 2005,
+      "yearEnd": 2026,
+      "type": "Cabriolet",
+      "popularity": 0
+    },
+    {
+      "id": "mini-countryman",
+      "make": "Mini",
+      "model": "Countryman",
+      "yearStart": 2011,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "mitsubishi-eclipse",
+      "make": "Mitsubishi",
+      "model": "Eclipse",
+      "yearStart": 1990,
+      "yearEnd": 2012,
+      "type": "Coupe",
+      "popularity": 1
+    },
+    {
+      "id": "mitsubishi-eclipse-cross",
+      "make": "Mitsubishi",
+      "model": "Eclipse Cross",
+      "yearStart": 2018,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "mitsubishi-lancer",
+      "make": "Mitsubishi",
+      "model": "Lancer",
+      "yearStart": 2002,
+      "yearEnd": 2017,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "mitsubishi-lancer-evolution",
+      "make": "Mitsubishi",
+      "model": "Lancer Evolution",
+      "yearStart": 2003,
+      "yearEnd": 2015,
+      "type": "Sedan",
+      "popularity": 2,
+      "aliases": [
+        "Evo"
+      ]
+    },
+    {
+      "id": "mitsubishi-mirage",
+      "make": "Mitsubishi",
+      "model": "Mirage",
+      "yearStart": 2014,
+      "yearEnd": 2025,
+      "type": "Hatchback",
+      "popularity": 0
+    },
+    {
+      "id": "mitsubishi-outlander",
+      "make": "Mitsubishi",
+      "model": "Outlander",
+      "yearStart": 2003,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "nissan-240sx",
+      "make": "Nissan",
+      "model": "240SX",
+      "yearStart": 1990,
+      "yearEnd": 1998,
+      "type": "Coupe",
+      "popularity": 1
+    },
+    {
+      "id": "nissan-350z",
+      "make": "Nissan",
+      "model": "350Z",
+      "yearStart": 2003,
+      "yearEnd": 2009,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "nissan-370z",
+      "make": "Nissan",
+      "model": "370Z",
+      "yearStart": 2009,
+      "yearEnd": 2020,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "nissan-altima",
+      "make": "Nissan",
+      "model": "Altima",
+      "yearStart": 1993,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 2
+    },
+    {
+      "id": "nissan-ariya",
+      "make": "Nissan",
+      "model": "Ariya",
+      "yearStart": 2023,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "nissan-armada",
+      "make": "Nissan",
+      "model": "Armada",
+      "yearStart": 2004,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "nissan-frontier",
+      "make": "Nissan",
+      "model": "Frontier",
+      "yearStart": 1998,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 1
+    },
+    {
+      "id": "nissan-gt-r",
+      "make": "Nissan",
+      "model": "GT-R",
+      "yearStart": 2009,
+      "yearEnd": 2024,
+      "type": "Sport",
+      "popularity": 2,
+      "aliases": [
+        "GTR"
+      ]
+    },
+    {
+      "id": "nissan-kicks",
+      "make": "Nissan",
+      "model": "Kicks",
+      "yearStart": 2018,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "nissan-leaf",
+      "make": "Nissan",
+      "model": "Leaf",
+      "yearStart": 2011,
+      "yearEnd": 2026,
+      "type": "Hatchback",
+      "popularity": 1
+    },
+    {
+      "id": "nissan-maxima",
+      "make": "Nissan",
+      "model": "Maxima",
+      "yearStart": 1990,
+      "yearEnd": 2023,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "nissan-murano",
+      "make": "Nissan",
+      "model": "Murano",
+      "yearStart": 2003,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "nissan-nv200",
+      "make": "Nissan",
+      "model": "NV200",
+      "yearStart": 2013,
+      "yearEnd": 2021,
+      "type": "Van",
+      "popularity": 0
+    },
+    {
+      "id": "nissan-pathfinder",
+      "make": "Nissan",
+      "model": "Pathfinder",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "nissan-rogue",
+      "make": "Nissan",
+      "model": "Rogue",
+      "yearStart": 2008,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 2
+    },
+    {
+      "id": "nissan-sentra",
+      "make": "Nissan",
+      "model": "Sentra",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 2
+    },
+    {
+      "id": "nissan-titan",
+      "make": "Nissan",
+      "model": "Titan",
+      "yearStart": 2004,
+      "yearEnd": 2024,
+      "type": "Pick-Up",
+      "popularity": 0
+    },
+    {
+      "id": "nissan-versa",
+      "make": "Nissan",
+      "model": "Versa",
+      "yearStart": 2007,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "nissan-z",
+      "make": "Nissan",
+      "model": "Z",
+      "yearStart": 2023,
+      "yearEnd": 2026,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "polestar-polestar-2",
+      "make": "Polestar",
+      "model": "Polestar 2",
+      "yearStart": 2021,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "polestar-polestar-3",
+      "make": "Polestar",
+      "model": "Polestar 3",
+      "yearStart": 2024,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "pontiac-firebird",
+      "make": "Pontiac",
+      "model": "Firebird",
+      "yearStart": 1990,
+      "yearEnd": 2002,
+      "type": "Muscle",
+      "popularity": 1
+    },
+    {
+      "id": "pontiac-g8",
+      "make": "Pontiac",
+      "model": "G8",
+      "yearStart": 2008,
+      "yearEnd": 2009,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "pontiac-gto",
+      "make": "Pontiac",
+      "model": "GTO",
+      "yearStart": 2004,
+      "yearEnd": 2006,
+      "type": "Muscle",
+      "popularity": 0
+    },
+    {
+      "id": "porsche-718-boxster",
+      "make": "Porsche",
+      "model": "718 Boxster",
+      "yearStart": 2017,
+      "yearEnd": 2026,
+      "type": "Roadster",
+      "popularity": 1
+    },
+    {
+      "id": "porsche-718-cayman",
+      "make": "Porsche",
+      "model": "718 Cayman",
+      "yearStart": 2017,
+      "yearEnd": 2026,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "porsche-911",
+      "make": "Porsche",
+      "model": "911",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Sport",
+      "popularity": 3
+    },
+    {
+      "id": "porsche-918-spyder",
+      "make": "Porsche",
+      "model": "918 Spyder",
+      "yearStart": 2014,
+      "yearEnd": 2015,
+      "type": "Hyper",
+      "popularity": 0
+    },
+    {
+      "id": "porsche-boxster",
+      "make": "Porsche",
+      "model": "Boxster",
+      "yearStart": 1997,
+      "yearEnd": 2016,
+      "type": "Roadster",
+      "popularity": 1
+    },
+    {
+      "id": "porsche-carrera-gt",
+      "make": "Porsche",
+      "model": "Carrera GT",
+      "yearStart": 2004,
+      "yearEnd": 2007,
+      "type": "Hyper",
+      "popularity": 0
+    },
+    {
+      "id": "porsche-cayenne",
+      "make": "Porsche",
+      "model": "Cayenne",
+      "yearStart": 2003,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2
+    },
+    {
+      "id": "porsche-cayman",
+      "make": "Porsche",
+      "model": "Cayman",
+      "yearStart": 2006,
+      "yearEnd": 2016,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "porsche-macan",
+      "make": "Porsche",
+      "model": "Macan",
+      "yearStart": 2015,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 2
+    },
+    {
+      "id": "porsche-panamera",
+      "make": "Porsche",
+      "model": "Panamera",
+      "yearStart": 2010,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "porsche-panamera-sport-turismo",
+      "make": "Porsche",
+      "model": "Panamera Sport Turismo",
+      "yearStart": 2018,
+      "yearEnd": 2024,
+      "type": "Shooting Brake",
+      "popularity": 0
+    },
+    {
+      "id": "porsche-taycan",
+      "make": "Porsche",
+      "model": "Taycan",
+      "yearStart": 2020,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 2
+    },
+    {
+      "id": "ram-1500",
+      "make": "Ram",
+      "model": "1500",
+      "yearStart": 1994,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 3,
+      "aliases": [
+        "Ram 1500",
+        "Dodge Ram"
+      ]
+    },
+    {
+      "id": "ram-2500",
+      "make": "Ram",
+      "model": "2500",
+      "yearStart": 1994,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 1
+    },
+    {
+      "id": "ram-3500",
+      "make": "Ram",
+      "model": "3500",
+      "yearStart": 1994,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 1
+    },
+    {
+      "id": "ram-promaster",
+      "make": "Ram",
+      "model": "ProMaster",
+      "yearStart": 2014,
+      "yearEnd": 2026,
+      "type": "Van",
+      "popularity": 1
+    },
+    {
+      "id": "ram-promaster-city",
+      "make": "Ram",
+      "model": "ProMaster City",
+      "yearStart": 2015,
+      "yearEnd": 2022,
+      "type": "Van",
+      "popularity": 0
+    },
+    {
+      "id": "rivian-r1s",
+      "make": "Rivian",
+      "model": "R1S",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2
+    },
+    {
+      "id": "rivian-r1t",
+      "make": "Rivian",
+      "model": "R1T",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 2
+    },
+    {
+      "id": "rolls-royce-cullinan",
+      "make": "Rolls-Royce",
+      "model": "Cullinan",
+      "yearStart": 2019,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "rolls-royce-ghost",
+      "make": "Rolls-Royce",
+      "model": "Ghost",
+      "yearStart": 2010,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "rolls-royce-phantom",
+      "make": "Rolls-Royce",
+      "model": "Phantom",
+      "yearStart": 2004,
+      "yearEnd": 2026,
+      "type": "Limousine",
+      "popularity": 1
+    },
+    {
+      "id": "rolls-royce-spectre",
+      "make": "Rolls-Royce",
+      "model": "Spectre",
+      "yearStart": 2024,
+      "yearEnd": 2026,
+      "type": "Coupe",
+      "popularity": 0
+    },
+    {
+      "id": "rolls-royce-wraith",
+      "make": "Rolls-Royce",
+      "model": "Wraith",
+      "yearStart": 2014,
+      "yearEnd": 2021,
+      "type": "Coupe",
+      "popularity": 0
+    },
+    {
+      "id": "scion-fr-s",
+      "make": "Scion",
+      "model": "FR-S",
+      "yearStart": 2013,
+      "yearEnd": 2016,
+      "type": "Coupe",
+      "popularity": 1
+    },
+    {
+      "id": "scion-tc",
+      "make": "Scion",
+      "model": "tC",
+      "yearStart": 2005,
+      "yearEnd": 2016,
+      "type": "Coupe",
+      "popularity": 0
+    },
+    {
+      "id": "scion-xb",
+      "make": "Scion",
+      "model": "xB",
+      "yearStart": 2004,
+      "yearEnd": 2015,
+      "type": "Hatchback",
+      "popularity": 0
+    },
+    {
+      "id": "smart-fortwo",
+      "make": "Smart",
+      "model": "Fortwo",
+      "yearStart": 2008,
+      "yearEnd": 2019,
+      "type": "Micro",
+      "popularity": 0
+    },
+    {
+      "id": "subaru-ascent",
+      "make": "Subaru",
+      "model": "Ascent",
+      "yearStart": 2019,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "subaru-brz",
+      "make": "Subaru",
+      "model": "BRZ",
+      "yearStart": 2013,
+      "yearEnd": 2026,
+      "type": "Coupe",
+      "popularity": 2
+    },
+    {
+      "id": "subaru-crosstrek",
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "yearStart": 2013,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 2
+    },
+    {
+      "id": "subaru-forester",
+      "make": "Subaru",
+      "model": "Forester",
+      "yearStart": 1998,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 2
+    },
+    {
+      "id": "subaru-impreza",
+      "make": "Subaru",
+      "model": "Impreza",
+      "yearStart": 1993,
+      "yearEnd": 2026,
+      "type": "Hatchback",
+      "popularity": 1
+    },
+    {
+      "id": "subaru-legacy",
+      "make": "Subaru",
+      "model": "Legacy",
+      "yearStart": 1990,
+      "yearEnd": 2025,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "subaru-outback",
+      "make": "Subaru",
+      "model": "Outback",
+      "yearStart": 1995,
+      "yearEnd": 2026,
+      "type": "Wagon/Estate",
+      "popularity": 2
+    },
+    {
+      "id": "subaru-solterra",
+      "make": "Subaru",
+      "model": "Solterra",
+      "yearStart": 2023,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "subaru-wrx",
+      "make": "Subaru",
+      "model": "WRX",
+      "yearStart": 2002,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 2
+    },
+    {
+      "id": "subaru-wrx-sti",
+      "make": "Subaru",
+      "model": "WRX STI",
+      "yearStart": 2004,
+      "yearEnd": 2021,
+      "type": "Sedan",
+      "popularity": 2,
+      "aliases": [
+        "STI"
+      ]
+    },
+    {
+      "id": "tesla-cybertruck",
+      "make": "Tesla",
+      "model": "Cybertruck",
+      "yearStart": 2024,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 3
+    },
+    {
+      "id": "tesla-model-3",
+      "make": "Tesla",
+      "model": "Model 3",
+      "yearStart": 2017,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 3
+    },
+    {
+      "id": "tesla-model-s",
+      "make": "Tesla",
+      "model": "Model S",
+      "yearStart": 2012,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 2
+    },
+    {
+      "id": "tesla-model-x",
+      "make": "Tesla",
+      "model": "Model X",
+      "yearStart": 2016,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2
+    },
+    {
+      "id": "tesla-model-y",
+      "make": "Tesla",
+      "model": "Model Y",
+      "yearStart": 2020,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 3
+    },
+    {
+      "id": "tesla-roadster",
+      "make": "Tesla",
+      "model": "Roadster",
+      "yearStart": 2008,
+      "yearEnd": 2012,
+      "type": "Roadster",
+      "popularity": 1
+    },
+    {
+      "id": "toyota-4runner",
+      "make": "Toyota",
+      "model": "4Runner",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2
+    },
+    {
+      "id": "toyota-86",
+      "make": "Toyota",
+      "model": "86",
+      "yearStart": 2017,
+      "yearEnd": 2021,
+      "type": "Coupe",
+      "popularity": 1,
+      "aliases": [
+        "GT86"
+      ]
+    },
+    {
+      "id": "toyota-avalon",
+      "make": "Toyota",
+      "model": "Avalon",
+      "yearStart": 1995,
+      "yearEnd": 2022,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "toyota-bz4x",
+      "make": "Toyota",
+      "model": "bZ4X",
+      "yearStart": 2023,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "toyota-c-hr",
+      "make": "Toyota",
+      "model": "C-HR",
+      "yearStart": 2018,
+      "yearEnd": 2022,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "toyota-camry",
+      "make": "Toyota",
+      "model": "Camry",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 3
+    },
+    {
+      "id": "toyota-celica",
+      "make": "Toyota",
+      "model": "Celica",
+      "yearStart": 1990,
+      "yearEnd": 2005,
+      "type": "Coupe",
+      "popularity": 1
+    },
+    {
+      "id": "toyota-corolla",
+      "make": "Toyota",
+      "model": "Corolla",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 3
+    },
+    {
+      "id": "toyota-corolla-cross",
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "toyota-corolla-hatchback",
+      "make": "Toyota",
+      "model": "Corolla Hatchback",
+      "yearStart": 2019,
+      "yearEnd": 2026,
+      "type": "Hatchback",
+      "popularity": 1
+    },
+    {
+      "id": "toyota-crown",
+      "make": "Toyota",
+      "model": "Crown",
+      "yearStart": 2023,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "toyota-fj-cruiser",
+      "make": "Toyota",
+      "model": "FJ Cruiser",
+      "yearStart": 2007,
+      "yearEnd": 2014,
+      "type": "Off-Roader",
+      "popularity": 1
+    },
+    {
+      "id": "toyota-gr-corolla",
+      "make": "Toyota",
+      "model": "GR Corolla",
+      "yearStart": 2023,
+      "yearEnd": 2026,
+      "type": "Hatchback",
+      "popularity": 2
+    },
+    {
+      "id": "toyota-gr-supra",
+      "make": "Toyota",
+      "model": "GR Supra",
+      "yearStart": 2020,
+      "yearEnd": 2026,
+      "type": "Sport",
+      "popularity": 2
+    },
+    {
+      "id": "toyota-gr86",
+      "make": "Toyota",
+      "model": "GR86",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Coupe",
+      "popularity": 2
+    },
+    {
+      "id": "toyota-grand-highlander",
+      "make": "Toyota",
+      "model": "Grand Highlander",
+      "yearStart": 2024,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "toyota-highlander",
+      "make": "Toyota",
+      "model": "Highlander",
+      "yearStart": 2001,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 2
+    },
+    {
+      "id": "toyota-land-cruiser",
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Off-Roader",
+      "popularity": 1
+    },
+    {
+      "id": "toyota-mr2",
+      "make": "Toyota",
+      "model": "MR2",
+      "yearStart": 1991,
+      "yearEnd": 2005,
+      "type": "Sport",
+      "popularity": 1
+    },
+    {
+      "id": "toyota-prius",
+      "make": "Toyota",
+      "model": "Prius",
+      "yearStart": 2001,
+      "yearEnd": 2026,
+      "type": "Hatchback",
+      "popularity": 2
+    },
+    {
+      "id": "toyota-rav4",
+      "make": "Toyota",
+      "model": "RAV4",
+      "yearStart": 1996,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 3
+    },
+    {
+      "id": "toyota-sequoia",
+      "make": "Toyota",
+      "model": "Sequoia",
+      "yearStart": 2001,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 0
+    },
+    {
+      "id": "toyota-sienna",
+      "make": "Toyota",
+      "model": "Sienna",
+      "yearStart": 1998,
+      "yearEnd": 2026,
+      "type": "MPV",
+      "popularity": 2
+    },
+    {
+      "id": "toyota-supra",
+      "make": "Toyota",
+      "model": "Supra",
+      "yearStart": 1993,
+      "yearEnd": 1998,
+      "type": "Sport",
+      "popularity": 2,
+      "aliases": [
+        "Mk4 Supra"
+      ]
+    },
+    {
+      "id": "toyota-tacoma",
+      "make": "Toyota",
+      "model": "Tacoma",
+      "yearStart": 1995,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 3
+    },
+    {
+      "id": "toyota-tundra",
+      "make": "Toyota",
+      "model": "Tundra",
+      "yearStart": 2000,
+      "yearEnd": 2026,
+      "type": "Pick-Up",
+      "popularity": 2
+    },
+    {
+      "id": "toyota-venza",
+      "make": "Toyota",
+      "model": "Venza",
+      "yearStart": 2009,
+      "yearEnd": 2024,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "volkswagen-arteon",
+      "make": "Volkswagen",
+      "model": "Arteon",
+      "yearStart": 2019,
+      "yearEnd": 2024,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "volkswagen-atlas",
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "yearStart": 2018,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    },
+    {
+      "id": "volkswagen-beetle",
+      "make": "Volkswagen",
+      "model": "Beetle",
+      "yearStart": 1998,
+      "yearEnd": 2019,
+      "type": "Hatchback",
+      "popularity": 1
+    },
+    {
+      "id": "volkswagen-golf",
+      "make": "Volkswagen",
+      "model": "Golf",
+      "yearStart": 1990,
+      "yearEnd": 2021,
+      "type": "Hatchback",
+      "popularity": 1
+    },
+    {
+      "id": "volkswagen-golf-gti",
+      "make": "Volkswagen",
+      "model": "Golf GTI",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Hatchback",
+      "popularity": 2,
+      "aliases": [
+        "GTI"
+      ]
+    },
+    {
+      "id": "volkswagen-golf-r",
+      "make": "Volkswagen",
+      "model": "Golf R",
+      "yearStart": 2012,
+      "yearEnd": 2026,
+      "type": "Hatchback",
+      "popularity": 1
+    },
+    {
+      "id": "volkswagen-id-buzz",
+      "make": "Volkswagen",
+      "model": "ID. Buzz",
+      "yearStart": 2024,
+      "yearEnd": 2026,
+      "type": "Van",
+      "popularity": 1
+    },
+    {
+      "id": "volkswagen-id-4",
+      "make": "Volkswagen",
+      "model": "ID.4",
+      "yearStart": 2021,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "volkswagen-jetta",
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "yearStart": 1990,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 2
+    },
+    {
+      "id": "volkswagen-passat",
+      "make": "Volkswagen",
+      "model": "Passat",
+      "yearStart": 1990,
+      "yearEnd": 2022,
+      "type": "Sedan",
+      "popularity": 1
+    },
+    {
+      "id": "volkswagen-taos",
+      "make": "Volkswagen",
+      "model": "Taos",
+      "yearStart": 2022,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "volkswagen-tiguan",
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "yearStart": 2009,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 2
+    },
+    {
+      "id": "volvo-c40",
+      "make": "Volvo",
+      "model": "C40",
+      "yearStart": 2022,
+      "yearEnd": 2024,
+      "type": "Crossover",
+      "popularity": 0
+    },
+    {
+      "id": "volvo-s60",
+      "make": "Volvo",
+      "model": "S60",
+      "yearStart": 2001,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "volvo-s90",
+      "make": "Volvo",
+      "model": "S90",
+      "yearStart": 2017,
+      "yearEnd": 2026,
+      "type": "Sedan",
+      "popularity": 0
+    },
+    {
+      "id": "volvo-v60",
+      "make": "Volvo",
+      "model": "V60",
+      "yearStart": 2015,
+      "yearEnd": 2026,
+      "type": "Wagon/Estate",
+      "popularity": 0
+    },
+    {
+      "id": "volvo-v90",
+      "make": "Volvo",
+      "model": "V90",
+      "yearStart": 2017,
+      "yearEnd": 2021,
+      "type": "Wagon/Estate",
+      "popularity": 0
+    },
+    {
+      "id": "volvo-xc40",
+      "make": "Volvo",
+      "model": "XC40",
+      "yearStart": 2019,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "volvo-xc60",
+      "make": "Volvo",
+      "model": "XC60",
+      "yearStart": 2010,
+      "yearEnd": 2026,
+      "type": "Crossover",
+      "popularity": 1
+    },
+    {
+      "id": "volvo-xc90",
+      "make": "Volvo",
+      "model": "XC90",
+      "yearStart": 2003,
+      "yearEnd": 2026,
+      "type": "SUV",
+      "popularity": 1
+    }
+  ]
+}

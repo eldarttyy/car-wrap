@@ -1,0 +1,22 @@
+[
+  { "vehicleType": "Micro", "category": "car", "exampleModel": "Smart Fortwo", "materialCost": 356, "estLow": 730, "estHigh": 860 },
+  { "vehicleType": "Hatchback", "category": "car", "exampleModel": "Honda Civic Hatchback", "materialCost": 635, "estLow": 1385, "estHigh": 1635 },
+  { "vehicleType": "Crossover", "category": "suv", "exampleModel": "Honda CR-V / Toyota RAV4", "materialCost": 743, "estLow": 1720, "estHigh": 2045 },
+  { "vehicleType": "Sedan", "category": "car", "exampleModel": "Toyota Camry", "materialCost": 727, "estLow": 1630, "estHigh": 1930 },
+  { "vehicleType": "Coupe", "category": "car", "exampleModel": "Ford Mustang", "materialCost": 689, "estLow": 1515, "estHigh": 1790 },
+  { "vehicleType": "Coupe SUV", "category": "suv", "exampleModel": "BMW X6 / X4", "materialCost": 837, "estLow": 1960, "estHigh": 2340 },
+  { "vehicleType": "SUV", "category": "suv", "exampleModel": "Jeep Grand Cherokee / Chevy Tahoe", "materialCost": 912, "estLow": 2110, "estHigh": 2510 },
+  { "vehicleType": "Off-Roader", "category": "suv", "exampleModel": "Jeep Wrangler", "materialCost": 743, "estLow": 1720, "estHigh": 2045 },
+  { "vehicleType": "Pick-Up", "category": "truck", "exampleModel": "Ford F-150", "materialCost": 981, "estLow": 2255, "estHigh": 2680 },
+  { "vehicleType": "MPV", "category": "van", "exampleModel": "Chrysler Pacifica / Honda Odyssey", "materialCost": 912, "estLow": 2110, "estHigh": 2510 },
+  { "vehicleType": "Wagon/Estate", "category": "car", "exampleModel": "Subaru Outback", "materialCost": 743, "estLow": 1720, "estHigh": 2045 },
+  { "vehicleType": "Van", "category": "van", "exampleModel": "Ford Transit (cargo)", "materialCost": 1314, "estLow": 2960, "estHigh": 3515 },
+  { "vehicleType": "Sport", "category": "car", "exampleModel": "Chevrolet Corvette", "materialCost": 689, "estLow": 1515, "estHigh": 1790 },
+  { "vehicleType": "Cabriolet", "category": "car", "exampleModel": "Mazda MX-5 Miata", "materialCost": 578, "estLow": 1250, "estHigh": 1480 },
+  { "vehicleType": "Roadster", "category": "car", "exampleModel": "Tesla Roadster / BMW Z4", "materialCost": 578, "estLow": 1250, "estHigh": 1480 },
+  { "vehicleType": "Shooting Brake", "category": "car", "exampleModel": "Porsche Panamera Sport Turismo", "materialCost": 790, "estLow": 1840, "estHigh": 2190 },
+  { "vehicleType": "Hyper", "category": "car", "exampleModel": "Bugatti Chiron", "materialCost": 635, "estLow": 1385, "estHigh": 1635 },
+  { "vehicleType": "Muscle", "category": "car", "exampleModel": "Dodge Challenger / Mustang GT", "materialCost": 712, "estLow": 1580, "estHigh": 1870 },
+  { "vehicleType": "Limousine", "category": "car", "exampleModel": "Lincoln Town Car / Cadillac XTS Limo", "materialCost": 1486, "estLow": 3435, "estHigh": 4085 },
+  { "vehicleType": "Open Wheel", "category": "car", "exampleModel": "Dallara IndyCar chassis", "materialCost": null, "estLow": null, "estHigh": null }
+]

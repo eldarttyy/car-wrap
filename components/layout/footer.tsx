@@ -42,7 +42,7 @@ export function Footer() {
     {
       heading: t("footer.services"),
       links: [
-        { label: t("footer.getQuote"), href: "mailto:quotes@nopaintwraps.example" },
+        { label: t("footer.getQuote"), href: "/quote" },
         { label: t("footer.bookInstall"), href: "/tint-ceramic#quote" },
       ],
     },

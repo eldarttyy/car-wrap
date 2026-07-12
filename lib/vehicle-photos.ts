@@ -9,6 +9,8 @@
  * over the painted body panels (alpha = recolor coverage), transparent over
  * windows, trim, tires, lights, plates, and background.
  */
+import { getVehicleEntry, vehicleCategory } from "@/lib/vehicle-search/data";
+
 export interface VehiclePhoto {
   photo: string;
   mask: string;
@@ -33,30 +35,25 @@ export function getVehicleMask(photoSrc: string): string | undefined {
   return VEHICLE_PHOTO_MASKS[photoSrc];
 }
 
-const MODEL_BODY_STYLE: Record<string, BodyStyleKey> = {
-  "Tesla|Model 3": "car",
-  "Tesla|Model Y": "suv",
-  "Ford|F-150": "truck",
-  "Ford|Mustang": "car",
-  "Ford|Bronco": "suv",
-  "Chevrolet|Silverado": "truck",
-  "Chevrolet|Camaro": "car",
-  "Jeep|Wrangler": "suv",
-  "Toyota|Tacoma": "truck",
-  "Toyota|4Runner": "suv",
-  "Honda|Civic": "car",
-  "Honda|Ridgeline": "truck",
-  "BMW|3 Series": "car",
-  "Mercedes-Benz|Sprinter": "van",
-  "Dodge|Challenger": "car",
-  "RAM|1500": "truck",
-  "Subaru|WRX": "car",
+/**
+ * Motorcycles aren't in the cached vehicle database (wrap pricing has no
+ * motorcycle size type), so the two catalog bikes keep a manual mapping.
+ */
+const MODEL_BODY_STYLE_OVERRIDES: Record<string, BodyStyleKey> = {
   "Harley-Davidson|Street Glide": "motorcycle",
   "Yamaha|YZF-R1": "motorcycle",
 };
 
+/** Wrap-size category ("car"/"suv"/"truck"/"van") → generic studio photo set. */
+export function bodyStyleForCategory(category: string): BodyStyleKey {
+  return category in BODY_STYLE_PHOTOS ? (category as BodyStyleKey) : "car";
+}
+
 export function getVehiclePhoto(make: string, model: string): VehiclePhoto {
-  const bodyStyle = MODEL_BODY_STYLE[`${make}|${model}`] ?? "car";
+  const override = MODEL_BODY_STYLE_OVERRIDES[`${make}|${model}`];
+  if (override) return BODY_STYLE_PHOTOS[override];
+  const entry = getVehicleEntry(make, model);
+  const bodyStyle = entry ? bodyStyleForCategory(vehicleCategory(entry)) : "car";
   return BODY_STYLE_PHOTOS[bodyStyle];
 }
 

@@ -3,7 +3,7 @@
     "eyebrow": "Professional installation. Laser-matched precision.",
     "headline": "Wrapped by the pros.",
     "subheadline": "Vehicle wrap and film installation for cars, trucks, SUVs, and motorcycles — laser-matched precision fitment, installed by our certified team, built to outlast the daily grind.",
-    "primaryCta": { "label": "Get a quote", "href": "mailto:quotes@nopaintwraps.example" },
+    "primaryCta": { "label": "Get a quote", "href": "/quote" },
     "secondaryCta": { "label": "Shop wraps", "href": "/shop-wraps" },
     "image": "/images/vehicles/car.jpg"
   },

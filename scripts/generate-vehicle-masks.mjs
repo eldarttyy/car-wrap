@@ -128,32 +128,57 @@ const VEHICLES = {
   },
   suv: {
     photo: "suv.jpg",
-    rule: { mode: "achromatic", maxChroma: 0.1, minL: 0.06, maxL: 0.97 },
+    rule: { mode: "achromatic", maxChroma: 0.1, minL: 0.05, maxL: 0.97 },
     include: [
+      // body silhouette: hood, painted windshield frame + header, beltline,
+      // rear quarter (stops at x~1128 — the silver car parked behind is also
+      // achromatic and used to get swept in), skirts above the running board
       [
-        [55, 480], [65, 290], [150, 258], [420, 195], [447, 58], [1120, 75],
-        [1130, 340], [1155, 375], [1160, 560], [900, 625], [560, 635],
-        [330, 610], [140, 560],
+        [40, 290], [130, 255], [420, 195], [383, 230], [425, 90], [445, 62],
+        [1150, 62], [1150, 250], [1128, 250], [1128, 600], [900, 615],
+        [560, 620], [330, 600], [140, 550], [40, 480],
       ],
     ],
     exclude: [
-      // hardtop roof edge (black plastic reflecting sky, not paint)
-      [[430, 45], [1145, 45], [1145, 88], [430, 88]],
-      // windshield + side glass + mirror
-      [[380, 85], [1140, 85], [1140, 250], [760, 245], [720, 230], [383, 222]],
+      // hardtop roof edge above the painted windshield header (black,
+      // reflecting sky — reads as trim like the reference car's glass roof)
+      [[425, 40], [1150, 40], [1150, 66], [425, 66]],
+      // windshield glass + wipers/cowl vent only — the painted frame around
+      // it (A-pillar + header) now recolors like the rest of the body
+      [[430, 85], [748, 80], [748, 195], [700, 212], [560, 215], [420, 205]],
+      // hardtop band from the A-pillar back: door glass, pillars, quarter
+      // window — all glass or black top, never paint
+      [[760, 62], [1150, 62], [1150, 255], [1030, 240], [762, 250]],
       // grille + headlights
-      [[135, 270], [465, 270], [465, 405], [135, 405]],
+      [[135, 265], [428, 265], [428, 402], [140, 402]],
       // front bumper (black plastic) + plate + fogs
-      [[70, 380], [530, 380], [530, 485], [70, 485]],
-      // wheels
-      [[450, 355], [735, 355], [735, 630], [450, 630]],
-      [[985, 345], [1175, 345], [1175, 605], [985, 605]],
-      // ground shadow between the wheels
-      [[730, 498], [990, 498], [990, 640], [730, 640]],
+      [[40, 370], [485, 370], [485, 530], [40, 530]],
+      // front fender flare (satin black trim) + wheel/tire — the flare wraps
+      // forward around the fender face (the marker lights sit in it), so the
+      // arc starts at its front edge; the painted fender above stays masked
+      [
+        [450, 292], [520, 290], [560, 296], [610, 305], [655, 330],
+        [690, 362], [706, 410], [712, 590], [490, 590], [478, 470],
+        [460, 395], [450, 340],
+      ],
+      // rear fender flare + wheel/tire
+      [
+        [1002, 342], [1080, 333], [1130, 345], [1160, 362], [1160, 600],
+        [1010, 600], [993, 470], [995, 395],
+      ],
+      // running board (black step) + ground shadow beneath the doors
+      [[693, 458], [1005, 468], [1005, 625], [693, 615]],
+      // Jeep taillight (visible sliver at the rear edge)
+      [[1128, 250], [1160, 250], [1160, 340], [1128, 340]],
     ],
     seeds: [
       [300, 240], // hood
       [850, 300], // front door
+      [950, 300], // rear door
+      [1080, 300], // rear quarter below the window
+      [600, 74], // painted windshield header
+      [412, 150], // A-pillar
+      [480, 310], // fender top between hood edge and flare
     ],
     close: 3,
     open: 1,
@@ -161,42 +186,67 @@ const VEHICLES = {
   },
   truck: {
     photo: "truck.jpg",
-    rule: { mode: "achromatic", maxChroma: 0.1, minL: 0.18, maxL: 0.9 },
+    // Loose rule (was maxChroma 0.1, minL 0.18): the hood/fender/cab reflect
+    // the green tree canopy and the red car behind, so paint pixels here get
+    // chromatic and near-black. Everything actually chromatic-and-not-paint
+    // (lights, badges, glass) is already polygon-excluded, so the polygons +
+    // seeds carry the precision, mirroring the reference car config.
+    rule: { mode: "achromatic", maxChroma: 0.32, minL: 0.04, maxL: 0.97 },
     include: [
+      // silhouette incl. painted roof, A-pillar, body-color Sport bumper and
+      // tailgate; stops short of the red car parked behind
       [
-        [55, 215], [460, 190], [562, 64], [872, 88], [900, 200], [1185, 235],
-        [1195, 390], [1150, 480], [1000, 540], [700, 560], [620, 600],
-        [430, 600], [350, 590], [150, 540], [55, 470],
+        [58, 385], [70, 378], [75, 232], [300, 202], [492, 198], [570, 62],
+        [905, 80], [912, 90], [968, 205], [975, 208], [1145, 225],
+        [1188, 232], [1192, 395], [1150, 470], [1000, 540], [700, 585],
+        [430, 605], [300, 585], [100, 515], [60, 470],
       ],
     ],
     exclude: [
-      // windshield (glass only — roof leading edge above it stays)
-      [[475, 195], [568, 75], [660, 72], [660, 205]],
-      // side glass (below the drip rail)
-      [[662, 88], [900, 104], [900, 195], [662, 192]],
-      // mirror
-      [[655, 170], [785, 170], [785, 260], [655, 260]],
-      // grille
-      [[70, 240], [315, 240], [315, 395], [70, 395]],
+      // windshield glass only — painted header above and A-pillar right of
+      // the glass keep recoloring
+      [[500, 198], [578, 88], [700, 84], [648, 198], [560, 200]],
+      // side glass band below the drip rail (door windows + B-pillar trim)
+      [[712, 88], [905, 104], [900, 198], [712, 198]],
+      // mirror (black cap)
+      [[655, 170], [778, 170], [778, 242], [655, 242]],
+      // grille + Ford oval
+      [[70, 236], [318, 236], [318, 384], [70, 384]],
       // headlight + turn signal
-      [[300, 250], [465, 250], [465, 360], [300, 360]],
-      // dealer plate
-      [[95, 395], [240, 395], [240, 470], [95, 470]],
+      [[302, 244], [466, 244], [466, 360], [302, 360]],
+      // dealer plate + black center pad on the (painted) bumper
+      [[113, 404], [292, 404], [292, 468], [113, 468]],
+      // fog light + slatted bezel
+      [[310, 398], [418, 398], [418, 448], [310, 448]],
+      // black lower valance under the painted bumper bar
+      [[55, 460], [465, 472], [465, 528], [55, 528]],
+      // running board + ground shadow beneath the cab
+      [[640, 444], [1008, 458], [1008, 545], [640, 538]],
+      // front tire/opening, traced as an arc so the painted arch lip stays
+      [
+        [462, 380], [520, 358], [590, 360], [638, 395], [652, 450],
+        [648, 520], [610, 565], [520, 578], [458, 545], [440, 472], [443, 415],
+      ],
+      // rear tire/opening
+      [
+        [1005, 360], [1060, 346], [1110, 355], [1132, 385], [1138, 450],
+        [1120, 500], [1060, 522], [1008, 505], [988, 448], [992, 398],
+      ],
       // taillight
-      [[1115, 240], [1165, 240], [1165, 315], [1115, 315]],
-      // wheels
-      [[400, 340], [650, 340], [650, 610], [400, 610]],
-      [[960, 320], [1140, 320], [1140, 530], [960, 530]],
-    ],
-    boost: [
-      // rear bed corner reflects the red car parked behind
-      { poly: [[1000, 200], [1195, 200], [1195, 350], [1000, 350]], maxChroma: 0.28 },
+      [[1118, 238], [1170, 238], [1170, 320], [1118, 320]],
+      // red parked car showing below the bed line, behind the rear tire
+      [[1128, 382], [1200, 382], [1200, 480], [1128, 480]],
     ],
     seeds: [
-      [250, 210], // hood
-      [780, 250], // door
-      [1050, 280], // bed side
-      [700, 70], // roof
+      [250, 215], // hood
+      [760, 300], // front door
+      [1050, 290], // bed side
+      [740, 72], // roof
+      [680, 140], // A-pillar
+      [920, 150], // C-pillar / cab rear
+      [280, 393], // painted bumper bar
+      [470, 320], // front fender
+      [1170, 300], // tailgate edge
     ],
     close: 3,
     open: 1,
@@ -204,30 +254,79 @@ const VEHICLES = {
   },
   van: {
     photo: "van.jpg",
-    rule: { mode: "achromatic", maxChroma: 0.12, minL: 0.4, maxL: 1.0 },
+    // minL 0.28 (was 0.4): the painted sill below the plastic cladding and
+    // the shaded rear corner are white paint in shadow; the old floor dropped
+    // them. Door-gap grooves that still fail get healed by close(3).
+    rule: { mode: "achromatic", maxChroma: 0.15, minL: 0.28, maxL: 1.0 },
     include: [
+      // tight silhouette (the building wall behind is also white and
+      // achromatic, so the boundary must hug the van): roofline, front cap,
+      // windshield right edge, hood corner, bumper, sill bottom, rear corner
       [
-        [60, 200], [90, 148], [150, 112], [250, 84], [400, 70], [550, 74],
-        [650, 88], [720, 108], [800, 142], [850, 175], [880, 230], [935, 330], [1000, 395],
-        [1135, 460], [1140, 690], [900, 730], [600, 740], [300, 690],
-        [100, 680], [60, 500],
+        [57, 195], [90, 148], [150, 112], [250, 82], [400, 68], [560, 72],
+        [660, 78], [725, 90], [775, 112], [825, 146], [862, 185], [888, 232],
+        [980, 352], [1040, 390], [1100, 428], [1130, 452], [1140, 472], [1140, 700],
+        [900, 720], [705, 745], [650, 700], [530, 690], [360, 675],
+        [190, 655], [100, 600], [60, 530],
       ],
     ],
     exclude: [
-      // windshield
-      [[760, 225], [890, 240], [1010, 420], [760, 420]],
-      // cab side window + mirror
-      [[430, 185], [610, 185], [610, 395], [430, 395]],
-      [[495, 350], [580, 350], [580, 440], [495, 440]],
-      // headlight
-      [[695, 445], [875, 445], [875, 545], [695, 545]],
-      // license plate
-      [[960, 635], [1095, 635], [1095, 695], [960, 695]],
+      // cab door glass (the painted A-pillar right of it stays)
+      [[428, 190], [542, 186], [618, 380], [600, 390], [432, 355]],
+      // windshield glass + wiper blades resting on its base — both painted
+      // A-pillars flanking the glass stay; there is no black cowl strip
+      [[565, 196], [860, 206], [978, 348], [980, 360], [642, 362]],
+      // headlight lens only — the painted eyebrow strip above it recolors
+      [[702, 455], [805, 455], [860, 464], [874, 480], [876, 526], [700, 528]],
+      // grille + front bumper (all dark plastic on this trim, incl. plate);
+      // top edge follows the paint line sweeping down to the front corner
+      [
+        [622, 590], [770, 568], [860, 552], [886, 545], [884, 462],
+        [1135, 478], [1140, 705], [755, 708], [700, 655], [622, 640],
+      ],
+      // dark plastic side cladding band (the painted sill below it stays)
+      [
+        [92, 500], [245, 517], [390, 540], [555, 567], [655, 592], [745, 612],
+        [745, 665], [655, 645], [555, 625], [390, 594], [245, 570], [92, 552],
+      ],
+      // front wheel/tire
+      [
+        [556, 572], [625, 560], [680, 585], [706, 632], [708, 718],
+        [678, 748], [598, 754], [552, 718], [538, 660], [542, 610],
+      ],
+      // rear wheel/tire
+      [
+        [88, 505], [152, 505], [188, 542], [192, 652], [150, 670], [98, 662],
+        [80, 600], [80, 540],
+      ],
+    ],
+    boost: [
+      // hood strip right of the headlight reflects the brown car parked
+      // alongside — warm-tinted but still white paint
+      { poly: [[860, 415], [1120, 435], [1120, 478], [884, 462]], maxChroma: 0.4 },
+    ],
+    forceInclude: [
+      // front section of the painted sill, shadowed below the rule's floor
+      [[498, 596], [548, 612], [548, 688], [500, 678]],
+      // door skin sliver under the glass, left of the mirror — shaded and
+      // tinted by the glass reflection above it
+      [[430, 358], [498, 362], [498, 406], [432, 404]],
     ],
     seeds: [
       [300, 300], // cargo side
-      [820, 320], // cab front quarter
-      [400, 120], // roof
+      [400, 110], // roof
+      [720, 150], // front roof cap (a seam groove cuts it off from the roof)
+      [622, 335], // left A-pillar
+      [970, 340], // right A-pillar
+      [850, 430], // hood
+      [700, 400], // hood, left of the vents
+      [460, 415], // door skin under the glass (beltline molding cuts it off)
+      [598, 420], // door skin rear, right of the mirror
+      [470, 480], // front door skin below the mirror
+      [660, 540], // fender/door front corner above the bumper paint line
+      [68, 380], // shaded rear corner
+      [250, 615], // painted sill below the cladding (rear)
+      [480, 640], // painted sill (mid)
     ],
     close: 3,
     open: 1,
@@ -235,32 +334,71 @@ const VEHICLES = {
   },
   motorcycle: {
     photo: "motorcycle.jpg",
-    rule: { mode: "achromatic", maxChroma: 0.12, minL: 0.24, maxL: 1.0 },
+    // The sunlit pavement is achromatic like the white bodywork, so the
+    // include polygons must hug each panel's silhouette — any slack here
+    // recolors the parking lot.
+    rule: { mode: "achromatic", maxChroma: 0.16, minL: 0.24, maxL: 1.0 },
     include: [
       // front fender
-      [[245, 605], [300, 550], [390, 540], [458, 585], [462, 652], [430, 682], [290, 672]],
-      // fairing + tank
       [
-        [345, 430], [360, 320], [420, 295], [560, 330], [620, 370], [680, 420],
-        [730, 470], [730, 540], [640, 560], [540, 570], [430, 540], [360, 500],
+        [250, 600], [282, 585], [330, 552], [392, 538], [440, 560],
+        [458, 598], [476, 640], [480, 698], [350, 690], [292, 676],
+        [255, 660],
       ],
-      // rear bodywork + saddlebag
+      // batwing fairing + tank/console (stops at the seat nose)
       [
-        [735, 545], [800, 520], [870, 505], [930, 455], [1030, 455], [1090, 520],
-        [1100, 620], [1050, 690], [940, 700], [870, 660], [800, 640], [750, 600],
+        [347, 430], [349, 330], [368, 296], [425, 285], [478, 292],
+        [530, 310], [558, 332], [620, 372], [680, 420], [728, 472],
+        [724, 540], [640, 558], [540, 568], [430, 542], [368, 505],
+      ],
+      // rear fender skirt + saddlebag + fender top behind the seat — the
+      // top edge rides the fender/bag silhouette so no pavement is swept in
+      [
+        [738, 548], [780, 528], [830, 515], [868, 508], [920, 500],
+        [960, 488], [1000, 476], [1050, 480], [1088, 502], [1096, 540],
+        [1108, 590], [1120, 650], [1126, 680], [1115, 695], [1050, 708],
+        [960, 706], [900, 692], [880, 692], [840, 685], [790, 665],
+        [755, 635], [742, 590],
       ],
     ],
     exclude: [
-      // smoked windshield
-      [[390, 235], [645, 235], [645, 322], [390, 322]],
+      // smoked windshield (the white fairing lip below it stays)
+      [[383, 232], [648, 236], [648, 332], [500, 312], [388, 298]],
+      // headlight bezel (round — a box here clips the white fairing cheek)
+      [
+        [378, 435], [420, 428], [448, 445], [455, 480], [445, 505],
+        [415, 515], [385, 508], [370, 480], [370, 455],
+      ],
+      // fairing vent slot
+      [[435, 330], [535, 330], [535, 368], [435, 368]],
+    ],
+    forceInclude: [
+      // strip around the fairing vent, boxed in by two parallel seam
+      // grooves — paint, but never 4-connected to any seed (the vent
+      // exclude re-clips the slot itself after morphology)
+      [[390, 326], [588, 338], [584, 372], [390, 370]],
+    ],
+    boost: [
+      // saddlebag's shadowed rear corner picks up a warm pavement-bounce
+      // tint; still white paint
+      { poly: [[1010, 590], [1126, 590], [1126, 700], [1000, 708]], maxChroma: 0.5 },
+      // fairing brow/cheek around the headlight: warm dirt-film tint
+      { poly: [[345, 300], [460, 300], [460, 530], [345, 530]], maxChroma: 0.5 },
+      // front fender dome: same warm tint on its sunward face
+      { poly: [[248, 535], [482, 535], [482, 700], [248, 700]], maxChroma: 0.5 },
     ],
     seeds: [
       [350, 610], // front fender
-      [420, 380], // fairing
-      [650, 440], // tank console side
+      [390, 380], // fairing left cheek
+      [415, 320], // fairing top cap, left of the vent (seam-isolated strip)
+      [560, 330], // fairing top cap, right of the vent
+      [480, 480], // fairing lower
+      [640, 480], // tank console
       [700, 500], // tank side
-      [980, 600], // saddlebag
-      [975, 475], // rear fender
+      [770, 580], // rear fender skirt
+      [900, 630], // lower fender panel (the black guard rail cuts it off)
+      [960, 600], // saddlebag
+      [1000, 500], // rear fender top behind the seat
     ],
     close: 2,
     open: 1,

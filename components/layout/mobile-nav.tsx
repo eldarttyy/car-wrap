@@ -33,6 +33,15 @@ export function MobileNav({
               </Link>
             </li>
           ))}
+          <li>
+            <Link
+              href="/quote"
+              onClick={onClose}
+              className="block rounded-xl px-3 py-3 text-base font-medium hover:bg-surface"
+            >
+              {t("header.quote")}
+            </Link>
+          </li>
         </ul>
       </nav>
     </Drawer>

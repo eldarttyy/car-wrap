@@ -1,16 +1,14 @@
 "use client";
 
-import Image from "next/image";
 import { useMemo, useState } from "react";
 import { CompareSlider } from "@/components/ui/compare-slider";
-import { ColorTintedImage } from "@/components/ui/color-tinted-image";
-import { RecoloredVehicleImage } from "@/components/ui/recolored-vehicle-image";
+import { SilhouetteStudio } from "@/components/ui/recolored-vehicle-silhouette";
 import { ColorPicker } from "@/components/ui/color-picker";
 import { Swatch } from "@/components/ui/swatch";
 import { Button } from "@/components/ui/button";
+import { LinkButton } from "@/components/ui/link-button";
 import { CarTypeIcon } from "@/components/icons/car-type-icon";
 import { useCart } from "@/lib/cart/cart-context";
-import { getVehicleMask } from "@/lib/vehicle-photos";
 import {
   CAR_TYPE_CATEGORIES,
   CAR_TYPE_DISPLAY_LABEL,
@@ -18,7 +16,8 @@ import {
   getModelsForType,
   type CarTypeRow,
 } from "@/lib/car-types";
-import { formatPrice, cn } from "@/lib/utils";
+import { getPriceEstimate, formatEstimateRange } from "@/lib/wrap-pricing";
+import { cn } from "@/lib/utils";
 import { useLanguage } from "@/lib/i18n/language-context";
 import { localizeProduct, shortTitle } from "@/lib/i18n/localize";
 
@@ -35,6 +34,7 @@ export function ColorFinishExplorer() {
   const [customHex, setCustomHex] = useState<string | null>(null);
   const { addItem } = useCart();
 
+  const priceEstimate = useMemo(() => getPriceEstimate(selectedType), [selectedType]);
   const modelsForType = useMemo(() => getModelsForType(selectedType), [selectedType]);
   const activeRow = useMemo(
     () => modelsForType.find((r) => r.id === selectedRowId) ?? modelsForType[0],
@@ -53,7 +53,8 @@ export function ColorFinishExplorer() {
   if (!active || !variant) return null;
 
   const previewHex = customHex ?? variant.colorHex;
-  const bodyMask = getVehicleMask(active.baseImage);
+  // Neutral "unpainted" body for the before side of the compare slider.
+  const stockHex = "#c9ccd1";
 
   const selectType = (type: string) => {
     const firstRow = getModelsForType(type)[0];
@@ -135,42 +136,14 @@ export function ColorFinishExplorer() {
 
       <div className="grid gap-8 lg:grid-cols-[3fr_2fr]">
         <div>
-          {activeRow && !activeRow.hasRealPhoto && (
-            <p className="mb-2 inline-flex items-center rounded-full border border-border px-3 py-1 text-xs text-foreground-muted">
-              {t("explorer.placeholderPhotoNote")}
-            </p>
-          )}
+          <p className="mb-2 inline-flex items-center rounded-full border border-border px-3 py-1 text-xs text-foreground-muted">
+            {t("explorer.illustrativePreviewNote")}
+          </p>
           <CompareSlider
             label={active.title}
-            before={
-              <div className="relative h-full w-full">
-                <Image
-                  src={active.baseImage}
-                  alt={`Stock ${active.title}`}
-                  fill
-                  sizes="(min-width: 1024px) 60vw, 100vw"
-                  className="object-contain"
-                />
-              </div>
-            }
+            before={<SilhouetteStudio carType={selectedType} colorHex={stockHex} finish="satin" />}
             after={
-              bodyMask ? (
-                <RecoloredVehicleImage
-                  src={active.baseImage}
-                  maskSrc={bodyMask}
-                  colorHex={previewHex}
-                  alt={`${active.title} in ${customHex ?? variant.colorName}`}
-                  className="h-full w-full"
-                />
-              ) : (
-                <ColorTintedImage
-                  src={active.baseImage}
-                  alt={`${active.title} in ${variant.colorName}`}
-                  colorHex={previewHex}
-                  finish={variant.finish}
-                  className="h-full w-full"
-                />
-              )
+              <SilhouetteStudio carType={selectedType} colorHex={previewHex} finish={variant.finish} />
             }
             className="lg:aspect-auto lg:h-[28rem]"
           />
@@ -178,10 +151,37 @@ export function ColorFinishExplorer() {
 
         <div className="flex flex-col justify-center rounded-2xl border border-border bg-surface-raised p-6">
           <p className="text-sm text-foreground-muted">{active.title}</p>
-          <p className="mt-1 text-2xl font-medium">{formatPrice(active.basePrice)}</p>
           <p className="mt-1 text-sm">
             {variant.colorName} · <span className="capitalize">{t(`finishes.${variant.finish}`)}</span>
           </p>
+
+          {priceEstimate.notApplicable ? (
+            <p className="mt-4 text-sm text-foreground-muted">
+              {t(
+                priceEstimate.reason === "excluded"
+                  ? "explorer.estimateExcluded"
+                  : "explorer.estimateFallback",
+              )}
+            </p>
+          ) : (
+            <div className="mt-4 rounded-lg border border-border bg-surface p-4">
+              <p className="text-base font-medium">
+                {t("explorer.estimatedTotal", {
+                  range: formatEstimateRange(priceEstimate.estLow, priceEstimate.estHigh),
+                })}
+              </p>
+              <p className="text-sm text-foreground-muted">{t("explorer.estimateSecondary")}</p>
+              <p className="mt-1 text-xs text-foreground-muted">{t("explorer.estimateDisclaimer")}</p>
+              <LinkButton
+                href={`/quote?${new URLSearchParams({ vehicleType: selectedType }).toString()}`}
+                variant="secondary"
+                size="sm"
+                className="mt-3"
+              >
+                {t("explorer.estimateCta")}
+              </LinkButton>
+            </div>
+          )}
 
           <div
             role="radiogroup"

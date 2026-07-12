@@ -1,4 +1,5 @@
 import type { FitmentRule, Product, ProductVariant } from "@/lib/commerce/types";
+import { VEHICLES } from "@/lib/vehicle-search/data";
 
 export interface FitmentSelection {
   make?: string;
@@ -11,76 +12,27 @@ interface MakeEntry {
   models: { model: string; yearStart: number; yearEnd: number }[];
 }
 
-export const fitmentCatalog: MakeEntry[] = [
-  {
-    make: "Tesla",
-    models: [
-      { model: "Model 3", yearStart: 2018, yearEnd: 2026 },
-      { model: "Model Y", yearStart: 2020, yearEnd: 2026 },
-    ],
-  },
-  {
-    make: "Ford",
-    models: [
-      { model: "F-150", yearStart: 2015, yearEnd: 2026 },
-      { model: "Mustang", yearStart: 2015, yearEnd: 2026 },
-      { model: "Bronco", yearStart: 2021, yearEnd: 2026 },
-    ],
-  },
-  {
-    make: "Chevrolet",
-    models: [
-      { model: "Silverado", yearStart: 2019, yearEnd: 2026 },
-      { model: "Camaro", yearStart: 2016, yearEnd: 2024 },
-    ],
-  },
-  {
-    make: "Jeep",
-    models: [{ model: "Wrangler", yearStart: 2018, yearEnd: 2026 }],
-  },
-  {
-    make: "Toyota",
-    models: [
-      { model: "Tacoma", yearStart: 2016, yearEnd: 2026 },
-      { model: "4Runner", yearStart: 2010, yearEnd: 2026 },
-    ],
-  },
-  {
-    make: "Honda",
-    models: [
-      { model: "Civic", yearStart: 2016, yearEnd: 2026 },
-      { model: "Ridgeline", yearStart: 2017, yearEnd: 2026 },
-    ],
-  },
-  {
-    make: "BMW",
-    models: [{ model: "3 Series", yearStart: 2019, yearEnd: 2026 }],
-  },
-  {
-    make: "Mercedes-Benz",
-    models: [{ model: "Sprinter", yearStart: 2019, yearEnd: 2026 }],
-  },
-  {
-    make: "Dodge",
-    models: [{ model: "Challenger", yearStart: 2015, yearEnd: 2023 }],
-  },
-  {
-    make: "RAM",
-    models: [{ model: "1500", yearStart: 2019, yearEnd: 2026 }],
-  },
-  {
-    make: "Subaru",
-    models: [{ model: "WRX", yearStart: 2015, yearEnd: 2026 }],
-  },
-  {
-    make: "Harley-Davidson",
-    models: [{ model: "Street Glide", yearStart: 2014, yearEnd: 2026 }],
-  },
-  {
-    make: "Yamaha",
-    models: [{ model: "YZF-R1", yearStart: 2015, yearEnd: 2026 }],
-  },
-];
+/**
+ * Make → model → year chains derived from the cached vehicle database
+ * (data/vehicles.json) instead of a hand-maintained list, so the home
+ * configurator and the header vehicle search offer the same catalog.
+ */
+export const fitmentCatalog: MakeEntry[] = (() => {
+  const byMake = new Map<string, MakeEntry>();
+  for (const vehicle of VEHICLES) {
+    let entry = byMake.get(vehicle.make);
+    if (!entry) {
+      entry = { make: vehicle.make, models: [] };
+      byMake.set(vehicle.make, entry);
+    }
+    entry.models.push({
+      model: vehicle.model,
+      yearStart: vehicle.yearStart,
+      yearEnd: vehicle.yearEnd,
+    });
+  }
+  return [...byMake.values()];
+})();
 
 export function getMakes(): string[] {
   return fitmentCatalog.map((entry) => entry.make);
